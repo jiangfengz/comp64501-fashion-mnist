@@ -27,3 +27,7 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
+
+# Local Docker test of the submission zip
+docker_test/
+*.zip
