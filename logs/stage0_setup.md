@@ -160,3 +160,41 @@ docker run --rm --network=none test
 docker run --rm test
 docker run --rm test uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available())"   # expect 2.14.1+cpu False
 ```
+
+## Docker checks after the restart (2026-10-30, attempt 2): Docker Desktop still cannot start
+
+- Laptop rebooted (LastBootUpTime 21:37:14). The three stale files in `%LOCALAPPDATA%\Docker\run` were still
+  undeletable: `Remove-Item -Force` gives "系统无法访问此文件" (Error 1920), so a reboot does not clear them.
+- Tried (reversible, nothing deleted): renamed `%LOCALAPPDATA%\Docker\run` to `run.stale-20261009` and started
+  Docker Desktop. It got past the Inference manager, created a NEW `run\dockerInference` socket, then crashed
+  on the next stale socket:
+  ```
+  backend crashed ... starting services: initializing Secrets Engine: listening on
+  unix://C:/Users/江枫/AppData/Local/docker-secrets-engine/engine.sock: remove
+  C:/Users/江枫/AppData/Local/docker-secrets-engine/engine.sock: The file cannot be accessed by the system.
+  (listener: The filename, directory name, or volume label syntax is incorrect.)
+  ```
+  (`docker-secrets-engine\engine.sock` is another 0-byte socket from 2026-10-09 10:14:46.)
+- Key finding: the NEW socket Docker had just created is ALSO inaccessible (`fsutil reparsepoint query` ->
+  Error 1920) and cannot be deleted. So this is not just old junk: on this Windows build
+  (Windows 10 Home China 26H2, build 26300.9818, an Insider build; C: is NTFS) Windows file APIs cannot open
+  or delete AF_UNIX socket files at all, and every Docker crash leaves another undeletable socket behind.
+- Undone: Docker quit, the new folder was renamed to `run.new-20261030` (it holds the one undeletable new socket),
+  and `run.stale-20261009` was renamed back to `run`. The Docker state is as before, plus that one extra folder.
+- `docker build` / `docker run --network=none` / `docker run` / the torch check in the container: NOT RUN.
+
+Closest check possible without Docker, on the unzipped submission (`docker_test\14431384`), with the Dockerfile's uv version:
+```
+> uv --version
+uv 0.13.6 (329bf9448 2026-10-26 x86_64-pc-windows-msvc)
+> uv lock --check          # the same lock-freshness check that `uv sync --locked` does in the Dockerfile
+Resolved 122 packages in 1ms
+exit=0
+> uv export --frozen --no-dev --no-hashes   (torch lines)
+torch==2.14.1+cpu ; sys_platform == 'linux'
+torch==2.14.1+cu126 ; sys_platform == 'win32'
+torchvision==0.29.1+cpu ; sys_platform == 'linux'
+torchvision==0.29.1+cu126 ; sys_platform == 'win32'
+```
+So the submitted lock should pass `uv sync --locked` in `python:3.12-slim` and install the +cpu builds,
+but that is not proven until a real `docker build` runs.
