@@ -1,0 +1,32 @@
+Creating submission zip file.
+Student ID: 14431384
+
+Checking required files...
+Added: submission/fashion_model.py
+Added: submission/fashion_training.py
+Added: submission/STUDENT_ID.py
+Added: submission/__init__.py
+Added: submission/model_weights.pth
+Added: model_calls.py
+Added: utils.py
+Added: Dockerfile
+Added: pyproject.toml
+Added: uv.lock
+Added (optional): .dockerignore
+Added (optional): submission/engine.py
+
+Creating 14431384.zip...
+
+Submission package created successfully.
+File: 14431384.zip
+Size: 0.48 MB
+Files included: 12
+
+Next steps:
+1. Test your submission:
+   unzip 14431384.zip -d .
+   cd 14431384
+   docker build -t test .
+   docker run test
+2. If tests pass, submit the .zip file to the course portal on Canvas.
+

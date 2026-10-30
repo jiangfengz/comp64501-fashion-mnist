@@ -1,0 +1,7 @@
+Using device: cpu
+Epoch [1/1], Training Loss: 2.3145
+Epoch [1/1], Val Loss: 2.6013, Accuracy: 0.0000
+STUDENT_ID: 14431384
+ACCURACY_CHECK: FAILED
+PARAMETERS: 101770
+TRAINING_CHECK: PASSED

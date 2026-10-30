@@ -1,0 +1,162 @@
+# Stage 0: environment setup log
+
+Date: 2026-10-30, Windows 11, RTX 4070 Laptop GPU.
+Status: steps 1-5, 7 done; step 6 done up to the unzip. The Docker build/run is waiting for a laptop
+restart (Docker Desktop cannot start, see "Problems").
+
+## 1. Tool versions
+
+```
+git version 2.56.0.windows.1
+uv 0.9.24  ->  upgraded to uv 0.13.6 (329bf9448 2026-10-26 x86_64-pc-windows-msvc)   [D:\anaconda3\Scripts\uv.exe]
+Docker version 29.6.1, build 8900f1d   (Docker Desktop 4.81.0)
+NVIDIA-SMI 617.42   KMD Version: 617.42   CUDA UMD Version: 13.4
+GPU 0: NVIDIA GeForce RTX 4070 Laptop GPU, 8188 MiB
+```
+
+`docker info`: daemon NOT running at first (`failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine`).
+Docker Desktop was started but its backend crashed on startup (see Problems).
+
+## 2. Clone
+
+- Repo: https://github.com/sara-es/COMP64501-Topics-in-Machine-Learning-Coursework.git, cloned into `code assignment\`
+- Upstream commit: `78fe022a5e3aa6cea56a4b30afc8120569b24e84` (2026-10-28 "Update README.md")
+- Local branch: `work`
+
+## 3. STUDENT_ID, uv sync, notebook
+
+- `submission/STUDENT_ID.py`: `STUDENT_ID = '14431384'`
+- `uv sync`: CPython 3.12.12, `.venv` created, 54 packages, ~25 s (first run, with uv 0.9.24)
+- `uv add --dev notebook`: `notebook>=7.6.4` added to the dev group (done again with uv 0.13.6, see Problems)
+
+## 4. CUDA wheels for Windows
+
+Index chosen: **cu126**, not cu128. The cu128 index only goes up to torch 2.11.0 / torchvision 0.26.0
+for win_amd64 cp312, while the lock (and so Docker) uses torch 2.14.1 / torchvision 0.29.1.
+cu126 has exactly `torch-2.14.1+cu126` and `torchvision-0.29.1+cu126` for win_amd64, so Windows and Docker
+run the same torch version. (cu130 also has 2.14.1; the driver supports CUDA 13.4.)
+
+`uv lock`:
+```
+Resolved 122 packages in 536ms
+Updated torch v2.14.1, v2.14.1+cpu -> v2.14.1, v2.14.1+cpu, v2.14.1+cu126
+Updated torchvision v0.29.1, v0.29.1+cpu -> v0.29.1, v0.29.1+cpu, v0.29.1+cu126
+```
+`uv sync`: downloaded torch (2.4 GiB) + torchvision, ~112 s.
+
+GPU check:
+```
+> uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
+2.14.1+cu126 True NVIDIA GeForce RTX 4070 Laptop GPU
+```
+
+uv.lock Linux entries stayed CPU: **yes**.
+- `torch 2.14.1+cpu` and `torchvision 0.29.1+cpu` still come from `https://download.pytorch.org/whl/cpu`,
+  marker `sys_platform == 'linux'`; their source, wheel lists (12 and 8 wheels) and dependencies are
+  identical to the upstream lock.
+- `+cu126` entries are only for `sys_platform == 'win32'`; no `nvidia-*` packages were added.
+- Lock stays at `revision = 5`.
+
+## 5. Training + model_calls.py with the example model
+
+Unmodified example model (MLP 784-128-10, 101,770 params, 1 epoch, CPU since `main()` uses `USE_GPU=False`).
+Full stdout: `logs/stage0_training_stdout.txt` (mostly dataset download progress).
+
+```
+> uv run -m submission.fashion_training
+Loading Fashion-MNIST dataset...
+Using device: cpu
+Epoch [1/1], Training Loss: 0.5262
+Epoch [1/1], Val Loss: 0.4213, Accuracy: 0.8487
+```
+23 s in total, including the first Fashion-MNIST download into `data/`. `submission/model_weights.pth` = 409,561 bytes.
+
+Full stdout of `model_calls.py` (also in `logs/stage0_model_calls_stdout.txt`), 7.7 s:
+```
+> uv run model_calls.py
+Using device: cpu
+Epoch [1/1], Training Loss: 2.3145
+Epoch [1/1], Val Loss: 2.6013, Accuracy: 0.0000
+STUDENT_ID: 14431384
+ACCURACY_CHECK: FAILED
+PARAMETERS: 101770
+TRAINING_CHECK: PASSED
+```
+As expected for the example model: one epoch reaches 0.8424 on the public test set (< 0.88), and it has 101,770 params (> 100,000).
+The "Epoch ... Accuracy: 0.0000" lines come from `utils.training_check`, which trains on 30 random dummy images.
+
+## 6. Submission zip + Docker test
+
+```
+> uv run create_submission.py
+...
+Added (optional): .dockerignore
+Added (optional): submission/engine.py
+Creating 14431384.zip...
+Submission package created successfully.
+File: 14431384.zip
+Size: 0.48 MB
+Files included: 12
+```
+`14431384.zip` = 501,967 bytes (0.48 MB; the limit is 2 MB). Full stdout: `logs/stage0_create_submission_stdout.txt`.
+Unzipped into `docker_test\14431384\` (12 files: the weights are 409,561 bytes, uv.lock 358,367).
+
+Docker build / `run --network=none` / `run` / torch check inside the container: NOT RUN YET.
+Docker Desktop cannot start until the laptop is restarted (Problem 3).
+
+## 7. Commit
+
+`bbf0c5d Stage 0: environment setup, STUDENT_ID, CUDA index for Windows` on branch `work` (local only, not pushed).
+Files: `.gitignore` (+`docker_test/`, `*.zip`; `data/` was already there), `pyproject.toml`, `uv.lock`,
+`submission/STUDENT_ID.py`.
+
+## Timings
+
+- One epoch of the example MLP (48k train + 12k val, batch 32, seed 0), timed separately, weights not saved:
+  `USE_GPU=False: 6.1s`, `USE_GPU=True: 4.4s`. Such a small model is limited by the per-sample PIL->tensor
+  data loading, so the GPU gain is small here; expect a larger gap with a CNN.
+- `uv sync` with the CUDA wheels: ~112 s (2.4 GiB torch download); `model_calls.py`: 7.7 s.
+
+## Problems and fixes
+
+1. **uv version mismatch (fixed).** The local uv was 0.9.24 (pip-installed in Anaconda base), but the
+   Dockerfile pins `uv==0.13.6` and the upstream lock is `revision = 5`. uv 0.9.24 rewrote the lock
+   down to `revision = 3` (about 1000 changed lines), which risks `uv sync --locked` failing in Docker.
+   Fix: reverted pyproject.toml/uv.lock, ran `D:\anaconda3\python.exe -m pip install "uv==0.13.6"`
+   (rollback: `pip install uv==0.9.24`), then redid `uv sync` + `uv add --dev notebook`. The lock now
+   stays at revision 5, with only additive changes.
+   (The official installer was not used: it installs into `%USERPROFILE%\.local\bin`, which is on the
+   user PATH, and Anaconda's `Scripts` is on the machine PATH, which comes first, so the old uv would
+   still have been picked.)
+2. **Running the repo's scripts on the host was blocked** by Claude Code's auto-mode permission check
+   ("Code from External"). Fixed: the student approved it ("两个都可以"), and steps 5-6 then ran.
+3. **Docker Desktop 4.81.0 crashes on startup**:
+   `initializing Inference manager: listening on unix://C:/Users/江枫/AppData/Local/Docker/run/dockerInference:
+   remove ...: The file cannot be accessed by the system.`
+   Cause: stale 0-byte socket files (reparse points) from 2026-10-09 in `%LOCALAPPDATA%\Docker\run\`
+   (`dockerInference`, `dockerEthernetVfkit`, `userAnalyticsOtlpHttp.sock`); `fsutil` gives "Error 1920".
+   The WSL distro `docker-desktop` is Stopped.
+   Tried, with the student's OK: quit Docker Desktop (all docker processes stopped), then `Remove-Item -Force`,
+   `cmd /c del /f /q` and `fsutil reparsepoint delete` on the three files. All failed with
+   "The file cannot be accessed by the system" (Error 1920), so the files are still there.
+   Not fixed yet: **restart the laptop**, then delete the three files (or check they are gone) and start
+   Docker Desktop. Docker Desktop is currently quit.
+   Do NOT press "Reset to factory defaults" (wipes images and settings).
+4. Git warns "LF will be replaced by CRLF" for pyproject.toml/uv.lock (uv writes LF, `core.autocrlf=true`).
+   Harmless: the repo stores LF.
+
+## To finish after the laptop restart
+
+```powershell
+# 1. Clear the stale sockets (should now succeed), then start Docker Desktop and wait for "Engine running"
+Remove-Item -Force "$env:LOCALAPPDATA\Docker\run\dockerInference","$env:LOCALAPPDATA\Docker\run\dockerEthernetVfkit","$env:LOCALAPPDATA\Docker\run\userAnalyticsOtlpHttp.sock"
+& "C:\Program Files\Docker\Docker\Docker Desktop.exe"
+docker info
+
+# 2. Step 6 Docker checks
+cd "E:\UK\上学期\Machine Learning\code assignment\docker_test\14431384"
+docker build -t test .
+docker run --rm --network=none test
+docker run --rm test
+docker run --rm test uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available())"   # expect 2.14.1+cpu False
+```
