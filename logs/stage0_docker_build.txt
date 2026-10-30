@@ -1,0 +1,148 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 902B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 1.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2.74kB done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 796.99kB 0.1s done
+#4 DONE 0.2s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+#5 resolve docker.io/library/python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159 0.1s done
+#5 sha256:acca7542dfc736e9ce20cbefc58b2d09822276d15d4a0c531531a6f1b057928e 251B / 251B 0.1s done
+#5 sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3 1.05MB / 12.12MB 0.3s
+#5 sha256:3eb77115150676568f88e2957181b8f7e3014e797f1ce8cd640086dfbed45e35 0B / 1.29MB 0.2s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 0B / 29.86MB 0.2s
+#5 sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3 4.19MB / 12.12MB 0.5s
+#5 sha256:3eb77115150676568f88e2957181b8f7e3014e797f1ce8cd640086dfbed45e35 1.29MB / 1.29MB 0.4s done
+#5 sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3 7.34MB / 12.12MB 0.6s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 2.10MB / 29.86MB 0.5s
+#5 sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3 8.39MB / 12.12MB 0.8s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 4.19MB / 29.86MB 0.6s
+#5 sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3 10.49MB / 12.12MB 0.9s
+#5 sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3 12.12MB / 12.12MB 1.0s done
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 7.34MB / 29.86MB 0.9s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 9.44MB / 29.86MB 1.1s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 11.53MB / 29.86MB 1.2s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 13.63MB / 29.86MB 1.4s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 15.73MB / 29.86MB 1.5s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 17.83MB / 29.86MB 1.7s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 19.92MB / 29.86MB 1.8s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 22.02MB / 29.86MB 2.0s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 24.12MB / 29.86MB 2.1s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 26.21MB / 29.86MB 2.3s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 28.31MB / 29.86MB 2.4s
+#5 sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 29.86MB / 29.86MB 2.5s done
+#5 extracting sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5
+#5 extracting sha256:6fc242d221a673263eabd14a9ad9584d3177c96e5cb504c891497338e2f912f5 0.4s done
+#5 DONE 3.3s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+#5 extracting sha256:3eb77115150676568f88e2957181b8f7e3014e797f1ce8cd640086dfbed45e35 0.1s done
+#5 extracting sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3
+#5 extracting sha256:f574edac59d9f092df596f54e5b52656c803fd3ae30825b8ee5a189ed05f63d3 0.2s done
+#5 DONE 3.6s
+
+#5 [1/8] FROM docker.io/library/python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+#5 extracting sha256:acca7542dfc736e9ce20cbefc58b2d09822276d15d4a0c531531a6f1b057928e 0.0s done
+#5 DONE 3.6s
+
+#6 [2/8] WORKDIR /app
+#6 DONE 0.2s
+
+#7 [3/8] RUN pip install uv==0.13.6
+#7 1.268 Collecting uv==0.13.6
+#7 1.354   Downloading uv-0.13.6-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+#7 1.391 Downloading uv-0.13.6-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.3 MB)
+#7 2.716    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17.3/17.3 MB 13.2 MB/s eta 0:00:00
+#7 2.732 Installing collected packages: uv
+#7 2.887 Successfully installed uv-0.13.6
+#7 2.887 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#7 2.976 
+#7 2.976 [notice] A new release of pip is available: 25.0.1 -> 26.2.2
+#7 2.976 [notice] To update, run: pip install --upgrade pip
+#7 DONE 3.1s
+
+#8 [4/8] COPY pyproject.toml uv.lock ./
+#8 DONE 0.1s
+
+#9 [5/8] RUN uv sync --locked
+#9 0.276 Using CPython 3.12.16 interpreter at: /usr/local/bin/python3
+#9 0.276 Creating virtual environment at: .venv
+#9 0.279 Resolved 122 packages in 0.87ms
+#9 0.335 Downloading setuptools (1.1MiB)
+#9 0.347 Downloading networkx (1.9MiB)
+#9 0.347 Downloading scikit-learn (9.0MiB)
+#9 0.347 Downloading pandas (11.8MiB)
+#9 0.348 Downloading sympy (6.0MiB)
+#9 0.488 Downloading numpy (15.9MiB)
+#9 0.488 Downloading scipy (34.0MiB)
+#9 0.498 Downloading pillow (6.7MiB)
+#9 0.508 Downloading torch (187.2MiB)
+#9 0.518 Downloading torchvision (1.6MiB)
+#9 0.825  Downloaded torchvision
+#9 1.213  Downloaded setuptools
+#9 1.644  Downloaded networkx
+#9 3.438  Downloaded sympy
+#9 3.908  Downloaded pillow
+#9 4.429  Downloaded scikit-learn
+#9 5.035  Downloaded pandas
+#9 5.816  Downloaded numpy
+#9 6.969  Downloaded scipy
+#9 14.86  Downloaded torch
+#9 14.86 Prepared 22 packages in 14.57s
+#9 15.05 Installed 22 packages in 188ms
+#9 15.05  + filelock==3.20.0
+#9 15.05  + fsspec==2025.10.0
+#9 15.05  + jinja2==3.1.6
+#9 15.05  + joblib==1.5.2
+#9 15.05  + markupsafe==3.0.3
+#9 15.05  + mpmath==1.3.0
+#9 15.05  + networkx==3.5
+#9 15.05  + numpy==2.3.4
+#9 15.05  + pandas==2.3.3
+#9 15.05  + pillow==12.0.0
+#9 15.05  + python-dateutil==2.9.0.post0
+#9 15.05  + pytz==2025.2
+#9 15.05  + scikit-learn==1.7.2
+#9 15.05  + scipy==1.16.3
+#9 15.05  + setuptools==80.9.0
+#9 15.05  + six==1.17.0
+#9 15.05  + sympy==1.14.0
+#9 15.05  + threadpoolctl==3.6.0
+#9 15.05  + torch==2.14.1+cpu
+#9 15.05  + torchvision==0.29.1+cpu
+#9 15.05  + typing-extensions==4.15.0
+#9 15.05  + tzdata==2025.2
+#9 DONE 16.8s
+
+#10 [6/8] COPY submission/ ./submission/
+#10 DONE 0.2s
+
+#11 [7/8] COPY model_calls.py .
+#11 DONE 0.1s
+
+#12 [8/8] COPY utils.py .
+#12 DONE 0.1s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 20.1s done
+#13 exporting manifest sha256:5a34c51175da9f0a74830ae37ac36ecd267db021bbcc195141f3e925a37c6612 0.0s done
+#13 exporting config sha256:d6ee09ab7a3f0c48f047bfa92d39acc197108786f2086226b1815e9b726c0ac6 0.0s done
+#13 exporting attestation manifest sha256:af6275283ff9b4452de807b6e405ac1cd8084d2f3df50bb091e6b60431da78fd
+#13 exporting attestation manifest sha256:af6275283ff9b4452de807b6e405ac1cd8084d2f3df50bb091e6b60431da78fd 0.1s done
+#13 exporting manifest list sha256:df33d6df88cb3dd519dd556dd97fcf082ec6f3f79ce1a702961ed67f5d0ac32e 0.0s done
+#13 naming to docker.io/library/test:latest
+#13 naming to docker.io/library/test:latest done
+#13 unpacking to docker.io/library/test:latest
+#13 unpacking to docker.io/library/test:latest 5.2s done
+#13 DONE 25.5s

@@ -1,8 +1,8 @@
 # Stage 0: environment setup log
 
 Date: 2026-10-30, Windows 11, RTX 4070 Laptop GPU.
-Status: steps 1-5, 7 done; step 6 done up to the unzip. The Docker build/run is waiting for a laptop
-restart (Docker Desktop cannot start, see "Problems").
+Status: ALL STEPS DONE. The Docker checks passed after the student updated Docker Desktop to 4.97.0
+(see the last section, "Docker checks after Docker Desktop update"; the sections in between record the earlier attempts).
 
 ## 1. Tool versions
 
@@ -198,3 +198,74 @@ torchvision==0.29.1+cu126 ; sys_platform == 'win32'
 ```
 So the submitted lock should pass `uv sync --locked` in `python:3.12-slim` and install the +cpu builds,
 but that is not proven until a real `docker build` runs.
+
+## Docker checks after Docker Desktop update (2026-10-30 22:13)
+
+The student updated Docker Desktop: **4.81.0 -> 4.97.0** (`Docker version 29.9.2, build a82e528`). It now starts:
+it moved the old undeletable sockets aside by itself (`run\dockerEthernetVfkit.stale`,
+`run\userAnalyticsOtlpHttp.sock.stale`) and created fresh ones. The WSL distro `docker-desktop` is Running.
+`docker info`: `Server 29.9.2 | Docker Desktop | 32 CPUs`. No settings were changed and nothing was reset.
+The leftover `%LOCALAPPDATA%\Docker\run.new-20261030` (one old socket) is left in place.
+
+| Check | Result |
+|---|---|
+| `docker run --rm hello-world` | PASS: "Hello from Docker! ... appears to be working correctly." |
+| `docker build -t test .` | PASS, 52.1 s (first build, including the python:3.12-slim pull) |
+| `docker run --rm --network=none test` | PASS (training check), 6.7 s |
+| `docker run --rm test` | PIPELINE PASS, 9.3 s; ACCURACY_CHECK FAILED as expected for the 1-epoch example |
+| torch in container | PASS: `2.14.1+cpu False` |
+| `docker images test` | 1.67 GB on disk, 368 MB content size |
+
+`docker build -t test .` in `docker_test\14431384` (full log: `logs/stage0_docker_build.txt`). Key lines:
+```
+#7 [3/8] RUN pip install uv==0.13.6
+#7 2.887 Successfully installed uv-0.13.6
+#9 [5/8] RUN uv sync --locked
+#9 0.279 Resolved 122 packages in 0.87ms
+#9 0.508 Downloading torch (187.2MiB)
+#9 15.05 Installed 22 packages in 188ms
+#9 15.05  + torch==2.14.1+cpu
+#9 15.05  + torchvision==0.29.1+cpu
+#9 DONE 16.8s
+#13 naming to docker.io/library/test:latest done
+BUILD EXIT=0  ELAPSED=52.1s
+```
+So the laptop's exact `uv.lock` (sha256 494e341d578f9d32...) passes `uv sync --locked` with uv 0.13.6 and installs the CPU builds.
+
+`docker run --rm --network=none test` (exit 0):
+```
+Using device: cpu
+Epoch [1/1], Training Loss: 2.3544
+Epoch [1/1], Val Loss: 2.3762, Accuracy: 0.0000
+STUDENT_ID: 14431384
+PARAMETERS: 101770
+TRAINING_CHECK: PASSED
+Well done! Your model passed the training checks.
+   To check that inference works, we need to give Docker network access to download the test dataset.
+   Please run this again with network access:
+       docker run test
+```
+
+`docker run --rm test` (exit 0; download progress lines removed, full output in `logs/stage0_docker_run_network.txt`):
+```
+Using device: cpu
+Epoch [1/1], Training Loss: 2.3568
+Epoch [1/1], Val Loss: 2.4527, Accuracy: 0.0000
+STUDENT_ID: 14431384
+ACCURACY_CHECK: FAILED
+PARAMETERS: 101770
+TRAINING_CHECK: PASSED
+```
+This matches the local `uv run model_calls.py` result. ACCURACY_CHECK FAILED and 101,770 params are expected for the 1-epoch example model.
+
+Torch inside the container:
+```
+> docker run --rm test uv run python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+2.14.1+cpu False
+```
+
+`docker images test`:
+```
+IMAGE         ID             DISK USAGE   CONTENT SIZE   EXTRA
+test:latest   df33d6df88cb       1.67GB          368MB
+```
