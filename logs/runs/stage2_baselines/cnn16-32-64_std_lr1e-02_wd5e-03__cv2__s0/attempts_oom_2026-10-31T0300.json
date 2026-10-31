@@ -1,0 +1,26 @@
+[
+  {
+    "started_at": "2026-10-31T03:00:30+00:00",
+    "ended_at": "2026-10-31T03:00:54+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: RuntimeError: CUDA error: CUBLAS_STATUS_NOT_SUPPORTED when calling `cublasLtMatmulAlgoGetHeuristic( ltHandle, computeDesc.descriptor(), Adesc.descriptor(), Bdesc.descriptor(), Cdesc.descriptor(), Ddesc_raw, preference.descriptor(), 1, &heuristicResult, &returnedResult)`",
+    "seconds": 24.0
+  },
+  {
+    "started_at": "2026-10-31T03:02:12+00:00",
+    "ended_at": "2026-10-31T03:02:42+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.",
+    "seconds": 30.0
+  },
+  {
+    "started_at": "2026-10-31T03:04:10+00:00",
+    "ended_at": "2026-10-31T03:04:37+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: RuntimeError: bad allocation",
+    "seconds": 27.0
+  }
+]

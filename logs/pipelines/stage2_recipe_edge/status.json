@@ -1,0 +1,34 @@
+{
+  "plan": "stage2_recipe_edge",
+  "plan_file": "experiments\\plans\\stage2_recipe_edge.py",
+  "argv": [
+    "experiments\\plans\\stage2_recipe_edge.py",
+    "3"
+  ],
+  "task_name": "COMP64501-stage2_recipe_edge",
+  "pid": 53716,
+  "state": "finished",
+  "first_started_at": "2026-10-31T02:58:43+00:00",
+  "started_at": "2026-10-31T02:58:43+00:00",
+  "restarts": {},
+  "stage": "cv",
+  "stage_index": 1,
+  "n_stages": 2,
+  "done": 10,
+  "total": 10,
+  "failed": 0,
+  "running": [],
+  "stages_finished": [
+    "edge",
+    "cv"
+  ],
+  "message": "finished: 26/26 runs completed",
+  "last_heartbeat": "2026-10-31T03:30:39+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 26,
+    "completed": 26,
+    "missing": []
+  }
+}

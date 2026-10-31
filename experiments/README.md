@@ -43,6 +43,12 @@ powershell -ExecutionPolicy Bypass -File experiments\launch.ps1 -Plan experiment
 
 - **Resume** after a crash, reboot or stop: run the same `launch.ps1` command again. Completed runs
   (`summary.json` present, same config) are skipped; runs left half-done are marked interrupted and rerun.
+  A run that already used its 3 attempts is reported as failed and not retried; to give it new attempts
+  (e.g. after fixing the cause), rename its `attempts.json` (keep it as the record) and relaunch.
+- **One pipeline at a time, at most `-Parallel 4`.** Each run spawns 4 DataLoader workers, and every
+  process commits memory for torch/CUDA. Two pipelines at `-Parallel 3` (6 runs) used up the Windows commit
+  limit (32 GB RAM, about 49 GB with the page file) on 2026-10-31: 8 runs failed with `MemoryError`,
+  error 1455 ("paging file too small") and CUDA initialisation errors.
 - **Stop**: `Stop-ScheduledTask -TaskName COMP64501-<plan>`, then kill any leftover `python.exe` run processes.
 - **Remove the tasks** when done: `Unregister-ScheduledTask -TaskName COMP64501-<plan> -Confirm:$false`
   (and `COMP64501-watchdog`).

@@ -1,0 +1,26 @@
+[
+  {
+    "started_at": "2026-10-31T03:00:33+00:00",
+    "ended_at": "2026-10-31T03:01:48+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_41212_3168028343_1758>, error code: <1455>",
+    "seconds": 75.1
+  },
+  {
+    "started_at": "2026-10-31T03:03:06+00:00",
+    "ended_at": "2026-10-31T03:03:36+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.",
+    "seconds": 30.0
+  },
+  {
+    "started_at": "2026-10-31T03:04:37+00:00",
+    "ended_at": "2026-10-31T03:05:04+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: RuntimeError: bad allocation",
+    "seconds": 27.0
+  }
+]

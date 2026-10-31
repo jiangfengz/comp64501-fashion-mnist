@@ -1,0 +1,30 @@
+{
+  "run_id": "mlp128_plain__holdout__s2",
+  "name": "mlp128_plain",
+  "model": {
+    "arch": "mlp",
+    "hidden_size": 128
+  },
+  "train": {
+    "n_epochs": 15,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "optimizer": "adam",
+    "weight_decay": 0.0,
+    "scheduler": null,
+    "augment": "none",
+    "num_workers": 4,
+    "amp": true
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 2,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": null,
+  "tags": {
+    "group": "reference",
+    "recipe": "plain"
+  },
+  "plan": "stage2_baselines"
+}

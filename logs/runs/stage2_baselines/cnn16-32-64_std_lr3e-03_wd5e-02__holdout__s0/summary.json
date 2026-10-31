@@ -1,0 +1,62 @@
+{
+  "run_id": "cnn16-32-64_std_lr3e-03_wd5e-02__holdout__s0",
+  "plan": "stage2_baselines",
+  "name": "cnn16-32-64_std_lr3e-03_wd5e-02",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 24058,
+  "final_val_acc": 0.921,
+  "final_val_loss": 0.21677726358175278,
+  "best_val_acc": 0.9213,
+  "best_epoch": 28,
+  "final_train_loss": 0.220075085797371,
+  "final_train_acc": 0.9205729166666666,
+  "n_epochs": 30,
+  "train_time_s": 166.4,
+  "time_per_epoch_s": 5.45,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "1554e37+dirty",
+  "config_hash": "c06aff644f02",
+  "finished_at": "2026-10-31T02:47:06+00:00",
+  "model": {
+    "arch": "simple_cnn",
+    "channels": [
+      16,
+      32,
+      64
+    ]
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 4,
+    "amp": true,
+    "learning_rate": 0.003,
+    "weight_decay": 0.05
+  },
+  "tags": {
+    "group": "recipe",
+    "recipe": "standard",
+    "lr": 0.003,
+    "wd": 0.05
+  },
+  "reloaded_val_acc": 0.921,
+  "reloaded_val_loss": 0.21677726358175278,
+  "val_acc_per_class": [
+    0.891,
+    0.988,
+    0.88,
+    0.922,
+    0.865,
+    0.96,
+    0.768,
+    0.972,
+    0.987,
+    0.977
+  ]
+}

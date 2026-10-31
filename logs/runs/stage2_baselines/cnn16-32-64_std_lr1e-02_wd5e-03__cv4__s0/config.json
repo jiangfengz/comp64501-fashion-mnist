@@ -1,0 +1,36 @@
+{
+  "run_id": "cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0",
+  "name": "cnn16-32-64_std_lr1e-02_wd5e-03",
+  "model": {
+    "arch": "simple_cnn",
+    "channels": [
+      16,
+      32,
+      64
+    ]
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 4,
+    "amp": true,
+    "learning_rate": 0.01,
+    "weight_decay": 0.005
+  },
+  "split": "cv",
+  "fold": 4,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "group": "baseline",
+    "recipe": "standard",
+    "lr": 0.01,
+    "wd": 0.005
+  },
+  "plan": "stage2_baselines"
+}

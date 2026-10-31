@@ -1,0 +1,86 @@
+{
+  "rule": "highest mean final hold-out val acc over 2 seeds, cnn16-32-64, 3x3 grid of lr x wd",
+  "learning_rate": 0.01,
+  "weight_decay": 0.005,
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 4,
+    "amp": true,
+    "learning_rate": 0.01,
+    "weight_decay": 0.005
+  },
+  "best_mean": 0.9251,
+  "best_std": 0.0012727922061358025,
+  "grid_edges": [
+    "lr 0.01 at the edge of the grid"
+  ],
+  "grid": [
+    {
+      "lr": 0.001,
+      "wd": 0.0005,
+      "mean": 0.91215,
+      "std": 0.0010606601717798615,
+      "count": 2
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.005,
+      "mean": 0.91095,
+      "std": 7.071067811864696e-05,
+      "count": 2
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.05,
+      "mean": 0.9124,
+      "std": 0.00028284271247458785,
+      "count": 2
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.0005,
+      "mean": 0.92085,
+      "std": 0.002050609665440958,
+      "count": 2
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.005,
+      "mean": 0.921,
+      "std": 0.0012727922061358025,
+      "count": 2
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.05,
+      "mean": 0.92105,
+      "std": 7.071067811864696e-05,
+      "count": 2
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.0005,
+      "mean": 0.92405,
+      "std": 0.0012020815280171554,
+      "count": 2
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.005,
+      "mean": 0.9251,
+      "std": 0.0012727922061358025,
+      "count": 2
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.05,
+      "mean": 0.92395,
+      "std": 0.0006363961030679405,
+      "count": 2
+    }
+  ]
+}

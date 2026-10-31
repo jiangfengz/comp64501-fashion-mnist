@@ -1,0 +1,20 @@
+
+===== attempt 1 started 2026-10-31T02:26:47+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/15], Training Loss: 0.5154, Training Acc: 0.8157, Val Loss: 0.4041, Val Acc: 0.8495, 14.1s
+Epoch [2/15], Training Loss: 0.3763, Training Acc: 0.8644, Val Loss: 0.3595, Val Acc: 0.8659, 3.1s
+Epoch [3/15], Training Loss: 0.3340, Training Acc: 0.8784, Val Loss: 0.3308, Val Acc: 0.8782, 3.0s
+Epoch [4/15], Training Loss: 0.3089, Training Acc: 0.8876, Val Loss: 0.3293, Val Acc: 0.8818, 3.0s
+Epoch [5/15], Training Loss: 0.2888, Training Acc: 0.8932, Val Loss: 0.3195, Val Acc: 0.8809, 3.1s
+Epoch [6/15], Training Loss: 0.2739, Training Acc: 0.8984, Val Loss: 0.3108, Val Acc: 0.8877, 3.1s
+Epoch [7/15], Training Loss: 0.2592, Training Acc: 0.9052, Val Loss: 0.3089, Val Acc: 0.8871, 3.1s
+Epoch [8/15], Training Loss: 0.2480, Training Acc: 0.9084, Val Loss: 0.3078, Val Acc: 0.8864, 3.0s
+Epoch [9/15], Training Loss: 0.2350, Training Acc: 0.9135, Val Loss: 0.3008, Val Acc: 0.8914, 3.2s
+Epoch [10/15], Training Loss: 0.2275, Training Acc: 0.9158, Val Loss: 0.3327, Val Acc: 0.8780, 3.0s
+Epoch [11/15], Training Loss: 0.2157, Training Acc: 0.9205, Val Loss: 0.2975, Val Acc: 0.8946, 3.0s
+Epoch [12/15], Training Loss: 0.2087, Training Acc: 0.9237, Val Loss: 0.3067, Val Acc: 0.8905, 3.0s
+Epoch [13/15], Training Loss: 0.1982, Training Acc: 0.9264, Val Loss: 0.3139, Val Acc: 0.8884, 3.2s
+Epoch [14/15], Training Loss: 0.1920, Training Acc: 0.9284, Val Loss: 0.3172, Val Acc: 0.8934, 3.1s
+Epoch [15/15], Training Loss: 0.1865, Training Acc: 0.9309, Val Loss: 0.3095, Val Acc: 0.8966, 3.3s
+COMPLETED mlp120_plain__holdout__s0: final val acc 0.8966, 95410 params, 60.1 s

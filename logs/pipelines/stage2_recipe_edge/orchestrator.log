@@ -1,0 +1,124 @@
+[2026-10-31T02:58:43+00:00] orchestrator started (pid 53716), plan stage2_recipe_edge
+[2026-10-31T02:58:43+00:00] stage edge: 16 runs planned, 0 already done, 0 failed before, 16 to run, parallel 3
+[2026-10-31T02:58:43+00:00] start cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s0 (attempt 1, pid 54852, timeout 900 s)
+[2026-10-31T02:58:43+00:00] start cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s1 (attempt 1, pid 42964, timeout 900 s)
+[2026-10-31T02:58:43+00:00] start cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s0 (attempt 1, pid 42064, timeout 900 s)
+[2026-10-31T02:59:31+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_49296_1377352498_334>, error code: <1455>
+[2026-10-31T02:59:31+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s1 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_53188_3696433365_354>, error code: <1455>
+[2026-10-31T02:59:31+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_41740_316142770_352>, error code: <1455>
+[2026-10-31T02:59:31+00:00] start cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s1 (attempt 1, pid 46328, timeout 900 s)
+[2026-10-31T02:59:31+00:00] start cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s0 (attempt 1, pid 47232, timeout 900 s)
+[2026-10-31T02:59:31+00:00] start cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s1 (attempt 1, pid 56908, timeout 900 s)
+[2026-10-31T02:59:58+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s1 after failed (attempt 1 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T02:59:58+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s0 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T02:59:58+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s1 after failed (attempt 1 of 3): exit code 1: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 6.88 GiB is free. Of the allocated memory 691.00 KiB is allocated by PyTorch, and 1.33 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+[2026-10-31T02:59:58+00:00] start cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s0 (attempt 1, pid 54472, timeout 900 s)
+[2026-10-31T02:59:58+00:00] start cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s1 (attempt 1, pid 53892, timeout 900 s)
+[2026-10-31T02:59:58+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s0 (attempt 1, pid 54140, timeout 900 s)
+[2026-10-31T03:00:28+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s0 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:00:28+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s1 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorAlreadyMapped' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:00:28+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s0 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:00:28+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s1 (attempt 1, pid 58228, timeout 900 s)
+[2026-10-31T03:00:28+00:00] start cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s0 (attempt 1, pid 58244, timeout 900 s)
+[2026-10-31T03:00:28+00:00] start cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s1 (attempt 1, pid 58280, timeout 900 s)
+[2026-10-31T03:00:52+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s1 after failed (attempt 1 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T03:00:52+00:00] start mlp120_std_lr1e-03_wd5e-03__holdout__s0 (attempt 1, pid 48480, timeout 900 s)
+[2026-10-31T03:00:55+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s1 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:00:55+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s0 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:00:55+00:00] start mlp120_std_lr1e-03_wd5e-03__holdout__s1 (attempt 1, pid 49760, timeout 900 s)
+[2026-10-31T03:00:55+00:00] start mlp120_std_lr3e-03_wd5e-03__holdout__s0 (attempt 1, pid 50944, timeout 900 s)
+[2026-10-31T03:01:19+00:00] retry mlp120_std_lr1e-03_wd5e-03__holdout__s1 after failed (attempt 1 of 3): exit code 1: MemoryError
+[2026-10-31T03:01:20+00:00] start mlp120_std_lr3e-03_wd5e-03__holdout__s1 (attempt 1, pid 54216, timeout 900 s)
+[2026-10-31T03:01:47+00:00] retry mlp120_std_lr1e-03_wd5e-03__holdout__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_42652_2530211118_1210>, error code: <1455>
+[2026-10-31T03:01:47+00:00] retry mlp120_std_lr3e-03_wd5e-03__holdout__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_47780_3177303412_1000>, error code: <1455>
+[2026-10-31T03:01:47+00:00] start cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s0 (attempt 2, pid 57584, timeout 900 s)
+[2026-10-31T03:01:47+00:00] start cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s1 (attempt 2, pid 57564, timeout 900 s)
+[2026-10-31T03:02:14+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s1 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:02:14+00:00] start cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s0 (attempt 2, pid 47348, timeout 900 s)
+[2026-10-31T03:02:41+00:00] retry mlp120_std_lr3e-03_wd5e-03__holdout__s1 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_54140_1226360795_2422>, error code: <1455>
+[2026-10-31T03:02:41+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:02:41+00:00] start cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s1 (attempt 2, pid 58308, timeout 900 s)
+[2026-10-31T03:02:41+00:00] start cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s0 (attempt 2, pid 47816, timeout 900 s)
+[2026-10-31T03:02:44+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s0 after failed (attempt 2 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_51688_1927578909_930>, error code: <1455>
+[2026-10-31T03:02:44+00:00] start cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s1 (attempt 2, pid 54764, timeout 900 s)
+[2026-10-31T03:03:08+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s0 after failed (attempt 2 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T03:03:08+00:00] start cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s0 (attempt 2, pid 54740, timeout 900 s)
+[2026-10-31T03:03:38+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s1 after failed (attempt 2 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_50436_829169274_994>, error code: <1455>
+[2026-10-31T03:03:38+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:03:38+00:00] start cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s1 (attempt 2, pid 47476, timeout 900 s)
+[2026-10-31T03:03:38+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s0 (attempt 2, pid 44532, timeout 900 s)
+[2026-10-31T03:04:11+00:00] retry cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s1 after failed (attempt 2 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_50904_1768026070_2284>, error code: <1455>
+[2026-10-31T03:04:11+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s1 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:04:11+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s0 after failed (attempt 2 of 3): exit code 1: RuntimeError: FIND was unable to find an engine to execute this computation
+[2026-10-31T03:04:11+00:00] start cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s1 (attempt 2, pid 48148, timeout 900 s)
+[2026-10-31T03:04:11+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s1 (attempt 2, pid 57556, timeout 900 s)
+[2026-10-31T03:04:11+00:00] start cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s0 (attempt 2, pid 53652, timeout 900 s)
+[2026-10-31T03:04:35+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s1 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:04:35+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s1 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:04:35+00:00] retry cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s0 after failed (attempt 2 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T03:04:35+00:00] start mlp120_std_lr1e-03_wd5e-03__holdout__s1 (attempt 2, pid 60932, timeout 900 s)
+[2026-10-31T03:04:35+00:00] start mlp120_std_lr1e-03_wd5e-03__holdout__s0 (attempt 2, pid 60892, timeout 900 s)
+[2026-10-31T03:04:35+00:00] start mlp120_std_lr3e-03_wd5e-03__holdout__s0 (attempt 2, pid 42476, timeout 900 s)
+[2026-10-31T03:05:02+00:00] retry mlp120_std_lr1e-03_wd5e-03__holdout__s1 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:05:02+00:00] retry mlp120_std_lr1e-03_wd5e-03__holdout__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:05:02+00:00] retry mlp120_std_lr3e-03_wd5e-03__holdout__s0 after failed (attempt 2 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_60752_2103929532_0>, error code: <1455>
+[2026-10-31T03:05:02+00:00] start cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s1 (attempt 3, pid 57560, timeout 900 s)
+[2026-10-31T03:05:02+00:00] start mlp120_std_lr3e-03_wd5e-03__holdout__s1 (attempt 2, pid 63288, timeout 900 s)
+[2026-10-31T03:05:02+00:00] start cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s0 (attempt 3, pid 63352, timeout 900 s)
+[2026-10-31T03:07:53+00:00] done  mlp120_std_lr3e-03_wd5e-03__holdout__s1: final val acc 0.8812, 159.9 s
+[2026-10-31T03:07:53+00:00] start cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s0 (attempt 3, pid 54696, timeout 900 s)
+[2026-10-31T03:08:02+00:00] done  cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s0: final val acc 0.9253, 170.1 s
+[2026-10-31T03:08:02+00:00] start cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s0 (attempt 3, pid 62200, timeout 900 s)
+[2026-10-31T03:08:05+00:00] done  cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s1: final val acc 0.9263, 171.4 s
+[2026-10-31T03:08:05+00:00] start cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s1 (attempt 3, pid 43800, timeout 900 s)
+[2026-10-31T03:10:59+00:00] done  cnn16-32-64_std_lr2e-02_wd5e-04__holdout__s0: final val acc 0.9246, 173.7 s
+[2026-10-31T03:10:59+00:00] start cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s0 (attempt 3, pid 60744, timeout 900 s)
+[2026-10-31T03:11:05+00:00] done  cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s0: final val acc 0.9247, 174.3 s
+[2026-10-31T03:11:05+00:00] start cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s1 (attempt 3, pid 62896, timeout 900 s)
+[2026-10-31T03:11:08+00:00] done  cnn16-32-64_std_lr2e-02_wd5e-03__holdout__s1: final val acc 0.9237, 174.6 s
+[2026-10-31T03:11:08+00:00] start cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s1 (attempt 3, pid 58892, timeout 900 s)
+[2026-10-31T03:13:53+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s0: final val acc 0.9262, 165.1 s
+[2026-10-31T03:13:53+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s0 (attempt 3, pid 61740, timeout 900 s)
+[2026-10-31T03:13:59+00:00] done  cnn16-32-64_std_lr2e-02_wd5e-02__holdout__s1: final val acc 0.926, 165.6 s
+[2026-10-31T03:13:59+00:00] start cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s1 (attempt 3, pid 52200, timeout 900 s)
+[2026-10-31T03:14:02+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-04__holdout__s1: final val acc 0.9261, 166.3 s
+[2026-10-31T03:14:02+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s1 (attempt 3, pid 48104, timeout 900 s)
+[2026-10-31T03:17:08+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s0: final val acc 0.925, 184.6 s
+[2026-10-31T03:17:08+00:00] start cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s0 (attempt 3, pid 57960, timeout 900 s)
+[2026-10-31T03:17:17+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s1: final val acc 0.9237, 188.3 s
+[2026-10-31T03:17:17+00:00] start mlp120_std_lr1e-03_wd5e-03__holdout__s1 (attempt 3, pid 56896, timeout 900 s)
+[2026-10-31T03:17:20+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-03__holdout__s1: final val acc 0.928, 188.4 s
+[2026-10-31T03:17:20+00:00] start mlp120_std_lr1e-03_wd5e-03__holdout__s0 (attempt 3, pid 61656, timeout 900 s)
+[2026-10-31T03:20:08+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-02__holdout__s0: final val acc 0.9236, 171.0 s
+[2026-10-31T03:20:08+00:00] done  mlp120_std_lr1e-03_wd5e-03__holdout__s1: final val acc 0.8804, 162.3 s
+[2026-10-31T03:20:08+00:00] start mlp120_std_lr3e-03_wd5e-03__holdout__s0 (attempt 3, pid 59224, timeout 900 s)
+[2026-10-31T03:20:11+00:00] done  mlp120_std_lr1e-03_wd5e-03__holdout__s0: final val acc 0.8807, 161.5 s
+[2026-10-31T03:22:05+00:00] done  mlp120_std_lr3e-03_wd5e-03__holdout__s0: final val acc 0.8859, 110.3 s
+[2026-10-31T03:22:06+00:00] standard recipe over the full grid: lr 0.05, wd 0.005 (0.9265); MLP best lr 0.003 (0.8836)
+[2026-10-31T03:22:06+00:00] stage cv: 10 runs planned, 0 already done, 0 failed before, 10 to run, parallel 3
+[2026-10-31T03:22:06+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__cv0__s0 (attempt 1, pid 57064, timeout 900 s)
+[2026-10-31T03:22:06+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__cv1__s0 (attempt 1, pid 53876, timeout 900 s)
+[2026-10-31T03:22:06+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__cv2__s0 (attempt 1, pid 3352, timeout 900 s)
+[2026-10-31T03:24:24+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-03__cv0__s0: final val acc 0.9186666666666666, 131.0 s
+[2026-10-31T03:24:24+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-03__cv1__s0: final val acc 0.927, 131.3 s
+[2026-10-31T03:24:24+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-03__cv2__s0: final val acc 0.9208333333333333, 131.3 s
+[2026-10-31T03:24:24+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__cv3__s0 (attempt 1, pid 46660, timeout 900 s)
+[2026-10-31T03:24:24+00:00] start cnn16-32-64_std_lr5e-02_wd5e-03__cv4__s0 (attempt 1, pid 50364, timeout 900 s)
+[2026-10-31T03:24:24+00:00] start mlp120_std_lr3e-03_wd5e-03__cv0__s0 (attempt 1, pid 51716, timeout 900 s)
+[2026-10-31T03:26:39+00:00] done  mlp120_std_lr3e-03_wd5e-03__cv0__s0: final val acc 0.8744166666666666, 127.2 s
+[2026-10-31T03:26:39+00:00] start mlp120_std_lr3e-03_wd5e-03__cv1__s0 (attempt 1, pid 49756, timeout 900 s)
+[2026-10-31T03:26:45+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-03__cv3__s0: final val acc 0.9214166666666667, 133.5 s
+[2026-10-31T03:26:45+00:00] done  cnn16-32-64_std_lr5e-02_wd5e-03__cv4__s0: final val acc 0.9245833333333333, 132.7 s
+[2026-10-31T03:26:45+00:00] start mlp120_std_lr3e-03_wd5e-03__cv2__s0 (attempt 1, pid 58872, timeout 900 s)
+[2026-10-31T03:26:45+00:00] start mlp120_std_lr3e-03_wd5e-03__cv3__s0 (attempt 1, pid 42204, timeout 900 s)
+[2026-10-31T03:28:45+00:00] done  mlp120_std_lr3e-03_wd5e-03__cv1__s0: final val acc 0.8833333333333333, 117.3 s
+[2026-10-31T03:28:45+00:00] start mlp120_std_lr3e-03_wd5e-03__cv4__s0 (attempt 1, pid 63216, timeout 900 s)
+[2026-10-31T03:28:51+00:00] done  mlp120_std_lr3e-03_wd5e-03__cv2__s0: final val acc 0.8824166666666666, 118.2 s
+[2026-10-31T03:28:51+00:00] done  mlp120_std_lr3e-03_wd5e-03__cv3__s0: final val acc 0.8806666666666667, 118.0 s
+[2026-10-31T03:30:39+00:00] done  mlp120_std_lr3e-03_wd5e-03__cv4__s0: final val acc 0.8855, 108.2 s
+[2026-10-31T03:30:39+00:00] CV summary:
+                                     mean       std  count
+name                                                      
+cnn16-32-64_std_lr5e-02_wd5e-03  0.922500  0.003288      5
+mlp120_std_lr3e-03_wd5e-03       0.881267  0.004207      5
+[2026-10-31T03:30:39+00:00] finished: 26/26 runs completed

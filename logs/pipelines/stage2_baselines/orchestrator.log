@@ -1,0 +1,201 @@
+[2026-10-31T02:25:41+00:00] orchestrator started (pid 44392), plan stage2_baselines
+[2026-10-31T02:25:41+00:00] stage baselines: 13 runs planned, 0 already done, 0 failed before, 13 to run, parallel 3
+[2026-10-31T02:25:41+00:00] start mlp128_plain__holdout__s0 (attempt 1, pid 47420, timeout 600 s)
+[2026-10-31T02:25:41+00:00] start mlp128_plain__holdout__s1 (attempt 1, pid 42976, timeout 600 s)
+[2026-10-31T02:25:41+00:00] start mlp128_plain__holdout__s2 (attempt 1, pid 44888, timeout 600 s)
+[2026-10-31T02:26:47+00:00] done  mlp128_plain__holdout__s0: final val acc 0.8912, 56.8 s
+[2026-10-31T02:26:47+00:00] done  mlp128_plain__holdout__s1: final val acc 0.8903, 56.3 s
+[2026-10-31T02:26:47+00:00] done  mlp128_plain__holdout__s2: final val acc 0.8931, 55.4 s
+[2026-10-31T02:26:47+00:00] start mlp120_plain__holdout__s0 (attempt 1, pid 53548, timeout 600 s)
+[2026-10-31T02:26:47+00:00] start mlp120_plain__holdout__s1 (attempt 1, pid 44028, timeout 600 s)
+[2026-10-31T02:26:47+00:00] start mlp120_plain__holdout__s2 (attempt 1, pid 13976, timeout 600 s)
+[2026-10-31T02:27:53+00:00] done  mlp120_plain__holdout__s2: final val acc 0.8912, 59.6 s
+[2026-10-31T02:27:53+00:00] start cnn16-32-64_plain__holdout__s0 (attempt 1, pid 44936, timeout 600 s)
+[2026-10-31T02:27:56+00:00] done  mlp120_plain__holdout__s0: final val acc 0.8966, 60.1 s
+[2026-10-31T02:27:56+00:00] done  mlp120_plain__holdout__s1: final val acc 0.8942, 59.9 s
+[2026-10-31T02:27:56+00:00] start cnn16-32-64_plain__holdout__s1 (attempt 1, pid 48044, timeout 600 s)
+[2026-10-31T02:27:56+00:00] start cnn16-32-64_plain__holdout__s2 (attempt 1, pid 51452, timeout 600 s)
+[2026-10-31T02:29:08+00:00] done  cnn16-32-64_plain__holdout__s0: final val acc 0.9024, 66.8 s
+[2026-10-31T02:29:08+00:00] start mlp120_plain_e60__holdout__s0 (attempt 1, pid 50988, timeout 1440 s)
+[2026-10-31T02:29:14+00:00] done  cnn16-32-64_plain__holdout__s1: final val acc 0.9028, 68.6 s
+[2026-10-31T02:29:14+00:00] done  cnn16-32-64_plain__holdout__s2: final val acc 0.9041, 68.2 s
+[2026-10-31T02:29:14+00:00] start mlp120_plain_e60__holdout__s1 (attempt 1, pid 41288, timeout 1440 s)
+[2026-10-31T02:29:14+00:00] start cnn16-32-64_plain_e60__holdout__s0 (attempt 1, pid 54244, timeout 1440 s)
+[2026-10-31T02:32:44+00:00] done  mlp120_plain_e60__holdout__s0: final val acc 0.8862, 208.5 s
+[2026-10-31T02:32:44+00:00] start cnn16-32-64_plain_e60__holdout__s1 (attempt 1, pid 44868, timeout 1440 s)
+[2026-10-31T02:32:53+00:00] done  mlp120_plain_e60__holdout__s1: final val acc 0.886, 210.7 s
+[2026-10-31T02:33:02+00:00] done  cnn16-32-64_plain_e60__holdout__s0: final val acc 0.9076, 218.1 s
+[2026-10-31T02:35:44+00:00] done  cnn16-32-64_plain_e60__holdout__s1: final val acc 0.9024, 171.9 s
+[2026-10-31T02:35:44+00:00] stage recipe: 18 runs planned, 0 already done, 0 failed before, 18 to run, parallel 3
+[2026-10-31T02:35:44+00:00] start cnn16-32-64_std_lr1e-03_wd5e-04__holdout__s0 (attempt 1, pid 48104, timeout 900 s)
+[2026-10-31T02:35:44+00:00] start cnn16-32-64_std_lr1e-03_wd5e-04__holdout__s1 (attempt 1, pid 49996, timeout 900 s)
+[2026-10-31T02:35:44+00:00] start cnn16-32-64_std_lr1e-03_wd5e-03__holdout__s0 (attempt 1, pid 46792, timeout 900 s)
+[2026-10-31T02:38:35+00:00] done  cnn16-32-64_std_lr1e-03_wd5e-04__holdout__s0: final val acc 0.9129, 162.4 s
+[2026-10-31T02:38:35+00:00] done  cnn16-32-64_std_lr1e-03_wd5e-04__holdout__s1: final val acc 0.9114, 162.4 s
+[2026-10-31T02:38:35+00:00] done  cnn16-32-64_std_lr1e-03_wd5e-03__holdout__s0: final val acc 0.9109, 162.2 s
+[2026-10-31T02:38:35+00:00] start cnn16-32-64_std_lr1e-03_wd5e-03__holdout__s1 (attempt 1, pid 45948, timeout 900 s)
+[2026-10-31T02:38:35+00:00] start cnn16-32-64_std_lr1e-03_wd5e-02__holdout__s0 (attempt 1, pid 46864, timeout 900 s)
+[2026-10-31T02:38:35+00:00] start cnn16-32-64_std_lr1e-03_wd5e-02__holdout__s1 (attempt 1, pid 46116, timeout 900 s)
+[2026-10-31T02:41:26+00:00] done  cnn16-32-64_std_lr1e-03_wd5e-03__holdout__s1: final val acc 0.911, 164.3 s
+[2026-10-31T02:41:26+00:00] done  cnn16-32-64_std_lr1e-03_wd5e-02__holdout__s0: final val acc 0.9126, 163.5 s
+[2026-10-31T02:41:26+00:00] done  cnn16-32-64_std_lr1e-03_wd5e-02__holdout__s1: final val acc 0.9122, 164.4 s
+[2026-10-31T02:41:26+00:00] start cnn16-32-64_std_lr3e-03_wd5e-04__holdout__s0 (attempt 1, pid 51472, timeout 900 s)
+[2026-10-31T02:41:26+00:00] start cnn16-32-64_std_lr3e-03_wd5e-04__holdout__s1 (attempt 1, pid 49352, timeout 900 s)
+[2026-10-31T02:41:26+00:00] start cnn16-32-64_std_lr3e-03_wd5e-03__holdout__s0 (attempt 1, pid 51716, timeout 900 s)
+[2026-10-31T02:44:11+00:00] done  cnn16-32-64_std_lr3e-03_wd5e-03__holdout__s0: final val acc 0.9219, 158.7 s
+[2026-10-31T02:44:11+00:00] start cnn16-32-64_std_lr3e-03_wd5e-03__holdout__s1 (attempt 1, pid 48368, timeout 900 s)
+[2026-10-31T02:44:14+00:00] done  cnn16-32-64_std_lr3e-03_wd5e-04__holdout__s0: final val acc 0.9223, 158.5 s
+[2026-10-31T02:44:14+00:00] done  cnn16-32-64_std_lr3e-03_wd5e-04__holdout__s1: final val acc 0.9194, 158.5 s
+[2026-10-31T02:44:14+00:00] start cnn16-32-64_std_lr3e-03_wd5e-02__holdout__s0 (attempt 1, pid 46748, timeout 900 s)
+[2026-10-31T02:44:14+00:00] start cnn16-32-64_std_lr3e-03_wd5e-02__holdout__s1 (attempt 1, pid 42204, timeout 900 s)
+[2026-10-31T02:47:05+00:00] done  cnn16-32-64_std_lr3e-03_wd5e-03__holdout__s1: final val acc 0.9201, 164.9 s
+[2026-10-31T02:47:05+00:00] start cnn16-32-64_std_lr1e-02_wd5e-04__holdout__s0 (attempt 1, pid 52304, timeout 900 s)
+[2026-10-31T02:47:08+00:00] done  cnn16-32-64_std_lr3e-03_wd5e-02__holdout__s0: final val acc 0.921, 166.4 s
+[2026-10-31T02:47:08+00:00] done  cnn16-32-64_std_lr3e-03_wd5e-02__holdout__s1: final val acc 0.9211, 166.3 s
+[2026-10-31T02:47:08+00:00] start cnn16-32-64_std_lr1e-02_wd5e-04__holdout__s1 (attempt 1, pid 54080, timeout 900 s)
+[2026-10-31T02:47:08+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__holdout__s0 (attempt 1, pid 53580, timeout 900 s)
+[2026-10-31T02:49:59+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-04__holdout__s0: final val acc 0.9232, 166.2 s
+[2026-10-31T02:49:59+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__holdout__s1 (attempt 1, pid 52380, timeout 900 s)
+[2026-10-31T02:50:02+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-04__holdout__s1: final val acc 0.9249, 166.9 s
+[2026-10-31T02:50:02+00:00] start cnn16-32-64_std_lr1e-02_wd5e-02__holdout__s0 (attempt 1, pid 51704, timeout 900 s)
+[2026-10-31T02:50:05+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-03__holdout__s0: final val acc 0.926, 167.7 s
+[2026-10-31T02:50:05+00:00] start cnn16-32-64_std_lr1e-02_wd5e-02__holdout__s1 (attempt 1, pid 45792, timeout 900 s)
+[2026-10-31T02:52:59+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-03__holdout__s1: final val acc 0.9242, 171.2 s
+[2026-10-31T02:53:02+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-02__holdout__s0: final val acc 0.9244, 171.2 s
+[2026-10-31T02:53:05+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-02__holdout__s1: final val acc 0.9235, 172.6 s
+[2026-10-31T02:53:06+00:00] standard recipe: lr 0.01, wd 0.005 (0.9251); lr 0.01 at the edge of the grid
+[2026-10-31T02:53:06+00:00] stage cv: 20 runs planned, 0 already done, 0 failed before, 20 to run, parallel 3
+[2026-10-31T02:53:06+00:00] start mlp120_plain__cv0__s0 (attempt 1, pid 52308, timeout 600 s)
+[2026-10-31T02:53:06+00:00] start mlp120_plain__cv1__s0 (attempt 1, pid 53888, timeout 600 s)
+[2026-10-31T02:53:06+00:00] start mlp120_plain__cv2__s0 (attempt 1, pid 49644, timeout 600 s)
+[2026-10-31T02:54:12+00:00] done  mlp120_plain__cv0__s0: final val acc 0.8835833333333334, 58.4 s
+[2026-10-31T02:54:12+00:00] done  mlp120_plain__cv1__s0: final val acc 0.8868333333333334, 58.9 s
+[2026-10-31T02:54:12+00:00] done  mlp120_plain__cv2__s0: final val acc 0.88675, 58.7 s
+[2026-10-31T02:54:12+00:00] start mlp120_plain__cv3__s0 (attempt 1, pid 50208, timeout 600 s)
+[2026-10-31T02:54:12+00:00] start mlp120_plain__cv4__s0 (attempt 1, pid 45936, timeout 600 s)
+[2026-10-31T02:54:12+00:00] start mlp120_std_lr1e-02_wd5e-03__cv0__s0 (attempt 1, pid 50488, timeout 900 s)
+[2026-10-31T02:55:18+00:00] done  mlp120_plain__cv3__s0: final val acc 0.8923333333333333, 59.1 s
+[2026-10-31T02:55:18+00:00] done  mlp120_plain__cv4__s0: final val acc 0.889, 58.7 s
+[2026-10-31T02:55:18+00:00] start mlp120_std_lr1e-02_wd5e-03__cv1__s0 (attempt 1, pid 3892, timeout 900 s)
+[2026-10-31T02:55:18+00:00] start mlp120_std_lr1e-02_wd5e-03__cv2__s0 (attempt 1, pid 49272, timeout 900 s)
+[2026-10-31T02:56:42+00:00] done  mlp120_std_lr1e-02_wd5e-03__cv0__s0: final val acc 0.8603333333333333, 141.1 s
+[2026-10-31T02:56:42+00:00] start mlp120_std_lr1e-02_wd5e-03__cv3__s0 (attempt 1, pid 50524, timeout 900 s)
+[2026-10-31T02:57:45+00:00] done  mlp120_std_lr1e-02_wd5e-03__cv1__s0: final val acc 0.8656666666666667, 138.7 s
+[2026-10-31T02:57:45+00:00] done  mlp120_std_lr1e-02_wd5e-03__cv2__s0: final val acc 0.8624166666666667, 138.5 s
+[2026-10-31T02:57:45+00:00] start mlp120_std_lr1e-02_wd5e-03__cv4__s0 (attempt 1, pid 51848, timeout 900 s)
+[2026-10-31T02:57:45+00:00] start cnn16-32-64_plain__cv0__s0 (attempt 1, pid 50572, timeout 600 s)
+[2026-10-31T02:59:00+00:00] done  cnn16-32-64_plain__cv0__s0: final val acc 0.90075, 66.2 s
+[2026-10-31T02:59:00+00:00] start cnn16-32-64_plain__cv1__s0 (attempt 1, pid 55284, timeout 600 s)
+[2026-10-31T02:59:09+00:00] done  mlp120_std_lr1e-02_wd5e-03__cv3__s0: final val acc 0.8631666666666666, 139.2 s
+[2026-10-31T02:59:09+00:00] start cnn16-32-64_plain__cv2__s0 (attempt 1, pid 56596, timeout 600 s)
+[2026-10-31T02:59:30+00:00] retry mlp120_std_lr1e-02_wd5e-03__cv4__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_41368_239711031_3516>, error code: <1455>
+[2026-10-31T02:59:30+00:00] retry cnn16-32-64_plain__cv1__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T02:59:30+00:00] start cnn16-32-64_plain__cv3__s0 (attempt 1, pid 49572, timeout 600 s)
+[2026-10-31T02:59:30+00:00] start cnn16-32-64_plain__cv4__s0 (attempt 1, pid 57232, timeout 600 s)
+[2026-10-31T03:00:00+00:00] retry cnn16-32-64_plain__cv3__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T03:00:00+00:00] retry cnn16-32-64_plain__cv4__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: FIND was unable to find an engine to execute this computation
+[2026-10-31T03:00:00+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0 (attempt 1, pid 44260, timeout 900 s)
+[2026-10-31T03:00:00+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0 (attempt 1, pid 50372, timeout 900 s)
+[2026-10-31T03:00:30+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:00:30+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0 after failed (attempt 1 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:00:30+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0 (attempt 1, pid 47724, timeout 900 s)
+[2026-10-31T03:00:30+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0 (attempt 1, pid 47660, timeout 900 s)
+[2026-10-31T03:00:33+00:00] done  cnn16-32-64_plain__cv2__s0: final val acc 0.8824166666666666, 75.8 s
+[2026-10-31T03:00:33+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0 (attempt 1, pid 49584, timeout 900 s)
+[2026-10-31T03:00:54+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: CUDA error: CUBLAS_STATUS_NOT_SUPPORTED when calling `cublasLtMatmulAlgoGetHeuristic( ltHandle, computeDesc.descriptor(), Adesc.descriptor(), Bdesc.descriptor(), Cdesc.descriptor(), Ddesc_raw, preference.descriptor(), 1, &heuristicResult, &returnedResult)`
+[2026-10-31T03:00:54+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T03:00:54+00:00] start mlp120_std_lr1e-02_wd5e-03__cv4__s0 (attempt 2, pid 53332, timeout 900 s)
+[2026-10-31T03:00:54+00:00] start cnn16-32-64_plain__cv1__s0 (attempt 2, pid 54568, timeout 600 s)
+[2026-10-31T03:01:21+00:00] retry cnn16-32-64_plain__cv1__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorSharedObjectInitFailed' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:01:21+00:00] start cnn16-32-64_plain__cv3__s0 (attempt 2, pid 57196, timeout 600 s)
+[2026-10-31T03:01:48+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_41212_3168028343_1758>, error code: <1455>
+[2026-10-31T03:01:48+00:00] retry cnn16-32-64_plain__cv3__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:01:48+00:00] start cnn16-32-64_plain__cv4__s0 (attempt 2, pid 48736, timeout 600 s)
+[2026-10-31T03:01:48+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0 (attempt 2, pid 39568, timeout 900 s)
+[2026-10-31T03:02:12+00:00] retry cnn16-32-64_plain__cv4__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:02:12+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0 after failed (attempt 2 of 3): exit code 1: RuntimeError: bad allocation
+[2026-10-31T03:02:12+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0 (attempt 2, pid 43628, timeout 900 s)
+[2026-10-31T03:02:12+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0 (attempt 2, pid 53980, timeout 900 s)
+[2026-10-31T03:02:42+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0 after failed (attempt 2 of 3): exit code 1: RuntimeError: CUDA error: CUBLAS_STATUS_NOT_SUPPORTED when calling `cublasLtMatmulAlgoGetHeuristic( ltHandle, computeDesc.descriptor(), Adesc.descriptor(), Bdesc.descriptor(), Cdesc.descriptor(), Ddesc_raw, preference.descriptor(), 1, &heuristicResult, &returnedResult)`
+[2026-10-31T03:02:42+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:02:42+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0 (attempt 2, pid 56676, timeout 900 s)
+[2026-10-31T03:02:42+00:00] start cnn16-32-64_plain__cv1__s0 (attempt 3, pid 51752, timeout 600 s)
+[2026-10-31T03:03:06+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorSharedObjectInitFailed' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:03:06+00:00] FAILED cnn16-32-64_plain__cv1__s0: failed: exit code 1: MemoryError (3 attempts)
+[2026-10-31T03:03:06+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0 (attempt 2, pid 45628, timeout 900 s)
+[2026-10-31T03:03:06+00:00] start cnn16-32-64_plain__cv3__s0 (attempt 3, pid 57792, timeout 600 s)
+[2026-10-31T03:03:36+00:00] retry cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0 after failed (attempt 2 of 3): exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+[2026-10-31T03:03:36+00:00] FAILED cnn16-32-64_plain__cv3__s0: failed: exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information. (3 attempts)
+[2026-10-31T03:03:36+00:00] start cnn16-32-64_plain__cv4__s0 (attempt 3, pid 49764, timeout 600 s)
+[2026-10-31T03:03:37+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0 (attempt 3, pid 52348, timeout 900 s)
+[2026-10-31T03:04:10+00:00] FAILED cnn16-32-64_plain__cv4__s0: failed: exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information. (3 attempts)
+[2026-10-31T03:04:10+00:00] FAILED cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0: failed: exit code 1: Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information. (3 attempts)
+[2026-10-31T03:04:10+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0 (attempt 3, pid 56888, timeout 900 s)
+[2026-10-31T03:04:10+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0 (attempt 3, pid 55448, timeout 900 s)
+[2026-10-31T03:04:37+00:00] FAILED cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0: failed: exit code 1: RuntimeError: CUDA error: CUBLAS_STATUS_NOT_SUPPORTED when calling `cublasLtMatmulAlgoGetHeuristic( ltHandle, computeDesc.descriptor(), Adesc.descriptor(), Bdesc.descriptor(), Cdesc.descriptor(), Ddesc_raw, preference.descriptor(), 1, &heuristicResult, &returnedResult)` (3 attempts)
+[2026-10-31T03:04:37+00:00] FAILED cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0: failed: exit code 1: RuntimeError: bad allocation (3 attempts)
+[2026-10-31T03:04:37+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0 (attempt 3, pid 60796, timeout 900 s)
+[2026-10-31T03:04:37+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0 (attempt 3, pid 60812, timeout 900 s)
+[2026-10-31T03:05:04+00:00] FAILED cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0: failed: exit code 1: RuntimeError: FIND was unable to find an engine to execute this computation (3 attempts)
+[2026-10-31T03:05:04+00:00] FAILED cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0: failed: exit code 1: RuntimeError: bad allocation (3 attempts)
+[2026-10-31T03:15:56+00:00] retry mlp120_std_lr1e-02_wd5e-03__cv4__s0 after timeout (attempt 2 of 3): over 900 s
+[2026-10-31T03:15:56+00:00] start mlp120_std_lr1e-02_wd5e-03__cv4__s0 (attempt 3, pid 46880, timeout 900 s)
+[2026-10-31T03:19:14+00:00] done  mlp120_std_lr1e-02_wd5e-03__cv4__s0: final val acc 0.8618333333333333, 185.5 s
+[2026-10-31T03:19:14+00:00] CV summary:
+                                mean       std  count
+name                                                 
+cnn16-32-64_plain           0.891583  0.012964      2
+mlp120_plain                0.887700  0.003231      5
+mlp120_std_lr1e-02_wd5e-03  0.862683  0.001965      5
+[2026-10-31T03:19:14+00:00] stage report: 0 runs planned, 0 already done, 0 failed before, 0 to run, parallel 3
+[2026-10-31T03:19:25+00:00] stage 2 report written: logs/pipelines/stage2_baselines/stage2_results.md
+[2026-10-31T03:19:25+00:00] finished: 43/51 runs completed; missing: cnn16-32-64_plain__cv1__s0, cnn16-32-64_plain__cv3__s0, cnn16-32-64_plain__cv4__s0, cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0, cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0, cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0, cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0, cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_curves_plain_e60.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_curves_plain15.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_cv_curves.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_recipe_grid.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_confusion_mlp120_plain.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_confusion_mlp120_std_lr1e-02_wd5e-03.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\stage2_results.md
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\stage2_summary.json
+[2026-10-31T03:35:50+00:00] orchestrator started (pid 43996), plan stage2_baselines
+[2026-10-31T03:35:50+00:00] stage baselines: 13 runs planned, 13 already done, 0 failed before, 0 to run, parallel 3
+[2026-10-31T03:35:50+00:00] stage recipe: 18 runs planned, 18 already done, 0 failed before, 0 to run, parallel 3
+[2026-10-31T03:35:50+00:00] standard recipe: lr 0.01, wd 0.005 (0.9251); lr 0.01 at the edge of the grid
+[2026-10-31T03:35:50+00:00] stage cv: 20 runs planned, 12 already done, 0 failed before, 8 to run, parallel 3
+[2026-10-31T03:35:50+00:00] start cnn16-32-64_plain__cv1__s0 (attempt 1, pid 61760, timeout 600 s)
+[2026-10-31T03:35:50+00:00] start cnn16-32-64_plain__cv3__s0 (attempt 1, pid 49228, timeout 600 s)
+[2026-10-31T03:35:50+00:00] start cnn16-32-64_plain__cv4__s0 (attempt 1, pid 47872, timeout 600 s)
+[2026-10-31T03:36:56+00:00] done  cnn16-32-64_plain__cv1__s0: final val acc 0.90975, 57.9 s
+[2026-10-31T03:36:56+00:00] done  cnn16-32-64_plain__cv3__s0: final val acc 0.9101666666666667, 57.7 s
+[2026-10-31T03:36:56+00:00] done  cnn16-32-64_plain__cv4__s0: final val acc 0.9168333333333333, 57.4 s
+[2026-10-31T03:36:56+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0 (attempt 1, pid 55660, timeout 900 s)
+[2026-10-31T03:36:56+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0 (attempt 1, pid 44888, timeout 900 s)
+[2026-10-31T03:36:56+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0 (attempt 1, pid 53796, timeout 900 s)
+[2026-10-31T03:39:14+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-03__cv0__s0: final val acc 0.9233333333333333, 130.6 s
+[2026-10-31T03:39:14+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0 (attempt 1, pid 41748, timeout 900 s)
+[2026-10-31T03:39:17+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-03__cv1__s0: final val acc 0.9255, 132.1 s
+[2026-10-31T03:39:17+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-03__cv2__s0: final val acc 0.92025, 132.1 s
+[2026-10-31T03:39:17+00:00] start cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0 (attempt 1, pid 59796, timeout 900 s)
+[2026-10-31T03:41:17+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-03__cv3__s0: final val acc 0.9205, 115.2 s
+[2026-10-31T03:41:20+00:00] done  cnn16-32-64_std_lr1e-02_wd5e-03__cv4__s0: final val acc 0.9305833333333333, 116.1 s
+[2026-10-31T03:41:20+00:00] CV summary:
+                                     mean       std  count
+name                                                      
+cnn16-32-64_std_lr1e-02_wd5e-03  0.924033  0.004253      5
+cnn16-32-64_plain                0.903983  0.013343      5
+mlp120_plain                     0.887700  0.003231      5
+mlp120_std_lr1e-02_wd5e-03       0.862683  0.001965      5
+[2026-10-31T03:41:20+00:00] stage report: 0 runs planned, 0 already done, 0 failed before, 0 to run, parallel 3
+[2026-10-31T03:41:28+00:00] stage 2 report written: logs/pipelines/stage2_baselines/stage2_results.md
+[2026-10-31T03:41:28+00:00] finished: 51/51 runs completed
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_curves_plain_e60.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_curves_plain15.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_cv_curves.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_recipe_grid.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_confusion_cnn16-32-64_plain.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_confusion_cnn16-32-64_std_lr1e-02_wd5e-03.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_confusion_mlp120_plain.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\fig_confusion_mlp120_std_lr1e-02_wd5e-03.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\stage2_results.md
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage2_baselines\stage2_summary.json

@@ -1,0 +1,30 @@
+{
+  "run_id": "mlp120_plain_e60__holdout__s0",
+  "name": "mlp120_plain_e60",
+  "model": {
+    "arch": "mlp",
+    "hidden_size": 120
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "optimizer": "adam",
+    "weight_decay": 0.0,
+    "scheduler": null,
+    "augment": "none",
+    "num_workers": 4,
+    "amp": true
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "group": "overfitting",
+    "recipe": "plain"
+  },
+  "plan": "stage2_baselines"
+}

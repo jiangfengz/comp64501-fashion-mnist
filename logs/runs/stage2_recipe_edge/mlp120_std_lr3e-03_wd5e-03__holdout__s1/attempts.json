@@ -1,0 +1,18 @@
+[
+  {
+    "started_at": "2026-10-31T03:01:20+00:00",
+    "ended_at": "2026-10-31T03:02:41+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_54140_1226360795_2422>, error code: <1455>",
+    "seconds": 81.1
+  },
+  {
+    "started_at": "2026-10-31T03:05:02+00:00",
+    "ended_at": "2026-10-31T03:07:53+00:00",
+    "exit_code": 0,
+    "outcome": "completed",
+    "reason": null,
+    "seconds": 171.1
+  }
+]

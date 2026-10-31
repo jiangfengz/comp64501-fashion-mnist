@@ -1,0 +1,32 @@
+{
+  "run_id": "mlp120_std_lr3e-03_wd5e-03__cv0__s0",
+  "name": "mlp120_std_lr3e-03_wd5e-03",
+  "model": {
+    "arch": "mlp",
+    "hidden_size": 120
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 4,
+    "amp": true,
+    "learning_rate": 0.003,
+    "weight_decay": 0.005
+  },
+  "split": "cv",
+  "fold": 0,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "group": "baseline",
+    "recipe": "standard",
+    "lr": 0.003,
+    "wd": 0.005
+  },
+  "plan": "stage2_recipe_edge"
+}

@@ -1,0 +1,111 @@
+
+===== attempt 1 started 2026-10-31T02:59:31+00:00 =====
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 60, in train
+    outputs = model(inputs)
+              ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_model.py", line 28, in forward
+    return self.body(x)
+           ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\architectures.py", line 57, in forward
+    x = self.pool(self.features(x)).flatten(1)
+                  ^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+RuntimeError: bad allocation
+
+
+===== attempt 2 started 2026-10-31T03:02:41+00:00 =====
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 54, in train
+    for inputs, labels in data_loader:
+                          ^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 725, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1531, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1569, in _process_data
+    data.reraise()
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\_utils.py", line 803, in reraise
+    raise exception
+RuntimeError: Caught RuntimeError in DataLoader worker process 1.
+Original Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\_utils\worker.py", line 375, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 57, in fetch
+    return self.collate_fn(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 401, in default_collate
+    return collate(batch, collate_fn_map=default_collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 215, in collate
+    collate(samples, collate_fn_map=collate_fn_map)
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 155, in collate
+    return collate_fn_map[elem_type](batch, collate_fn_map=collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 273, in collate_tensor_fn
+    storage = elem._typed_storage()._new_shared(numel, device=elem.device)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\storage.py", line 1220, in _new_shared
+    untyped_storage = torch.UntypedStorage._new_shared(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\storage.py", line 421, in _new_shared
+    return cls._new_using_filename_cpu(size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Couldn't open shared file mapping: <torch_50436_829169274_994>, error code: <1455>
+
+
+
+===== attempt 3 started 2026-10-31T03:08:05+00:00 =====

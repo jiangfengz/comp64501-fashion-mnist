@@ -1,0 +1,141 @@
+
+===== attempt 1 started 2026-10-31T02:59:00+00:00 =====
+ptxas fatal   : Memory allocation failure
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 62, in train
+    loss.backward()
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\autograd\graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: bad allocation
+
+
+===== attempt 2 started 2026-10-31T03:00:54+00:00 =====
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 60, in train
+    outputs = model(inputs)
+              ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_model.py", line 28, in forward
+    return self.body(x)
+           ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\architectures.py", line 57, in forward
+    x = self.pool(self.features(x)).flatten(1)
+                  ^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+torch.AcceleratorError: CUDA error: shared object initialization failed
+Search for `cudaErrorSharedObjectInitFailed' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+
+
+===== attempt 3 started 2026-10-31T03:02:42+00:00 =====
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+EOFError: Ran out of input
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x00000258CDFBBB00>
+Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1651, in _shutdown_workers
+    self._mark_worker_as_unavailable(worker_id, shutdown=True)
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1578, in _mark_worker_as_unavailable
+    not self._workers_status[worker_id]
+        ^^^^^^^^^^^^^^^^^^^^
+AttributeError: '_MultiProcessingDataLoaderIter' object has no attribute '_workers_status'
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 54, in train
+    for inputs, labels in data_loader:
+                          ^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 500, in __iter__
+    self._iterator = self._get_iterator()
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 438, in _get_iterator
+    return _MultiProcessingDataLoaderIter(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1178, in __init__
+    w.start()
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\process.py", line 121, in start
+    self._popen = self._Popen(self)
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\context.py", line 224, in _Popen
+    return _default_context.get_context().Process._Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\context.py", line 337, in _Popen
+    return Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\popen_spawn_win32.py", line 95, in __init__
+    reduction.dump(process_obj, to_child)
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\reduction.py", line 60, in dump
+    ForkingPickler(file, protocol).dump(obj)
+MemoryError
+
+
+===== attempt 1 started 2026-10-31T03:35:50+00:00 =====

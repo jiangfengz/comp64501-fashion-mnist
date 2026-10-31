@@ -1,0 +1,36 @@
+{
+  "plan": "stage2_baselines",
+  "plan_file": "experiments\\plans\\stage2_baselines.py",
+  "argv": [
+    "experiments\\plans\\stage2_baselines.py",
+    "3"
+  ],
+  "task_name": "COMP64501-stage2_baselines",
+  "pid": 43996,
+  "state": "finished",
+  "first_started_at": "2026-10-31T02:25:41+00:00",
+  "started_at": "2026-10-31T03:35:50+00:00",
+  "restarts": {},
+  "stage": "report",
+  "stage_index": 3,
+  "n_stages": 4,
+  "done": 0,
+  "total": 0,
+  "failed": 0,
+  "running": [],
+  "stages_finished": [
+    "baselines",
+    "recipe",
+    "cv",
+    "report"
+  ],
+  "message": "finished: 51/51 runs completed",
+  "last_heartbeat": "2026-10-31T03:41:28+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 51,
+    "completed": 51,
+    "missing": []
+  }
+}

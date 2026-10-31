@@ -1,0 +1,60 @@
+{
+  "run_id": "cnn16-32-64_plain__cv3__s0",
+  "plan": "stage2_baselines",
+  "name": "cnn16-32-64_plain",
+  "split": "cv",
+  "fold": 3,
+  "seed": 0,
+  "params": 24058,
+  "final_val_acc": 0.9101666666666667,
+  "final_val_loss": 0.24983073895176253,
+  "best_val_acc": 0.9101666666666667,
+  "best_epoch": 15,
+  "final_train_loss": 0.18048215558131536,
+  "final_train_acc": 0.937,
+  "n_epochs": 15,
+  "train_time_s": 57.7,
+  "time_per_epoch_s": 3.64,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "1554e37+dirty",
+  "config_hash": "525edb44dc93",
+  "finished_at": "2026-10-31T03:36:54+00:00",
+  "model": {
+    "arch": "simple_cnn",
+    "channels": [
+      16,
+      32,
+      64
+    ]
+  },
+  "train": {
+    "n_epochs": 15,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "optimizer": "adam",
+    "weight_decay": 0.0,
+    "scheduler": null,
+    "augment": "none",
+    "num_workers": 4,
+    "amp": true
+  },
+  "tags": {
+    "group": "baseline",
+    "recipe": "plain"
+  },
+  "reloaded_val_acc": 0.9101666666666667,
+  "reloaded_val_loss": 0.24983073895176253,
+  "val_acc_per_class": [
+    0.915,
+    0.9841666666666666,
+    0.8666666666666667,
+    0.9216666666666666,
+    0.8225,
+    0.9558333333333333,
+    0.7191666666666666,
+    0.9808333333333333,
+    0.975,
+    0.9608333333333333
+  ]
+}

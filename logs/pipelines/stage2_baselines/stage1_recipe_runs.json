@@ -1,0 +1,668 @@
+[
+  {
+    "run_id": "cnn16-32-64_std_lr1e-03_wd5e-04__holdout__s0",
+    "name": "cnn16-32-64_std_lr1e-03_wd5e-04",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.001,
+      "wd": 0.0005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-03_wd5e-04__holdout__s1",
+    "name": "cnn16-32-64_std_lr1e-03_wd5e-04",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.001,
+      "wd": 0.0005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-03_wd5e-03__holdout__s0",
+    "name": "cnn16-32-64_std_lr1e-03_wd5e-03",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.001,
+      "weight_decay": 0.005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.001,
+      "wd": 0.005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-03_wd5e-03__holdout__s1",
+    "name": "cnn16-32-64_std_lr1e-03_wd5e-03",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.001,
+      "weight_decay": 0.005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.001,
+      "wd": 0.005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-03_wd5e-02__holdout__s0",
+    "name": "cnn16-32-64_std_lr1e-03_wd5e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.001,
+      "weight_decay": 0.05
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.001,
+      "wd": 0.05
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-03_wd5e-02__holdout__s1",
+    "name": "cnn16-32-64_std_lr1e-03_wd5e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.001,
+      "weight_decay": 0.05
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.001,
+      "wd": 0.05
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr3e-03_wd5e-04__holdout__s0",
+    "name": "cnn16-32-64_std_lr3e-03_wd5e-04",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.003,
+      "weight_decay": 0.0005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.003,
+      "wd": 0.0005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr3e-03_wd5e-04__holdout__s1",
+    "name": "cnn16-32-64_std_lr3e-03_wd5e-04",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.003,
+      "weight_decay": 0.0005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.003,
+      "wd": 0.0005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr3e-03_wd5e-03__holdout__s0",
+    "name": "cnn16-32-64_std_lr3e-03_wd5e-03",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.003,
+      "weight_decay": 0.005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.003,
+      "wd": 0.005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr3e-03_wd5e-03__holdout__s1",
+    "name": "cnn16-32-64_std_lr3e-03_wd5e-03",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.003,
+      "weight_decay": 0.005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.003,
+      "wd": 0.005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr3e-03_wd5e-02__holdout__s0",
+    "name": "cnn16-32-64_std_lr3e-03_wd5e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.003,
+      "weight_decay": 0.05
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.003,
+      "wd": 0.05
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr3e-03_wd5e-02__holdout__s1",
+    "name": "cnn16-32-64_std_lr3e-03_wd5e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.003,
+      "weight_decay": 0.05
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.003,
+      "wd": 0.05
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-02_wd5e-04__holdout__s0",
+    "name": "cnn16-32-64_std_lr1e-02_wd5e-04",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.01,
+      "wd": 0.0005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-02_wd5e-04__holdout__s1",
+    "name": "cnn16-32-64_std_lr1e-02_wd5e-04",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.01,
+      "wd": 0.0005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-02_wd5e-03__holdout__s0",
+    "name": "cnn16-32-64_std_lr1e-02_wd5e-03",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.01,
+      "weight_decay": 0.005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.01,
+      "wd": 0.005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-02_wd5e-03__holdout__s1",
+    "name": "cnn16-32-64_std_lr1e-02_wd5e-03",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.01,
+      "weight_decay": 0.005
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.01,
+      "wd": 0.005
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-02_wd5e-02__holdout__s0",
+    "name": "cnn16-32-64_std_lr1e-02_wd5e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.01,
+      "weight_decay": 0.05
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.01,
+      "wd": 0.05
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "cnn16-32-64_std_lr1e-02_wd5e-02__holdout__s1",
+    "name": "cnn16-32-64_std_lr1e-02_wd5e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        32,
+        64
+      ]
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 4,
+      "amp": true,
+      "learning_rate": 0.01,
+      "weight_decay": 0.05
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "group": "recipe",
+      "recipe": "standard",
+      "lr": 0.01,
+      "wd": 0.05
+    },
+    "expected_minutes": 5,
+    "timeout_s": 900
+  }
+]

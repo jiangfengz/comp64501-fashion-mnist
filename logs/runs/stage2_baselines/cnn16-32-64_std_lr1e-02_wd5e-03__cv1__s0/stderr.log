@@ -1,0 +1,150 @@
+
+===== attempt 1 started 2026-10-31T03:00:00+00:00 =====
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 60, in train
+    outputs = model(inputs)
+              ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_model.py", line 28, in forward
+    return self.body(x)
+           ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\architectures.py", line 57, in forward
+    x = self.pool(self.features(x)).flatten(1)
+                  ^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+
+
+===== attempt 2 started 2026-10-31T03:02:12+00:00 =====
+fatal   : Memory allocation failure
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 60, in train
+    outputs = model(inputs)
+              ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_model.py", line 28, in forward
+    return self.body(x)
+           ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\architectures.py", line 58, in forward
+    return self.fc(self.dropout(x))
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_SUPPORTED when calling `cublasLtMatmulAlgoGetHeuristic( ltHandle, computeDesc.descriptor(), Adesc.descriptor(), Bdesc.descriptor(), Cdesc.descriptor(), Ddesc_raw, preference.descriptor(), 1, &heuristicResult, &returnedResult)`
+
+
+===== attempt 3 started 2026-10-31T03:04:10+00:00 =====
+fatal   : Memory allocation failure
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 60, in train
+    outputs = model(inputs)
+              ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_model.py", line 28, in forward
+    return self.body(x)
+           ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\architectures.py", line 58, in forward
+    return self.fc(self.dropout(x))
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_SUPPORTED when calling `cublasLtMatmulAlgoGetHeuristic( ltHandle, computeDesc.descriptor(), Adesc.descriptor(), Bdesc.descriptor(), Cdesc.descriptor(), Ddesc_raw, preference.descriptor(), 1, &heuristicResult, &returnedResult)`
+
+
+===== attempt 1 started 2026-10-31T03:36:56+00:00 =====

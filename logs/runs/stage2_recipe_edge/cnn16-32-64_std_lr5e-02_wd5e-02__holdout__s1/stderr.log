@@ -1,0 +1,127 @@
+
+===== attempt 1 started 2026-10-31T03:00:28+00:00 =====
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x0000022571427B00>
+Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1637, in _shutdown_workers
+    self._worker_result_queue.put((None, None))
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\queues.py", line 94, in put
+    self._start_thread()
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\multiprocessing\queues.py", line 192, in _start_thread
+    self._thread.start()
+  File "C:\Users\江枫\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\threading.py", line 994, in start
+    _start_new_thread(self._bootstrap, ())
+RuntimeError: can't start new thread
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 60, in train
+    outputs = model(inputs)
+              ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_model.py", line 28, in forward
+    return self.body(x)
+           ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\architectures.py", line 57, in forward
+    x = self.pool(self.features(x)).flatten(1)
+                  ^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+RuntimeError: bad allocation
+
+
+===== attempt 2 started 2026-10-31T03:04:11+00:00 =====
+fatal   : Memory allocation failure
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 60, in train
+    outputs = model(inputs)
+              ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_model.py", line 28, in forward
+    return self.body(x)
+           ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\architectures.py", line 57, in forward
+    x = self.pool(self.features(x)).flatten(1)
+                  ^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\.venv\Lib\site-packages\torch\nn\modules\batchnorm.py", line 190, in forward
+    self.num_batches_tracked.add_(1)  # type: ignore[has-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+
+
+
+===== attempt 3 started 2026-10-31T03:13:59+00:00 =====

@@ -1,0 +1,26 @@
+[
+  {
+    "started_at": "2026-10-31T02:59:31+00:00",
+    "ended_at": "2026-10-31T02:59:58+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 6.88 GiB is free. Of the allocated memory 691.00 KiB is allocated by PyTorch, and 1.33 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+    "seconds": 27.0
+  },
+  {
+    "started_at": "2026-10-31T03:02:44+00:00",
+    "ended_at": "2026-10-31T03:04:11+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: RuntimeError: Couldn't open shared file mapping: <torch_50904_1768026070_2284>, error code: <1455>",
+    "seconds": 87.1
+  },
+  {
+    "started_at": "2026-10-31T03:11:05+00:00",
+    "ended_at": "2026-10-31T03:13:59+00:00",
+    "exit_code": 0,
+    "outcome": "completed",
+    "reason": null,
+    "seconds": 174.2
+  }
+]

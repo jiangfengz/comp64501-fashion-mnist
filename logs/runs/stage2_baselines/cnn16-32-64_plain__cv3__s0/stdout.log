@@ -1,0 +1,32 @@
+
+===== attempt 1 started 2026-10-31T02:59:30+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+
+===== attempt 2 started 2026-10-31T03:01:21+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+
+===== attempt 3 started 2026-10-31T03:03:06+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+
+===== attempt 1 started 2026-10-31T03:35:50+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/15], Training Loss: 0.7051, Training Acc: 0.7838, Val Loss: 0.4878, Val Acc: 0.8347, 17.6s
+Epoch [2/15], Training Loss: 0.3861, Training Acc: 0.8672, Val Loss: 0.4041, Val Acc: 0.8566, 2.6s
+Epoch [3/15], Training Loss: 0.3272, Training Acc: 0.8847, Val Loss: 0.3296, Val Acc: 0.8849, 2.6s
+Epoch [4/15], Training Loss: 0.2957, Training Acc: 0.8956, Val Loss: 0.3109, Val Acc: 0.8871, 2.6s
+Epoch [5/15], Training Loss: 0.2740, Training Acc: 0.9031, Val Loss: 0.3266, Val Acc: 0.8816, 2.6s
+Epoch [6/15], Training Loss: 0.2574, Training Acc: 0.9082, Val Loss: 0.3108, Val Acc: 0.8831, 2.6s
+Epoch [7/15], Training Loss: 0.2450, Training Acc: 0.9128, Val Loss: 0.2811, Val Acc: 0.8966, 2.7s
+Epoch [8/15], Training Loss: 0.2311, Training Acc: 0.9182, Val Loss: 0.2612, Val Acc: 0.9063, 2.6s
+Epoch [9/15], Training Loss: 0.2223, Training Acc: 0.9207, Val Loss: 0.2785, Val Acc: 0.9001, 2.7s
+Epoch [10/15], Training Loss: 0.2158, Training Acc: 0.9231, Val Loss: 0.2839, Val Acc: 0.8938, 2.7s
+Epoch [11/15], Training Loss: 0.2070, Training Acc: 0.9271, Val Loss: 0.2977, Val Acc: 0.8940, 2.7s
+Epoch [12/15], Training Loss: 0.1988, Training Acc: 0.9307, Val Loss: 0.2593, Val Acc: 0.9072, 2.7s
+Epoch [13/15], Training Loss: 0.1909, Training Acc: 0.9334, Val Loss: 0.2505, Val Acc: 0.9084, 2.7s
+Epoch [14/15], Training Loss: 0.1849, Training Acc: 0.9359, Val Loss: 0.2573, Val Acc: 0.9056, 2.7s
+Epoch [15/15], Training Loss: 0.1805, Training Acc: 0.9370, Val Loss: 0.2498, Val Acc: 0.9102, 2.7s
+COMPLETED cnn16-32-64_plain__cv3__s0: final val acc 0.9101666666666667, 24058 params, 57.7 s

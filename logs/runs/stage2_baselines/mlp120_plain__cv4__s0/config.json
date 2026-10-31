@@ -1,0 +1,30 @@
+{
+  "run_id": "mlp120_plain__cv4__s0",
+  "name": "mlp120_plain",
+  "model": {
+    "arch": "mlp",
+    "hidden_size": 120
+  },
+  "train": {
+    "n_epochs": 15,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "optimizer": "adam",
+    "weight_decay": 0.0,
+    "scheduler": null,
+    "augment": "none",
+    "num_workers": 4,
+    "amp": true
+  },
+  "split": "cv",
+  "fold": 4,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "group": "baseline",
+    "recipe": "plain"
+  },
+  "plan": "stage2_baselines"
+}

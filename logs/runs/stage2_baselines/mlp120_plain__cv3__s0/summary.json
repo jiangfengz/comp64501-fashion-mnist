@@ -1,0 +1,56 @@
+{
+  "run_id": "mlp120_plain__cv3__s0",
+  "plan": "stage2_baselines",
+  "name": "mlp120_plain",
+  "split": "cv",
+  "fold": 3,
+  "seed": 0,
+  "params": 95410,
+  "final_val_acc": 0.8923333333333333,
+  "final_val_loss": 0.3222905173897743,
+  "best_val_acc": 0.8923333333333333,
+  "best_epoch": 15,
+  "final_train_loss": 0.18472464368740718,
+  "final_train_acc": 0.9316875,
+  "n_epochs": 15,
+  "train_time_s": 59.1,
+  "time_per_epoch_s": 3.73,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "1554e37+dirty",
+  "config_hash": "1ddf8dffe399",
+  "finished_at": "2026-10-31T02:55:17+00:00",
+  "model": {
+    "arch": "mlp",
+    "hidden_size": 120
+  },
+  "train": {
+    "n_epochs": 15,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "optimizer": "adam",
+    "weight_decay": 0.0,
+    "scheduler": null,
+    "augment": "none",
+    "num_workers": 4,
+    "amp": true
+  },
+  "tags": {
+    "group": "baseline",
+    "recipe": "plain"
+  },
+  "reloaded_val_acc": 0.8923333333333333,
+  "reloaded_val_loss": 0.3222905173897743,
+  "val_acc_per_class": [
+    0.8058333333333333,
+    0.9891666666666666,
+    0.8241666666666667,
+    0.9041666666666667,
+    0.8408333333333333,
+    0.9608333333333333,
+    0.715,
+    0.9591666666666666,
+    0.9566666666666667,
+    0.9675
+  ]
+}

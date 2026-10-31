@@ -1,0 +1,26 @@
+[
+  {
+    "started_at": "2026-10-31T02:59:30+00:00",
+    "ended_at": "2026-10-31T03:00:00+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: RuntimeError: bad allocation",
+    "seconds": 30.0
+  },
+  {
+    "started_at": "2026-10-31T03:01:21+00:00",
+    "ended_at": "2026-10-31T03:01:48+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.",
+    "seconds": 27.0
+  },
+  {
+    "started_at": "2026-10-31T03:03:06+00:00",
+    "ended_at": "2026-10-31T03:03:36+00:00",
+    "exit_code": 1,
+    "outcome": "failed",
+    "reason": "exit code 1: Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.",
+    "seconds": 30.0
+  }
+]
