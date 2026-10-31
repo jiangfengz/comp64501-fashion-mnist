@@ -1,0 +1,10 @@
+[
+  {
+    "started_at": "2026-10-31T00:45:46+00:00",
+    "ended_at": "2026-10-31T00:46:04+00:00",
+    "exit_code": 3,
+    "outcome": "over_budget",
+    "reason": "over_param_budget: 101770 parameters > limit 100000",
+    "seconds": 18.0
+  }
+]

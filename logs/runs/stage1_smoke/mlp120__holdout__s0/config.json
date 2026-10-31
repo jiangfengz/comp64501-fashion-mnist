@@ -1,0 +1,27 @@
+{
+  "run_id": "mlp120__holdout__s0",
+  "name": "mlp120",
+  "model": {
+    "arch": "mlp",
+    "hidden_size": 120
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.002,
+    "optimizer": "adamw",
+    "weight_decay": 0.0005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 2,
+    "amp": true
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {},
+  "plan": "stage1_smoke"
+}

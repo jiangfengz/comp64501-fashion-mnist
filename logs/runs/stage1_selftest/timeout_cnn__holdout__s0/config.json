@@ -1,0 +1,22 @@
+{
+  "run_id": "timeout_cnn__holdout__s0",
+  "name": "timeout_cnn",
+  "model": {
+    "arch": "simple_cnn"
+  },
+  "train": {
+    "n_epochs": 50,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "num_workers": 0,
+    "amp": true
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {},
+  "plan": "stage1_selftest"
+}

@@ -1,0 +1,19 @@
+[2026-10-31T00:45:46+00:00] orchestrator started (pid 3804), plan stage1_selftest
+[2026-10-31T00:45:46+00:00] stage failures: 4 runs planned, 0 already done, 0 failed before, 4 to run, parallel 3
+[2026-10-31T00:45:46+00:00] start over_budget_mlp128__holdout__s0 (attempt 1, pid 42064, timeout 900 s)
+[2026-10-31T00:45:46+00:00] start timeout_cnn__holdout__s0 (attempt 1, pid 41676, timeout 25 s)
+[2026-10-31T00:45:46+00:00] start bad_config__holdout__s0 (attempt 1, pid 46872, timeout 900 s)
+[2026-10-31T00:46:04+00:00] FAILED over_budget_mlp128__holdout__s0: over_budget: over_param_budget: 101770 parameters > limit 100000
+[2026-10-31T00:46:04+00:00] retry bad_config__holdout__s0 after failed (attempt 1 of 3): exit code 1: TypeError: train_fashion_model() got an unexpected keyword argument 'not_an_argument'
+[2026-10-31T00:46:05+00:00] start ok_cnn__holdout__s0 (attempt 1, pid 49248, timeout 900 s)
+[2026-10-31T00:46:05+00:00] start bad_config__holdout__s0 (attempt 2, pid 49264, timeout 900 s)
+[2026-10-31T00:46:14+00:00] retry timeout_cnn__holdout__s0 after timeout (attempt 1 of 3): over 25 s
+[2026-10-31T00:46:14+00:00] start timeout_cnn__holdout__s0 (attempt 2, pid 49928, timeout 25 s)
+[2026-10-31T00:46:20+00:00] retry bad_config__holdout__s0 after failed (attempt 2 of 3): exit code 1: TypeError: train_fashion_model() got an unexpected keyword argument 'not_an_argument'
+[2026-10-31T00:46:20+00:00] start bad_config__holdout__s0 (attempt 3, pid 50476, timeout 900 s)
+[2026-10-31T00:46:35+00:00] FAILED bad_config__holdout__s0: failed: exit code 1: TypeError: train_fashion_model() got an unexpected keyword argument 'not_an_argument' (3 attempts)
+[2026-10-31T00:46:38+00:00] done  ok_cnn__holdout__s0: final val acc 0.8198, 17.1 s
+[2026-10-31T00:46:42+00:00] retry timeout_cnn__holdout__s0 after timeout (attempt 2 of 3): over 25 s
+[2026-10-31T00:46:42+00:00] start timeout_cnn__holdout__s0 (attempt 3, pid 50152, timeout 25 s)
+[2026-10-31T00:47:09+00:00] FAILED timeout_cnn__holdout__s0: timeout: over 25 s (3 attempts)
+[2026-10-31T00:47:11+00:00] finished: 1/4 runs completed; missing: over_budget_mlp128__holdout__s0, timeout_cnn__holdout__s0, bad_config__holdout__s0

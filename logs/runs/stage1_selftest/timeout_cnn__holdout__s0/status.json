@@ -1,0 +1,10 @@
+{
+  "state": "failed",
+  "pid": 49352,
+  "started_at": "2026-10-31T00:46:56+00:00",
+  "last_heartbeat": "2026-10-31T00:46:56+00:00",
+  "epoch": 0,
+  "n_epochs": 50,
+  "ended_at": "2026-10-31T00:47:09+00:00",
+  "error": "timeout after 27 s"
+}

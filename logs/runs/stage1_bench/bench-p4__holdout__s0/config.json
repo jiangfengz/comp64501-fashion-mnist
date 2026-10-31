@@ -1,0 +1,31 @@
+{
+  "run_id": "bench-p4__holdout__s0",
+  "name": "bench-p4",
+  "model": {
+    "arch": "simple_cnn",
+    "channels": [
+      32,
+      64,
+      128
+    ]
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.002,
+    "optimizer": "adamw",
+    "weight_decay": 0.0005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 4,
+    "amp": true
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {},
+  "plan": "stage1_bench"
+}

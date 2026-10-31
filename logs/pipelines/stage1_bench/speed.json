@@ -1,0 +1,123 @@
+{
+  "settings": [
+    {
+      "run_id": "bench-w0__holdout__s0",
+      "workers": 0,
+      "amp": true,
+      "batch": 128,
+      "first_epoch_s": 20.201002400001016,
+      "steady_epoch_s": 15.88347369999974,
+      "process_s": 63.0,
+      "startup_overhead_s": 8.200000000000003,
+      "final_val_acc": 0.8882,
+      "train_images_per_s": 3147.926010668612
+    },
+    {
+      "run_id": "bench-w2__holdout__s0",
+      "workers": 2,
+      "amp": true,
+      "batch": 128,
+      "first_epoch_s": 17.11244699999952,
+      "steady_epoch_s": 6.739561299998968,
+      "process_s": 39.0,
+      "startup_overhead_s": 5.799999999999997,
+      "final_val_acc": 0.8878,
+      "train_images_per_s": 7418.880513781758
+    },
+    {
+      "run_id": "bench-w4__holdout__s0",
+      "workers": 4,
+      "amp": true,
+      "batch": 128,
+      "first_epoch_s": 18.40790559999914,
+      "steady_epoch_s": 3.469358899999861,
+      "process_s": 36.0,
+      "startup_overhead_s": 8.100000000000001,
+      "final_val_acc": 0.8898,
+      "train_images_per_s": 14411.88457037466
+    },
+    {
+      "run_id": "bench-w8__holdout__s0",
+      "workers": 8,
+      "amp": true,
+      "batch": 128,
+      "first_epoch_s": 27.544913200001247,
+      "steady_epoch_s": 2.2788581999993767,
+      "process_s": 42.0,
+      "startup_overhead_s": 6.899999999999999,
+      "final_val_acc": 0.8899,
+      "train_images_per_s": 21940.812289248042
+    },
+    {
+      "run_id": "bench-w4-noamp__holdout__s0",
+      "workers": 4,
+      "amp": false,
+      "batch": 128,
+      "first_epoch_s": 14.4800755999986,
+      "steady_epoch_s": 3.5972511999989365,
+      "process_s": 33.0,
+      "startup_overhead_s": 8.5,
+      "final_val_acc": 0.8888,
+      "train_images_per_s": 13899.50193081172
+    },
+    {
+      "run_id": "bench-w4-b256__holdout__s0",
+      "workers": 4,
+      "amp": true,
+      "batch": 256,
+      "first_epoch_s": 18.34108679999917,
+      "steady_epoch_s": 3.376145099999121,
+      "process_s": 36.0,
+      "startup_overhead_s": 8.100000000000001,
+      "final_val_acc": 0.8796,
+      "train_images_per_s": 14809.790017618916
+    },
+    {
+      "run_id": "bench-w4-trivial__holdout__s0",
+      "workers": 4,
+      "amp": true,
+      "batch": 128,
+      "first_epoch_s": 20.958007899998847,
+      "steady_epoch_s": 6.092521700000361,
+      "process_s": 42.0,
+      "startup_overhead_s": 6.100000000000001,
+      "final_val_acc": 0.8679,
+      "train_images_per_s": 8206.782423113411
+    },
+    {
+      "run_id": "bench-w8-trivial__holdout__s0",
+      "workers": 8,
+      "amp": true,
+      "batch": 128,
+      "first_epoch_s": 27.498080299999856,
+      "steady_epoch_s": 3.1767419000007067,
+      "process_s": 45.0,
+      "startup_overhead_s": 8.299999999999997,
+      "final_val_acc": 0.8674,
+      "train_images_per_s": 15739.396392256129
+    }
+  ],
+  "concurrency": [
+    {
+      "parallel": 1,
+      "runs": 2,
+      "wall_s": 73.0,
+      "mean_steady_epoch_s": 3.44,
+      "epochs_per_minute_total": 4.93
+    },
+    {
+      "parallel": 2,
+      "runs": 4,
+      "wall_s": 78.0,
+      "mean_steady_epoch_s": 3.89,
+      "epochs_per_minute_total": 9.23
+    },
+    {
+      "parallel": 4,
+      "runs": 4,
+      "wall_s": 51.0,
+      "mean_steady_epoch_s": 5.57,
+      "epochs_per_minute_total": 14.12
+    }
+  ]
+}

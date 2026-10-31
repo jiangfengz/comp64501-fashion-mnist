@@ -1,0 +1,60 @@
+[2026-10-31T00:47:42+00:00] orchestrator started (pid 51496), plan stage1_smoke
+[2026-10-31T00:47:42+00:00] orchestrator started (pid 51496), plan stage1_smoke
+[2026-10-31T00:47:42+00:00] stage screen: 2 runs planned, 0 already done, 0 failed before, 2 to run, parallel 2
+[2026-10-31T00:47:42+00:00] stage screen: 2 runs planned, 0 already done, 0 failed before, 2 to run, parallel 2
+[2026-10-31T00:47:42+00:00] start mlp120__holdout__s0 (attempt 1, pid 4120, timeout 600 s)
+[2026-10-31T00:47:42+00:00] start mlp120__holdout__s0 (attempt 1, pid 4120, timeout 600 s)
+[2026-10-31T00:47:42+00:00] start cnn16-32-64__holdout__s0 (attempt 1, pid 50580, timeout 600 s)
+[2026-10-31T00:47:42+00:00] start cnn16-32-64__holdout__s0 (attempt 1, pid 50580, timeout 600 s)
+[2026-10-31T00:48:25+00:00] orchestrator started (pid 46700), plan stage1_smoke
+[2026-10-31T00:48:25+00:00] orchestrator started (pid 46700), plan stage1_smoke
+[2026-10-31T00:48:26+00:00] mlp120__holdout__s0: marked interrupted (orphaned by a previous orchestrator; killed and restarted)
+[2026-10-31T00:48:26+00:00] mlp120__holdout__s0: marked interrupted (orphaned by a previous orchestrator; killed and restarted)
+[2026-10-31T00:48:27+00:00] cnn16-32-64__holdout__s0: marked interrupted (orphaned by a previous orchestrator; killed and restarted)
+[2026-10-31T00:48:27+00:00] cnn16-32-64__holdout__s0: marked interrupted (orphaned by a previous orchestrator; killed and restarted)
+[2026-10-31T00:48:27+00:00] stage screen: 2 runs planned, 0 already done, 0 failed before, 2 to run, parallel 2
+[2026-10-31T00:48:27+00:00] stage screen: 2 runs planned, 0 already done, 0 failed before, 2 to run, parallel 2
+[2026-10-31T00:48:27+00:00] start mlp120__holdout__s0 (attempt 2, pid 45276, timeout 600 s)
+[2026-10-31T00:48:27+00:00] start mlp120__holdout__s0 (attempt 2, pid 45276, timeout 600 s)
+[2026-10-31T00:48:27+00:00] start cnn16-32-64__holdout__s0 (attempt 2, pid 44452, timeout 600 s)
+[2026-10-31T00:48:27+00:00] start cnn16-32-64__holdout__s0 (attempt 2, pid 44452, timeout 600 s)
+[2026-10-31T00:49:03+00:00] done  mlp120__holdout__s0: final val acc 0.8362, 28.7 s
+[2026-10-31T00:49:03+00:00] done  mlp120__holdout__s0: final val acc 0.8362, 28.7 s
+[2026-10-31T00:49:08+00:00] orchestrator started (pid 50752), plan stage1_smoke
+[2026-10-31T00:49:08+00:00] orchestrator started (pid 50752), plan stage1_smoke
+[2026-10-31T00:49:08+00:00] stage screen: 2 runs planned, 2 already done, 0 failed before, 0 to run, parallel 2
+[2026-10-31T00:49:08+00:00] stage screen: 2 runs planned, 2 already done, 0 failed before, 0 to run, parallel 2
+[2026-10-31T00:49:08+00:00] selected cnn16-32-64 (0.8721)
+[2026-10-31T00:49:08+00:00] selected cnn16-32-64 (0.8721)
+[2026-10-31T00:49:08+00:00] stage cv: 5 runs planned, 0 already done, 0 failed before, 5 to run, parallel 2
+[2026-10-31T00:49:08+00:00] stage cv: 5 runs planned, 0 already done, 0 failed before, 5 to run, parallel 2
+[2026-10-31T00:49:08+00:00] start cnn16-32-64__cv0__s0 (attempt 1, pid 45968, timeout 600 s)
+[2026-10-31T00:49:08+00:00] start cnn16-32-64__cv0__s0 (attempt 1, pid 45968, timeout 600 s)
+[2026-10-31T00:49:08+00:00] start cnn16-32-64__cv1__s0 (attempt 1, pid 47652, timeout 600 s)
+[2026-10-31T00:49:08+00:00] start cnn16-32-64__cv1__s0 (attempt 1, pid 47652, timeout 600 s)
+[2026-10-31T00:49:41+00:00] done  cnn16-32-64__cv0__s0: final val acc 0.8435, 26.2 s
+[2026-10-31T00:49:41+00:00] done  cnn16-32-64__cv0__s0: final val acc 0.8435, 26.2 s
+[2026-10-31T00:49:41+00:00] done  cnn16-32-64__cv1__s0: final val acc 0.84575, 26.1 s
+[2026-10-31T00:49:41+00:00] done  cnn16-32-64__cv1__s0: final val acc 0.84575, 26.1 s
+[2026-10-31T00:49:41+00:00] start cnn16-32-64__cv2__s0 (attempt 1, pid 41504, timeout 600 s)
+[2026-10-31T00:49:41+00:00] start cnn16-32-64__cv2__s0 (attempt 1, pid 41504, timeout 600 s)
+[2026-10-31T00:49:41+00:00] start cnn16-32-64__cv3__s0 (attempt 1, pid 47780, timeout 600 s)
+[2026-10-31T00:49:41+00:00] start cnn16-32-64__cv3__s0 (attempt 1, pid 47780, timeout 600 s)
+[2026-10-31T00:50:17+00:00] done  cnn16-32-64__cv2__s0: final val acc 0.849, 26.6 s
+[2026-10-31T00:50:17+00:00] done  cnn16-32-64__cv2__s0: final val acc 0.849, 26.6 s
+[2026-10-31T00:50:17+00:00] done  cnn16-32-64__cv3__s0: final val acc 0.8453333333333334, 26.6 s
+[2026-10-31T00:50:17+00:00] done  cnn16-32-64__cv3__s0: final val acc 0.8453333333333334, 26.6 s
+[2026-10-31T00:50:17+00:00] start cnn16-32-64__cv4__s0 (attempt 1, pid 43132, timeout 600 s)
+[2026-10-31T00:50:17+00:00] start cnn16-32-64__cv4__s0 (attempt 1, pid 43132, timeout 600 s)
+[2026-10-31T00:50:50+00:00] done  cnn16-32-64__cv4__s0: final val acc 0.8529166666666667, 26.4 s
+[2026-10-31T00:50:50+00:00] done  cnn16-32-64__cv4__s0: final val acc 0.8529166666666667, 26.4 s
+[2026-10-31T00:50:50+00:00] CV summary:
+               mean       std  count
+name                                
+cnn16-32-64  0.8473  0.003713      5
+[2026-10-31T00:50:50+00:00] CV summary:
+               mean       std  count
+name                                
+cnn16-32-64  0.8473  0.003713      5
+[2026-10-31T00:50:50+00:00] finished: 7/7 runs completed
+[2026-10-31T00:50:50+00:00] finished: 7/7 runs completed

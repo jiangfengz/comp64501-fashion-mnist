@@ -1,0 +1,37 @@
+{
+  "plan": "stage1_selftest",
+  "plan_file": "experiments\\plans\\stage1_selftest.py",
+  "argv": [
+    "experiments\\plans\\stage1_selftest.py",
+    "3"
+  ],
+  "task_name": null,
+  "pid": 3804,
+  "state": "finished",
+  "first_started_at": "2026-10-31T00:45:46+00:00",
+  "started_at": "2026-10-31T00:45:46+00:00",
+  "restarts": {},
+  "stage": "failures",
+  "stage_index": 0,
+  "n_stages": 1,
+  "done": 1,
+  "total": 4,
+  "failed": 3,
+  "running": [],
+  "stages_finished": [
+    "failures"
+  ],
+  "message": "finished: 1/4 runs completed; missing: over_budget_mlp128__holdout__s0, timeout_cnn__holdout__s0, bad_config__holdout__s0",
+  "last_heartbeat": "2026-10-31T00:47:11+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 4,
+    "completed": 1,
+    "missing": [
+      "over_budget_mlp128__holdout__s0",
+      "timeout_cnn__holdout__s0",
+      "bad_config__holdout__s0"
+    ]
+  }
+}

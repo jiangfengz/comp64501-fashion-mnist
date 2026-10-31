@@ -1,0 +1,9 @@
+[
+  {
+    "started_at": "2026-10-31T00:47:57+00:00",
+    "ended_at": "2026-10-31T00:48:27+00:00",
+    "exit_code": null,
+    "outcome": "interrupted",
+    "reason": "orphaned by a previous orchestrator; killed and restarted"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "state": "failed",
+  "pid": 50520,
+  "started_at": "2026-10-31T00:46:32+00:00",
+  "last_heartbeat": "2026-10-31T00:46:32+00:00",
+  "epoch": 0,
+  "n_epochs": 1,
+  "ended_at": "2026-10-31T00:46:32+00:00",
+  "exit_code": 1,
+  "error": "Traceback (most recent call last):\n  File \"E:\\UK\\\u4e0a\u5b66\u671f\\Machine Learning\\code assignment\\experiments\\run_one.py\", line 152, in main\n    summary = run(run_dir)\n              ^^^^^^^^^^^^\n  File \"E:\\UK\\\u4e0a\u5b66\u671f\\Machine Learning\\code assignment\\experiments\\run_one.py\", line 90, in run\n    state_dict, history = train_fashion_model(\n                          ^^^^^^^^^^^^^^^^^^^^\nTypeError: train_fashion_model() got an unexpected keyword argument 'not_an_argument'\n"
+}

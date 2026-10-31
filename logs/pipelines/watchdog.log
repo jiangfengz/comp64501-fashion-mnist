@@ -1,0 +1,2 @@
+[2026-10-31T00:48:25+00:00] stage1_smoke: orchestrator pid 51496 is gone but the state is 'running' -> started scheduled task COMP64501-stage1_smoke (restart 1/2 in stage screen)
+[2026-10-31T00:49:08+00:00] stage1_smoke: no heartbeat for 0 min (hung) -> started scheduled task COMP64501-stage1_smoke (restart 2/2 in stage screen)

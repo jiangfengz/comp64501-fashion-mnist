@@ -1,0 +1,342 @@
+{
+  "n_images": 60000,
+  "image_shape": [
+    28,
+    28
+  ],
+  "dtype": "uint8",
+  "class_names": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "class_counts": [
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000,
+    6000
+  ],
+  "pixel_mean": 0.2860405969887955,
+  "pixel_std": 0.35302424451492254,
+  "fraction_zero_pixels": 0.5020514030612244,
+  "norm_stats_per_split": {
+    "holdout": {
+      "mean": 0.28600023679471787,
+      "std": 0.3529598933791693,
+      "n_train": 50000,
+      "abs_diff_vs_full": {
+        "mean": 4.0360194077659894e-05,
+        "std": 6.435113575326001e-05
+      }
+    },
+    "cv_fold0": {
+      "mean": 0.2865079281712685,
+      "std": 0.3532414027381694,
+      "n_train": 48000,
+      "abs_diff_vs_full": {
+        "mean": 0.00046733118247299643,
+        "std": 0.00021715822324686052
+      }
+    },
+    "cv_fold1": {
+      "mean": 0.28608671739529146,
+      "std": 0.35293127118283846,
+      "n_train": 48000,
+      "abs_diff_vs_full": {
+        "mean": 4.6120406495930855e-05,
+        "std": 9.297333208407865e-05
+      }
+    },
+    "cv_fold2": {
+      "mean": 0.28593732628468055,
+      "std": 0.35291195711811413,
+      "n_train": 48000,
+      "abs_diff_vs_full": {
+        "mean": 0.00010327070411497719,
+        "std": 0.00011228739680840816
+      }
+    },
+    "cv_fold3": {
+      "mean": 0.28571577474739895,
+      "std": 0.3529325798961415,
+      "n_train": 48000,
+      "abs_diff_vs_full": {
+        "mean": 0.0003248222413965718,
+        "std": 9.166461878101773e-05
+      }
+    },
+    "cv_fold4": {
+      "mean": 0.28595523834533815,
+      "std": 0.3531034067726628,
+      "n_train": 48000,
+      "abs_diff_vs_full": {
+        "mean": 8.535864345737831e-05,
+        "std": 7.916225774023955e-05
+      }
+    },
+    "max_abs_diff_vs_full": {
+      "mean": 0.00046733118247299643,
+      "std": 0.00021715822324686052
+    }
+  },
+  "per_class": {
+    "T-shirt/top": {
+      "mean_intensity": 0.3256077664399093,
+      "fraction_nonzero_pixels": 0.5941241496598639
+    },
+    "Trouser": {
+      "mean_intensity": 0.22290531462585034,
+      "fraction_nonzero_pixels": 0.34867687074829934
+    },
+    "Pullover": {
+      "mean_intensity": 0.37670102957849805,
+      "fraction_nonzero_pixels": 0.64871875
+    },
+    "Dress": {
+      "mean_intensity": 0.25889768073896224,
+      "fraction_nonzero_pixels": 0.4279081632653061
+    },
+    "Coat": {
+      "mean_intensity": 0.3853255118714152,
+      "fraction_nonzero_pixels": 0.6017310799319728
+    },
+    "Sandal": {
+      "mean_intensity": 0.13673547669067626,
+      "fraction_nonzero_pixels": 0.32114136904761903
+    },
+    "Shirt": {
+      "mean_intensity": 0.3317847839135654,
+      "fraction_nonzero_pixels": 0.6291232993197279
+    },
+    "Sneaker": {
+      "mean_intensity": 0.16769440109377085,
+      "fraction_nonzero_pixels": 0.33792750850340136
+    },
+    "Bag": {
+      "mean_intensity": 0.3535574621515273,
+      "fraction_nonzero_pixels": 0.5856147959183673
+    },
+    "Ankle boot": {
+      "mean_intensity": 0.30119654278378016,
+      "fraction_nonzero_pixels": 0.48451998299319726
+    }
+  },
+  "exact_duplicates": {
+    "n_duplicate_groups": 0,
+    "n_conflicting_label_groups": 0,
+    "n_images_in_duplicate_groups": 0,
+    "n_redundant_images": 0
+  },
+  "proxy_classifiers": {
+    "n_holdout_train": 50000,
+    "n_holdout_validation": 10000,
+    "nearest_class_mean_accuracy": 0.6903,
+    "pca50_knn5_accuracy": 0.8618,
+    "pca50_knn5_per_class_recall": {
+      "T-shirt/top": 0.867,
+      "Trouser": 0.969,
+      "Pullover": 0.763,
+      "Dress": 0.894,
+      "Coat": 0.768,
+      "Sandal": 0.875,
+      "Shirt": 0.62,
+      "Sneaker": 0.936,
+      "Bag": 0.968,
+      "Ankle boot": 0.958
+    },
+    "top_confused_pairs": [
+      [
+        "Shirt",
+        "T-shirt/top",
+        170
+      ],
+      [
+        "Pullover",
+        "Coat",
+        132
+      ],
+      [
+        "Coat",
+        "Pullover",
+        118
+      ],
+      [
+        "Shirt",
+        "Pullover",
+        103
+      ],
+      [
+        "T-shirt/top",
+        "Shirt",
+        84
+      ]
+    ],
+    "pca_components": 50,
+    "pca_explained_variance_ratio_sum": 0.8618894219398499,
+    "pca_random_state": 0,
+    "pca_iterated_power": 3,
+    "knn_neighbors": 5,
+    "confusion_counts": [
+      [
+        867,
+        0,
+        13,
+        21,
+        5,
+        0,
+        84,
+        0,
+        10,
+        0
+      ],
+      [
+        7,
+        969,
+        4,
+        18,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        21,
+        0,
+        763,
+        10,
+        132,
+        0,
+        71,
+        0,
+        3,
+        0
+      ],
+      [
+        34,
+        6,
+        1,
+        894,
+        37,
+        0,
+        23,
+        0,
+        5,
+        0
+      ],
+      [
+        4,
+        1,
+        118,
+        33,
+        768,
+        0,
+        73,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        875,
+        0,
+        84,
+        1,
+        38
+      ],
+      [
+        170,
+        1,
+        103,
+        18,
+        78,
+        0,
+        620,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        936,
+        0,
+        52
+      ],
+      [
+        4,
+        0,
+        4,
+        9,
+        3,
+        1,
+        6,
+        3,
+        968,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        34,
+        1,
+        958
+      ]
+    ]
+  },
+  "class_mean_correlation_top_pairs": [
+    [
+      "Coat",
+      "Shirt",
+      0.9668900345193391
+    ],
+    [
+      "Pullover",
+      "Coat",
+      0.9575619195688251
+    ],
+    [
+      "Pullover",
+      "Shirt",
+      0.947899213990801
+    ],
+    [
+      "Trouser",
+      "Dress",
+      0.8784670436187678
+    ],
+    [
+      "Sandal",
+      "Sneaker",
+      0.8733105386533043
+    ]
+  ]
+}

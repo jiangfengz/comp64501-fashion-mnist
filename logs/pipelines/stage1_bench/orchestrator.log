@@ -1,0 +1,43 @@
+[2026-10-31T00:51:10+00:00] orchestrator started (pid 52168), plan stage1_bench
+[2026-10-31T00:51:10+00:00] stage settings: 8 runs planned, 0 already done, 0 failed before, 8 to run, parallel 1
+[2026-10-31T00:51:10+00:00] start bench-w0__holdout__s0 (attempt 1, pid 50356, timeout 600 s)
+[2026-10-31T00:52:13+00:00] done  bench-w0__holdout__s0: final val acc 0.8882, 54.8 s
+[2026-10-31T00:52:13+00:00] start bench-w2__holdout__s0 (attempt 1, pid 43284, timeout 600 s)
+[2026-10-31T00:52:52+00:00] done  bench-w2__holdout__s0: final val acc 0.8878, 33.2 s
+[2026-10-31T00:52:52+00:00] start bench-w4__holdout__s0 (attempt 1, pid 43896, timeout 600 s)
+[2026-10-31T00:53:28+00:00] done  bench-w4__holdout__s0: final val acc 0.8898, 27.9 s
+[2026-10-31T00:53:28+00:00] start bench-w8__holdout__s0 (attempt 1, pid 45016, timeout 600 s)
+[2026-10-31T00:54:10+00:00] done  bench-w8__holdout__s0: final val acc 0.8899, 35.1 s
+[2026-10-31T00:54:10+00:00] start bench-w4-noamp__holdout__s0 (attempt 1, pid 50632, timeout 600 s)
+[2026-10-31T00:54:43+00:00] done  bench-w4-noamp__holdout__s0: final val acc 0.8888, 24.5 s
+[2026-10-31T00:54:43+00:00] start bench-w4-b256__holdout__s0 (attempt 1, pid 51868, timeout 600 s)
+[2026-10-31T00:55:19+00:00] done  bench-w4-b256__holdout__s0: final val acc 0.8796, 27.9 s
+[2026-10-31T00:55:19+00:00] start bench-w4-trivial__holdout__s0 (attempt 1, pid 37000, timeout 600 s)
+[2026-10-31T00:56:01+00:00] done  bench-w4-trivial__holdout__s0: final val acc 0.8679, 35.9 s
+[2026-10-31T00:56:01+00:00] start bench-w8-trivial__holdout__s0 (attempt 1, pid 43284, timeout 600 s)
+[2026-10-31T00:56:46+00:00] done  bench-w8-trivial__holdout__s0: final val acc 0.8674, 36.7 s
+[2026-10-31T00:56:46+00:00] stage p1: 2 runs planned, 0 already done, 0 failed before, 2 to run, parallel 1
+[2026-10-31T00:56:46+00:00] start bench-p1__holdout__s0 (attempt 1, pid 45568, timeout 600 s)
+[2026-10-31T00:57:22+00:00] done  bench-p1__holdout__s0: final val acc 0.8903, 28.2 s
+[2026-10-31T00:57:22+00:00] start bench-p1__holdout__s1 (attempt 1, pid 48460, timeout 600 s)
+[2026-10-31T00:57:59+00:00] done  bench-p1__holdout__s1: final val acc 0.8903, 28.8 s
+[2026-10-31T00:57:59+00:00] stage p2: 4 runs planned, 0 already done, 0 failed before, 4 to run, parallel 2
+[2026-10-31T00:57:59+00:00] start bench-p2__holdout__s0 (attempt 1, pid 51224, timeout 600 s)
+[2026-10-31T00:57:59+00:00] start bench-p2__holdout__s1 (attempt 1, pid 51960, timeout 600 s)
+[2026-10-31T00:58:38+00:00] done  bench-p2__holdout__s0: final val acc 0.8906, 31.1 s
+[2026-10-31T00:58:38+00:00] done  bench-p2__holdout__s1: final val acc 0.8888, 31.1 s
+[2026-10-31T00:58:38+00:00] start bench-p2__holdout__s2 (attempt 1, pid 10600, timeout 600 s)
+[2026-10-31T00:58:38+00:00] start bench-p2__holdout__s3 (attempt 1, pid 46524, timeout 600 s)
+[2026-10-31T00:59:17+00:00] done  bench-p2__holdout__s2: final val acc 0.8882, 30.8 s
+[2026-10-31T00:59:17+00:00] done  bench-p2__holdout__s3: final val acc 0.8877, 31.1 s
+[2026-10-31T00:59:17+00:00] stage p4: 4 runs planned, 0 already done, 0 failed before, 4 to run, parallel 4
+[2026-10-31T00:59:17+00:00] start bench-p4__holdout__s0 (attempt 1, pid 50368, timeout 600 s)
+[2026-10-31T00:59:17+00:00] start bench-p4__holdout__s1 (attempt 1, pid 41916, timeout 600 s)
+[2026-10-31T00:59:17+00:00] start bench-p4__holdout__s2 (attempt 1, pid 48464, timeout 600 s)
+[2026-10-31T00:59:17+00:00] start bench-p4__holdout__s3 (attempt 1, pid 43032, timeout 600 s)
+[2026-10-31T01:00:08+00:00] done  bench-p4__holdout__s0: final val acc 0.8887, 40.9 s
+[2026-10-31T01:00:08+00:00] done  bench-p4__holdout__s1: final val acc 0.8904, 40.7 s
+[2026-10-31T01:00:08+00:00] done  bench-p4__holdout__s2: final val acc 0.8897, 40.8 s
+[2026-10-31T01:00:08+00:00] done  bench-p4__holdout__s3: final val acc 0.8877, 41.0 s
+[2026-10-31T01:00:08+00:00] stage report: 0 runs planned, 0 already done, 0 failed before, 0 to run, parallel 1
+[2026-10-31T01:00:08+00:00] finished: 18/18 runs completed

@@ -1,0 +1,14 @@
+
+===== attempt 1 started 2026-10-31T00:47:42+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/3], Training Loss: 0.9759, Training Acc: 0.6468, Val Loss: 0.5633, Val Acc: 0.7885, 12.5s
+Epoch [2/3], Training Loss: 0.5761, Training Acc: 0.7859, Val Loss: 0.4585, Val Acc: 0.8335, 6.7s
+
+===== attempt 2 started 2026-10-31T00:48:27+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/3], Training Loss: 0.9759, Training Acc: 0.6468, Val Loss: 0.5633, Val Acc: 0.7885, 12.2s
+Epoch [2/3], Training Loss: 0.5761, Training Acc: 0.7859, Val Loss: 0.4585, Val Acc: 0.8335, 7.0s
+Epoch [3/3], Training Loss: 0.4973, Training Acc: 0.8194, Val Loss: 0.4381, Val Acc: 0.8362, 6.9s
+COMPLETED mlp120__holdout__s0: final val acc 0.8362, 95410 params, 28.7 s

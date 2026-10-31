@@ -1,0 +1,37 @@
+{
+  "plan": "stage1_bench",
+  "plan_file": "experiments\\plans\\stage1_bench.py",
+  "argv": [
+    "experiments\\plans\\stage1_bench.py",
+    "1"
+  ],
+  "task_name": "COMP64501-stage1_bench",
+  "pid": 52168,
+  "state": "finished",
+  "first_started_at": "2026-10-31T00:51:10+00:00",
+  "started_at": "2026-10-31T00:51:10+00:00",
+  "restarts": {},
+  "stage": "report",
+  "stage_index": 4,
+  "n_stages": 5,
+  "done": 0,
+  "total": 0,
+  "failed": 0,
+  "running": [],
+  "stages_finished": [
+    "settings",
+    "p1",
+    "p2",
+    "p4",
+    "report"
+  ],
+  "message": "finished: 18/18 runs completed",
+  "last_heartbeat": "2026-10-31T01:00:08+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 18,
+    "completed": 18,
+    "missing": []
+  }
+}

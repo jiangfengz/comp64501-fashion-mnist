@@ -17,6 +17,7 @@ dev = [
     "ipykernel>=7.1.0",
     "matplotlib>=3.10.7",
     "notebook>=7.6.4",
+    "optuna>=5.0.0",
 ]
 
 # Use the CPU-only PyTorch build on Linux (and so in Docker): the CUDA build adds about 4 GB

@@ -1,0 +1,96 @@
+[
+  {
+    "run_id": "over_budget_mlp128__holdout__s0",
+    "name": "over_budget_mlp128",
+    "model": {
+      "arch": "mlp",
+      "hidden_size": 128
+    },
+    "train": {
+      "n_epochs": 1,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "num_workers": 0,
+      "amp": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {},
+    "expected_minutes": 5.0,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "timeout_cnn__holdout__s0",
+    "name": "timeout_cnn",
+    "model": {
+      "arch": "simple_cnn"
+    },
+    "train": {
+      "n_epochs": 50,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "num_workers": 0,
+      "amp": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {},
+    "expected_minutes": 5.0,
+    "timeout_s": 25
+  },
+  {
+    "run_id": "bad_config__holdout__s0",
+    "name": "bad_config",
+    "model": {
+      "arch": "simple_cnn"
+    },
+    "train": {
+      "n_epochs": 1,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "num_workers": 0,
+      "amp": true,
+      "not_an_argument": 1
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {},
+    "expected_minutes": 5.0,
+    "timeout_s": 900
+  },
+  {
+    "run_id": "ok_cnn__holdout__s0",
+    "name": "ok_cnn",
+    "model": {
+      "arch": "simple_cnn"
+    },
+    "train": {
+      "n_epochs": 1,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "num_workers": 0,
+      "amp": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {},
+    "expected_minutes": 5.0,
+    "timeout_s": 900
+  }
+]

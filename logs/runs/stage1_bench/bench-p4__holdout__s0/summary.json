@@ -1,0 +1,57 @@
+{
+  "run_id": "bench-p4__holdout__s0",
+  "plan": "stage1_bench",
+  "name": "bench-p4",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 94186,
+  "final_val_acc": 0.8887,
+  "final_val_loss": 0.31054073870182036,
+  "best_val_acc": 0.8887,
+  "best_epoch": 3,
+  "final_train_loss": 0.34603398740291597,
+  "final_train_acc": 0.876522435897436,
+  "n_epochs": 3,
+  "train_time_s": 40.9,
+  "time_per_epoch_s": 12.6,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "6127a05+dirty",
+  "config_hash": "efd4eaccd9c4",
+  "finished_at": "2026-10-31T01:00:04+00:00",
+  "model": {
+    "arch": "simple_cnn",
+    "channels": [
+      32,
+      64,
+      128
+    ]
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.002,
+    "optimizer": "adamw",
+    "weight_decay": 0.0005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 4,
+    "amp": true
+  },
+  "tags": {},
+  "reloaded_val_acc": 0.8887,
+  "reloaded_val_loss": 0.31054073870182036,
+  "val_acc_per_class": [
+    0.869,
+    0.977,
+    0.851,
+    0.91,
+    0.83,
+    0.936,
+    0.611,
+    0.962,
+    0.972,
+    0.969
+  ]
+}

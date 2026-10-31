@@ -1,0 +1,8 @@
+{
+  "rule": "highest final hold-out val acc",
+  "best": "cnn16-32-64",
+  "scores": {
+    "mlp120": 0.8362,
+    "cnn16-32-64": 0.8721
+  }
+}
