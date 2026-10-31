@@ -79,6 +79,14 @@ class Context:
         self._stage_runs = stage_runs   # stage name -> list of run specs
         self.log = log
 
+    def specs(self, stage):
+        """The planned run specs of a stage (completed or not)."""
+        return list(self._stage_runs.get(stage, []))
+
+    def summary(self, spec):
+        """summary.json of one run spec, or None if that run did not complete."""
+        return read_json(os.path.join(self.runs_dir, spec['run_id'], 'summary.json'))
+
     def summaries(self, stage):
         """summary.json of every completed run of a stage (failed runs are missing from the list)."""
         out = []

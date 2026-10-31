@@ -16,6 +16,8 @@ exactly the code that was validated. Nothing here touches the official test set.
 | `watchdog.py` | restarts a dead or hung orchestrator (scheduled every 10 min) |
 | `launch.ps1` | starts a plan as a Windows scheduled task (+ registers the watchdog task) |
 | `status.py` | one line per pipeline: state, stage, done/total, failures, ETA, heartbeat |
+| `stop.py` | stops a pipeline so that the watchdog does not restart it |
+| `dry_run.py` | goes through a plan with fake results, to check its logic before launching |
 | `aggregate.py` | rebuilds `logs/experiments.csv` from every completed run |
 | `plans/*.py` | the experiment plans (one file per plan; `PLAN` must equal the file name) |
 
@@ -45,11 +47,16 @@ powershell -ExecutionPolicy Bypass -File experiments\launch.ps1 -Plan experiment
   (`summary.json` present, same config) are skipped; runs left half-done are marked interrupted and rerun.
   A run that already used its 3 attempts is reported as failed and not retried; to give it new attempts
   (e.g. after fixing the cause), rename its `attempts.json` (keep it as the record) and relaunch.
-- **One pipeline at a time, at most `-Parallel 4`.** Each run spawns 4 DataLoader workers, and every
-  process commits memory for torch/CUDA. Two pipelines at `-Parallel 3` (6 runs) used up the Windows commit
-  limit (32 GB RAM, about 49 GB with the page file) on 2026-10-31: 8 runs failed with `MemoryError`,
-  error 1455 ("paging file too small") and CUDA initialisation errors.
-- **Stop**: `Stop-ScheduledTask -TaskName COMP64501-<plan>`, then kill any leftover `python.exe` run processes.
+- **One pipeline at a time, and mind the commit charge.** Each run commits about 3.9 GB (main process with
+  CUDA) plus about 1.6 GB per DataLoader worker (Windows spawns workers and each re-imports torch): about
+  10 GB with 4 workers. Other programs on the laptop hold about 24 GB of the 49.4 GB commit limit (32 GB RAM +
+  page file). Two pipelines at `-Parallel 3` (6 runs) used it up on 2026-10-31: 8 runs failed with
+  `MemoryError`, error 1455 ("paging file too small") and CUDA initialisation errors. Stage 3 runs 2 runs x 3
+  workers. Check before raising it: `(Get-Counter '\Memory\Committed Bytes','\Memory\Commit Limit').CounterSamples`.
+  The orchestrator itself should not import torch (about 2.4 GB for the whole pipeline).
+- **Stop**: `.venv\Scripts\python -m experiments.stop --plan <plan>` (ends the task, kills the orchestrator and its
+  runs, sets the state to `stopped`). Only stopping the task and killing the processes is not enough: the state
+  stays `running`, and the watchdog restarts the pipeline within 10 minutes (seen on 2026-10-31).
 - **Remove the tasks** when done: `Unregister-ScheduledTask -TaskName COMP64501-<plan> -Confirm:$false`
   (and `COMP64501-watchdog`).
 - Short plans can also run in the foreground: `.venv\Scripts\python -m experiments.orchestrate --plan ...`.
@@ -105,6 +112,23 @@ def stages():
   takes over 15 min looks hung to the watchdog).
 - Selection uses the **final-epoch** validation accuracy (`final_val_acc`), not the best epoch, which would
   be an optimistic, val-tuned number. `best_val_acc` / `best_epoch` are logged for diagnosing over-training.
+
+## Dry run
+
+`python -m experiments.dry_run --plan experiments/plans/<plan>.py [--fail 0.02]` goes through every stage's
+`runs()` and after-hook with fake results (deterministic in the config), in a temporary folder: it checks run
+counts, unique run ids and hook logic before anything trains, and runs the plan twice to confirm the run lists
+are identical (resuming needs that).
+
+## Stage 3 additions
+
+- `stage3_space.py`: the eight families' shape spaces, `fit_width` (largest width that fits a parameter
+  budget), `propose` (Optuna TPE proposals rebuilt from saved results with a fixed seed, so resuming gives
+  the same proposals). Fits are cached in `logs/pipelines/stage3_arch/fit_cache.json`
+  (`python -m experiments.stage3_space --precompute` fills it; a missing fit is computed in a subprocess), so the
+  orchestrator never imports torch.
+- `test_architectures.py`: forward / backward / parameter-count checks of every family and attention variant.
+- `plans/stage3_arch.py`: the architecture search; `plans/stage3_smoke.py`: 2-epoch timing of every family.
 
 ## Tested in stage 1 (2026-10-31)
 
