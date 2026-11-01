@@ -1,0 +1,63 @@
+{
+  "run_id": "mobilenetv2-f376c885_lr1e-02__holdout__s0",
+  "name": "mobilenetv2-f376c885_lr1e-02",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      10,
+      20,
+      40
+    ],
+    "blocks": [
+      2,
+      3,
+      4
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "activation": "relu6"
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "mobilenetv2",
+    "shape": {
+      "b1": 2,
+      "b2": 3,
+      "b3": 4,
+      "expansion": 6,
+      "kernel": 3,
+      "activation": "relu6",
+      "attention": null,
+      "growth": 2.0
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search3",
+    "params": 97810,
+    "desc": "mobilenetv2 widths=10-20-40 blocks=2-3-4 strides=1-2-2 expansion=6 kernel_size=3 stem_width=16 activation=relu6",
+    "trial_round": 3
+  },
+  "plan": "stage3_arch"
+}

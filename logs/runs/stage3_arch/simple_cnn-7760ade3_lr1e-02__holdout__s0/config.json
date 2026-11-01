@@ -1,0 +1,46 @@
+{
+  "run_id": "simple_cnn-7760ade3_lr1e-02__holdout__s0",
+  "name": "simple_cnn-7760ade3_lr1e-02",
+  "model": {
+    "arch": "simple_cnn",
+    "channels": [
+      14,
+      28,
+      58
+    ],
+    "convs_per_stage": 3,
+    "kernel_size": 3
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "simple_cnn",
+    "shape": {
+      "convs": 3,
+      "kernel": 3,
+      "growth": 2.0
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search0",
+    "params": 97652,
+    "desc": "simple_cnn channels=14-28-58 convs_per_stage=3 kernel_size=3",
+    "trial_round": 0
+  },
+  "plan": "stage3_arch"
+}

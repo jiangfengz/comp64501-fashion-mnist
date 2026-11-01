@@ -1,0 +1,87 @@
+{
+  "run_id": "ghostnet-307dbd4a_lr1e-02__holdout__s0",
+  "plan": "stage3_arch",
+  "name": "ghostnet-307dbd4a_lr1e-02",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 94962,
+  "final_val_acc": 0.9476,
+  "final_val_loss": 0.15727239698171616,
+  "best_val_acc": 0.9476,
+  "best_epoch": 30,
+  "final_train_loss": 0.10349763163771385,
+  "final_train_acc": 0.962459935897436,
+  "n_epochs": 30,
+  "train_time_s": 521.5,
+  "time_per_epoch_s": 17.29,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "eefb3d5cd008",
+  "finished_at": "2026-10-31T08:41:09+00:00",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      28,
+      58,
+      116
+    ],
+    "blocks": [
+      1,
+      2,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "tags": {
+    "family": "ghostnet",
+    "shape": {
+      "b1": 1,
+      "b2": 2,
+      "b3": 1,
+      "expansion": 6,
+      "kernel": 5,
+      "attention": null,
+      "growth": 2.0
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search0",
+    "params": 94962,
+    "desc": "ghostnet widths=28-58-116 blocks=1-2-1 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16",
+    "trial_round": 0
+  },
+  "reloaded_val_acc": 0.9476,
+  "reloaded_val_loss": 0.15727239698171616,
+  "val_acc_per_class": [
+    0.917,
+    0.993,
+    0.918,
+    0.954,
+    0.922,
+    0.99,
+    0.831,
+    0.984,
+    0.991,
+    0.976
+  ]
+}

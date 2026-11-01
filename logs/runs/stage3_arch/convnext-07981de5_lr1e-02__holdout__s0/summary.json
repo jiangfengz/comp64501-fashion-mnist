@@ -1,0 +1,81 @@
+{
+  "run_id": "convnext-07981de5_lr1e-02__holdout__s0",
+  "plan": "stage3_arch",
+  "name": "convnext-07981de5_lr1e-02",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 92522,
+  "final_val_acc": 0.9177,
+  "final_val_loss": 0.2226988211274147,
+  "best_val_acc": 0.9177,
+  "best_epoch": 30,
+  "final_train_loss": 0.22314583947643254,
+  "final_train_acc": 0.916025641025641,
+  "n_epochs": 30,
+  "train_time_s": 284.6,
+  "time_per_epoch_s": 9.4,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "e3fb738a65e1",
+  "finished_at": "2026-10-31T11:10:29+00:00",
+  "model": {
+    "arch": "convnext",
+    "widths": [
+      14,
+      28,
+      58
+    ],
+    "depths": [
+      3,
+      2,
+      2
+    ],
+    "kernel_size": 7,
+    "mlp_ratio": 4,
+    "stem": "patch2"
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "tags": {
+    "family": "convnext",
+    "shape": {
+      "d1": 3,
+      "d2": 2,
+      "d3": 2,
+      "kernel": 7,
+      "mlp_ratio": 4,
+      "stem": "patch2"
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search1",
+    "params": 92522,
+    "desc": "convnext widths=14-28-58 depths=3-2-2 kernel_size=7 mlp_ratio=4 stem=patch2",
+    "trial_round": 1
+  },
+  "reloaded_val_acc": 0.9177,
+  "reloaded_val_loss": 0.2226988211274147,
+  "val_acc_per_class": [
+    0.891,
+    0.988,
+    0.868,
+    0.935,
+    0.857,
+    0.979,
+    0.729,
+    0.97,
+    0.988,
+    0.972
+  ]
+}

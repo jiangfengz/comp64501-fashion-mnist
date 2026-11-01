@@ -1,0 +1,47 @@
+{
+  "run_id": "vit-d2ca35b4_lr1e-02__holdout__s0",
+  "name": "vit-d2ca35b4_lr1e-02",
+  "model": {
+    "arch": "vit",
+    "dim": 44,
+    "depth": 5,
+    "heads": 4,
+    "mlp_ratio": 2,
+    "stem": "conv",
+    "patch_size": 2
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "vit",
+    "shape": {
+      "depth": 5,
+      "heads": 4,
+      "mlp_ratio": 2,
+      "stem": "conv",
+      "patch": 2
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search3",
+    "params": 89506,
+    "desc": "vit dim=44 depth=5 heads=4 mlp_ratio=2 stem=conv patch_size=2",
+    "trial_round": 3
+  },
+  "plan": "stage3_arch"
+}

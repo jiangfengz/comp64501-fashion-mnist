@@ -1,0 +1,35 @@
+
+===== attempt 1 started 2026-10-31T21:44:01+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/30], Training Loss: 0.9178, Training Acc: 0.6821, Val Loss: 0.5143, Val Acc: 0.8086, 40.7s
+Epoch [2/30], Training Loss: 0.4228, Training Acc: 0.8453, Val Loss: 0.3727, Val Acc: 0.8605, 16.8s
+Epoch [3/30], Training Loss: 0.3571, Training Acc: 0.8700, Val Loss: 0.3837, Val Acc: 0.8607, 17.0s
+Epoch [4/30], Training Loss: 0.3212, Training Acc: 0.8830, Val Loss: 0.3246, Val Acc: 0.8837, 16.9s
+Epoch [5/30], Training Loss: 0.3066, Training Acc: 0.8887, Val Loss: 0.3129, Val Acc: 0.8852, 16.9s
+Epoch [6/30], Training Loss: 0.2923, Training Acc: 0.8938, Val Loss: 0.2673, Val Acc: 0.9038, 17.0s
+Epoch [7/30], Training Loss: 0.2755, Training Acc: 0.9020, Val Loss: 0.2814, Val Acc: 0.9003, 17.0s
+Epoch [8/30], Training Loss: 0.2626, Training Acc: 0.9039, Val Loss: 0.2420, Val Acc: 0.9126, 15.9s
+Epoch [9/30], Training Loss: 0.2510, Training Acc: 0.9093, Val Loss: 0.2335, Val Acc: 0.9157, 10.1s
+Epoch [10/30], Training Loss: 0.2383, Training Acc: 0.9140, Val Loss: 0.2400, Val Acc: 0.9176, 10.0s
+Epoch [11/30], Training Loss: 0.2303, Training Acc: 0.9168, Val Loss: 0.2519, Val Acc: 0.9104, 9.5s
+Epoch [12/30], Training Loss: 0.2197, Training Acc: 0.9198, Val Loss: 0.2932, Val Acc: 0.8854, 17.2s
+Epoch [13/30], Training Loss: 0.2127, Training Acc: 0.9220, Val Loss: 0.2353, Val Acc: 0.9153, 20.0s
+Epoch [14/30], Training Loss: 0.2063, Training Acc: 0.9251, Val Loss: 0.2331, Val Acc: 0.9150, 19.5s
+Epoch [15/30], Training Loss: 0.1990, Training Acc: 0.9278, Val Loss: 0.2237, Val Acc: 0.9205, 19.5s
+Epoch [16/30], Training Loss: 0.1883, Training Acc: 0.9313, Val Loss: 0.2353, Val Acc: 0.9168, 19.4s
+Epoch [17/30], Training Loss: 0.1790, Training Acc: 0.9352, Val Loss: 0.1894, Val Acc: 0.9315, 19.5s
+Epoch [18/30], Training Loss: 0.1731, Training Acc: 0.9378, Val Loss: 0.1954, Val Acc: 0.9298, 19.7s
+Epoch [19/30], Training Loss: 0.1640, Training Acc: 0.9404, Val Loss: 0.1850, Val Acc: 0.9344, 20.7s
+Epoch [20/30], Training Loss: 0.1540, Training Acc: 0.9449, Val Loss: 0.1707, Val Acc: 0.9392, 20.0s
+Epoch [21/30], Training Loss: 0.1464, Training Acc: 0.9463, Val Loss: 0.1708, Val Acc: 0.9387, 19.7s
+Epoch [22/30], Training Loss: 0.1369, Training Acc: 0.9515, Val Loss: 0.1696, Val Acc: 0.9392, 19.8s
+Epoch [23/30], Training Loss: 0.1262, Training Acc: 0.9538, Val Loss: 0.1598, Val Acc: 0.9416, 20.1s
+Epoch [24/30], Training Loss: 0.1160, Training Acc: 0.9578, Val Loss: 0.1592, Val Acc: 0.9469, 19.6s
+Epoch [25/30], Training Loss: 0.1048, Training Acc: 0.9622, Val Loss: 0.1582, Val Acc: 0.9461, 19.8s
+Epoch [26/30], Training Loss: 0.0952, Training Acc: 0.9655, Val Loss: 0.1587, Val Acc: 0.9480, 20.3s
+Epoch [27/30], Training Loss: 0.0879, Training Acc: 0.9686, Val Loss: 0.1594, Val Acc: 0.9474, 19.9s
+Epoch [28/30], Training Loss: 0.0803, Training Acc: 0.9723, Val Loss: 0.1607, Val Acc: 0.9483, 19.6s
+Epoch [29/30], Training Loss: 0.0767, Training Acc: 0.9728, Val Loss: 0.1602, Val Acc: 0.9480, 19.5s
+Epoch [30/30], Training Loss: 0.0780, Training Acc: 0.9726, Val Loss: 0.1605, Val Acc: 0.9474, 19.8s
+COMPLETED shufflenetv2-8935c10e_lr1e-02__holdout__s1: final val acc 0.9474, 99885 params, 564.4 s

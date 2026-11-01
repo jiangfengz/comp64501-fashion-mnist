@@ -1,0 +1,24 @@
+
+===== attempt 1 started 2026-11-01T00:17:38+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/30], Training Loss: 1.1314, Training Acc: 0.6255, Val Loss: 0.6154, Val Acc: 0.7652, 32.8s
+Epoch [2/30], Training Loss: 0.4872, Training Acc: 0.8225, Val Loss: 0.4856, Val Acc: 0.8202, 9.8s
+Epoch [3/30], Training Loss: 0.3893, Training Acc: 0.8580, Val Loss: 0.3639, Val Acc: 0.8667, 10.5s
+Epoch [4/30], Training Loss: 0.3546, Training Acc: 0.8700, Val Loss: 0.3764, Val Acc: 0.8596, 9.6s
+Epoch [5/30], Training Loss: 0.3357, Training Acc: 0.8772, Val Loss: 0.4580, Val Acc: 0.8472, 9.6s
+Epoch [6/30], Training Loss: 0.3198, Training Acc: 0.8821, Val Loss: 0.3134, Val Acc: 0.8879, 10.1s
+Epoch [7/30], Training Loss: 0.3061, Training Acc: 0.8881, Val Loss: 0.3292, Val Acc: 0.8858, 9.9s
+Epoch [8/30], Training Loss: 0.2929, Training Acc: 0.8926, Val Loss: 0.2813, Val Acc: 0.8995, 10.1s
+Epoch [9/30], Training Loss: 0.2811, Training Acc: 0.8969, Val Loss: 0.3122, Val Acc: 0.8901, 9.8s
+Epoch [10/30], Training Loss: 0.2685, Training Acc: 0.9016, Val Loss: 0.2598, Val Acc: 0.9045, 9.2s
+Epoch [11/30], Training Loss: 0.2583, Training Acc: 0.9046, Val Loss: 0.2714, Val Acc: 0.9046, 8.7s
+Epoch [12/30], Training Loss: 0.2480, Training Acc: 0.9085, Val Loss: 0.2369, Val Acc: 0.9151, 8.6s
+Epoch [13/30], Training Loss: 0.2398, Training Acc: 0.9117, Val Loss: 0.2521, Val Acc: 0.9097, 8.8s
+Epoch [14/30], Training Loss: 0.2327, Training Acc: 0.9158, Val Loss: 0.2617, Val Acc: 0.9069, 9.6s
+Epoch [15/30], Training Loss: 0.2269, Training Acc: 0.9181, Val Loss: 0.2281, Val Acc: 0.9164, 9.5s
+Epoch [16/30], Training Loss: 0.2215, Training Acc: 0.9189, Val Loss: 0.2960, Val Acc: 0.8927, 9.9s
+Epoch [17/30], Training Loss: 0.2133, Training Acc: 0.9214, Val Loss: 0.2218, Val Acc: 0.9202, 9.9s
+Epoch [18/30], Training Loss: 0.2052, Training Acc: 0.9249, Val Loss: 0.1964, Val Acc: 0.9290, 9.9s
+Epoch [19/30], Training Loss: 0.1958, Training Acc: 0.9281, Val Loss: 0.1989, Val Acc: 0.9274, 9.7s
+Epoch [20/30], Training Loss: 0.1915, Training Acc: 0.9305, Val Loss: 0.1959, Val Acc: 0.9290, 9.7s

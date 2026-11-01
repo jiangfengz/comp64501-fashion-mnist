@@ -1,0 +1,43 @@
+{
+  "run_id": "convmixer-22f7e400_lr1e-02__holdout__s0",
+  "name": "convmixer-22f7e400_lr1e-02",
+  "model": {
+    "arch": "convmixer",
+    "width": 92,
+    "depth": 10,
+    "kernel_size": 3,
+    "patch_size": 1
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "convmixer",
+    "shape": {
+      "depth": 10,
+      "kernel": 3,
+      "patch": 1
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search1",
+    "params": 99738,
+    "desc": "convmixer width=92 depth=10 kernel_size=3 patch_size=1",
+    "trial_round": 1
+  },
+  "plan": "stage3_arch"
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "simple_cnn-378fdc7c_lr3e-03__holdout__s0",
+  "plan": "stage3_arch",
+  "name": "simple_cnn-378fdc7c_lr3e-03",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 95096,
+  "final_val_acc": 0.9425,
+  "final_val_loss": 0.16508181244134904,
+  "best_val_acc": 0.9432,
+  "best_epoch": 27,
+  "final_train_loss": 0.12061036110688479,
+  "final_train_acc": 0.9567107371794872,
+  "n_epochs": 30,
+  "train_time_s": 158.9,
+  "time_per_epoch_s": 5.21,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "cac225529a0e",
+  "finished_at": "2026-10-31T04:41:58+00:00",
+  "model": {
+    "arch": "simple_cnn",
+    "channels": [
+      18,
+      36,
+      74
+    ],
+    "convs_per_stage": 2,
+    "kernel_size": 3
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.003
+  },
+  "tags": {
+    "family": "simple_cnn",
+    "shape": {
+      "convs": 2,
+      "kernel": 3,
+      "growth": 2.0
+    },
+    "budget": 100000,
+    "lr": 0.003,
+    "stage": "lr_check",
+    "params": 95096,
+    "desc": "simple_cnn channels=18-36-74 convs_per_stage=2 kernel_size=3",
+    "default": true
+  },
+  "reloaded_val_acc": 0.9425,
+  "reloaded_val_loss": 0.16508181244134904,
+  "val_acc_per_class": [
+    0.923,
+    0.991,
+    0.912,
+    0.945,
+    0.913,
+    0.983,
+    0.802,
+    0.984,
+    0.992,
+    0.98
+  ]
+}

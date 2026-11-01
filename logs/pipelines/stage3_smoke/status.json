@@ -1,0 +1,35 @@
+{
+  "plan": "stage3_smoke",
+  "plan_file": "experiments\\plans\\stage3_smoke.py",
+  "argv": [
+    "experiments\\plans\\stage3_smoke.py",
+    "2"
+  ],
+  "task_name": "COMP64501-stage3_smoke",
+  "pid": 43088,
+  "state": "finished",
+  "first_started_at": "2026-10-31T04:06:25+00:00",
+  "started_at": "2026-10-31T04:19:19+00:00",
+  "restarts": {
+    "smoke": 1
+  },
+  "stage": "smoke",
+  "stage_index": 0,
+  "n_stages": 1,
+  "done": 14,
+  "total": 14,
+  "failed": 0,
+  "running": [],
+  "stages_finished": [
+    "smoke"
+  ],
+  "message": "finished: 14/14 runs completed",
+  "last_heartbeat": "2026-10-31T04:28:18+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 14,
+    "completed": 14,
+    "missing": []
+  }
+}

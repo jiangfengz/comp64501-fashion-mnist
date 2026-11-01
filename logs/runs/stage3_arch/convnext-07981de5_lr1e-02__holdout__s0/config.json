@@ -1,0 +1,55 @@
+{
+  "run_id": "convnext-07981de5_lr1e-02__holdout__s0",
+  "name": "convnext-07981de5_lr1e-02",
+  "model": {
+    "arch": "convnext",
+    "widths": [
+      14,
+      28,
+      58
+    ],
+    "depths": [
+      3,
+      2,
+      2
+    ],
+    "kernel_size": 7,
+    "mlp_ratio": 4,
+    "stem": "patch2"
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "convnext",
+    "shape": {
+      "d1": 3,
+      "d2": 2,
+      "d3": 2,
+      "kernel": 7,
+      "mlp_ratio": 4,
+      "stem": "patch2"
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search1",
+    "params": 92522,
+    "desc": "convnext widths=14-28-58 depths=3-2-2 kernel_size=7 mlp_ratio=4 stem=patch2",
+    "trial_round": 1
+  },
+  "plan": "stage3_arch"
+}

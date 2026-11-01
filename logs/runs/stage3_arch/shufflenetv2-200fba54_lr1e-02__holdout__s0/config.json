@@ -1,0 +1,58 @@
+{
+  "run_id": "shufflenetv2-200fba54_lr1e-02__holdout__s0",
+  "name": "shufflenetv2-200fba54_lr1e-02",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "shufflenetv2",
+    "shape": {
+      "b1": 1,
+      "b2": 4,
+      "b3": 3,
+      "kernel": 3,
+      "growth": 2.0
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search1",
+    "params": 99578,
+    "desc": "shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16",
+    "trial_round": 1
+  },
+  "plan": "stage3_arch"
+}

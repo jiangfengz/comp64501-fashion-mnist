@@ -1,0 +1,69 @@
+{
+  "run_id": "convmixer-15231fd5_lr1e-02__holdout__s0",
+  "plan": "stage3_arch",
+  "name": "convmixer-15231fd5_lr1e-02",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 97058,
+  "final_val_acc": 0.9404,
+  "final_val_loss": 0.17152670472860337,
+  "best_val_acc": 0.9404,
+  "best_epoch": 30,
+  "final_train_loss": 0.12746767241221207,
+  "final_train_acc": 0.9526241987179487,
+  "n_epochs": 30,
+  "train_time_s": 300.6,
+  "time_per_epoch_s": 9.93,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "7dd252c6271b",
+  "finished_at": "2026-10-31T13:29:15+00:00",
+  "model": {
+    "arch": "convmixer",
+    "width": 56,
+    "depth": 12,
+    "kernel_size": 9,
+    "patch_size": 2
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "tags": {
+    "family": "convmixer",
+    "shape": {
+      "depth": 12,
+      "kernel": 9,
+      "patch": 2
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search2",
+    "params": 97058,
+    "desc": "convmixer width=56 depth=12 kernel_size=9 patch_size=2",
+    "trial_round": 2
+  },
+  "reloaded_val_acc": 0.9404,
+  "reloaded_val_loss": 0.17152670472860337,
+  "val_acc_per_class": [
+    0.895,
+    0.992,
+    0.916,
+    0.952,
+    0.895,
+    0.986,
+    0.821,
+    0.983,
+    0.99,
+    0.974
+  ]
+}

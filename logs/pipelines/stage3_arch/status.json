@@ -1,0 +1,36 @@
+{
+  "plan": "stage3_arch",
+  "plan_file": "experiments\\plans\\stage3_arch.py",
+  "argv": [
+    "experiments\\plans\\stage3_arch.py",
+    "2"
+  ],
+  "task_name": "COMP64501-stage3_arch",
+  "pid": 63032,
+  "state": "stopped",
+  "first_started_at": "2026-10-31T04:36:23+00:00",
+  "started_at": "2026-10-31T13:44:17+00:00",
+  "restarts": {},
+  "stage": "scaling",
+  "stage_index": 6,
+  "n_stages": 10,
+  "done": 16,
+  "total": 48,
+  "failed": 0,
+  "running": [
+    "shufflenetv2-0beb758a_lr1e-02__holdout__s2",
+    "simple_cnn-338074a6_lr1e-02__holdout__s0"
+  ],
+  "stages_finished": [
+    "lr_check",
+    "search0",
+    "search1",
+    "search2",
+    "search3",
+    "confirm"
+  ],
+  "message": "stopped by hand at 2026-11-01T00:21:19+00:00",
+  "last_heartbeat": "2026-11-01T00:21:05+00:00",
+  "queued": 30,
+  "eta_minutes": 110.9
+}

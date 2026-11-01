@@ -1,0 +1,61 @@
+{
+  "run_id": "ghostnet-b7b76b40_lr3e-03__holdout__s0",
+  "name": "ghostnet-b7b76b40_lr3e-03",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      28,
+      58,
+      116
+    ],
+    "blocks": [
+      2,
+      2,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 3,
+    "kernel_size": 3,
+    "stem_width": 16
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.003
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "ghostnet",
+    "shape": {
+      "b1": 2,
+      "b2": 2,
+      "b3": 2,
+      "expansion": 3,
+      "kernel": 3,
+      "attention": null,
+      "growth": 2.0
+    },
+    "budget": 100000,
+    "lr": 0.003,
+    "stage": "lr_check",
+    "params": 95682,
+    "desc": "ghostnet widths=28-58-116 blocks=2-2-2 strides=1-2-2 expansion=3 kernel_size=3 stem_width=16",
+    "default": true
+  },
+  "plan": "stage3_arch"
+}

@@ -1,0 +1,90 @@
+{
+  "run_id": "mobilenetv2-2a3398ca_lr1e-02__holdout__s0",
+  "plan": "stage3_arch",
+  "name": "mobilenetv2-2a3398ca_lr1e-02",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 93326,
+  "final_val_acc": 0.9469,
+  "final_val_loss": 0.15045642703771592,
+  "best_val_acc": 0.9477,
+  "best_epoch": 28,
+  "final_train_loss": 0.09821682232312667,
+  "final_train_acc": 0.9645833333333333,
+  "n_epochs": 30,
+  "train_time_s": 650.6,
+  "time_per_epoch_s": 21.59,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "24f9e76a11f2",
+  "finished_at": "2026-10-31T14:41:25+00:00",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      14,
+      22,
+      32
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "activation": "relu6",
+    "attention": "se"
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "tags": {
+    "family": "mobilenetv2",
+    "shape": {
+      "b1": 2,
+      "b2": 3,
+      "b3": 2,
+      "expansion": 6,
+      "kernel": 5,
+      "activation": "relu6",
+      "attention": "se",
+      "growth": 1.5
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search2",
+    "params": 93326,
+    "desc": "mobilenetv2 widths=14-22-32 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6 attention=se",
+    "trial_round": 2
+  },
+  "reloaded_val_acc": 0.9469,
+  "reloaded_val_loss": 0.15045642703771592,
+  "val_acc_per_class": [
+    0.902,
+    0.992,
+    0.928,
+    0.949,
+    0.929,
+    0.988,
+    0.832,
+    0.979,
+    0.996,
+    0.974
+  ]
+}

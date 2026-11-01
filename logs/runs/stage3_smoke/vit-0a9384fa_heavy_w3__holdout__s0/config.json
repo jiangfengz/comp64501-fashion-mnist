@@ -1,0 +1,43 @@
+{
+  "run_id": "vit-0a9384fa_heavy_w3__holdout__s0",
+  "name": "vit-0a9384fa_heavy_w3",
+  "model": {
+    "arch": "vit",
+    "dim": 36,
+    "depth": 8,
+    "heads": 4,
+    "mlp_ratio": 2,
+    "stem": "patch",
+    "patch_size": 2
+  },
+  "train": {
+    "n_epochs": 2,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": false,
+  "max_params": 100000,
+  "tags": {
+    "family": "vit",
+    "kind": "heavy",
+    "shape": {
+      "depth": 8,
+      "heads": 4,
+      "mlp_ratio": 2,
+      "stem": "patch",
+      "patch": 2
+    },
+    "desc": "vit dim=36 depth=8 heads=4 mlp_ratio=2 stem=patch patch_size=2"
+  },
+  "plan": "stage3_smoke"
+}

@@ -1,0 +1,21 @@
+
+===== attempt 1 started 2026-10-31T23:39:25+00:00 =====
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 152, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 90, in run
+    state_dict, history = train_fashion_model(
+                          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\fashion_training.py", line 134, in train_fashion_model
+    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\submission\engine.py", line 67, in train
+    epoch_loss += loss.item() * inputs.size(0)  # loss.item() is the mean over the batch
+                  ^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+
+

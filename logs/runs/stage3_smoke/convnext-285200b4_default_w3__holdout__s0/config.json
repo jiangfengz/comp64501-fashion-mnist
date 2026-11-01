@@ -1,0 +1,51 @@
+{
+  "run_id": "convnext-285200b4_default_w3__holdout__s0",
+  "name": "convnext-285200b4_default_w3",
+  "model": {
+    "arch": "convnext",
+    "widths": [
+      16,
+      30,
+      60
+    ],
+    "depths": [
+      2,
+      2,
+      2
+    ],
+    "kernel_size": 7,
+    "mlp_ratio": 4,
+    "stem": "conv"
+  },
+  "train": {
+    "n_epochs": 2,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": false,
+  "max_params": 100000,
+  "tags": {
+    "family": "convnext",
+    "kind": "default",
+    "shape": {
+      "d1": 2,
+      "d2": 2,
+      "d3": 2,
+      "kernel": 7,
+      "mlp_ratio": 4,
+      "stem": "conv"
+    },
+    "desc": "convnext widths=16-30-60 depths=2-2-2 kernel_size=7 mlp_ratio=4 stem=conv"
+  },
+  "plan": "stage3_smoke"
+}

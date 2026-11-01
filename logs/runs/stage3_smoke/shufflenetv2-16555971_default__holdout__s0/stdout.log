@@ -1,0 +1,11 @@
+
+===== attempt 1 started 2026-10-31T04:07:27+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+
+===== attempt 2 started 2026-10-31T04:08:34+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/2], Training Loss: 0.7685, Training Acc: 0.7274, Val Loss: 0.5577, Val Acc: 0.7897, 33.1s
+Epoch [2/2], Training Loss: 0.3252, Training Acc: 0.8812, Val Loss: 0.2618, Val Acc: 0.9018, 9.2s
+COMPLETED shufflenetv2-16555971_default__holdout__s0: final val acc 0.9018, 99482 params, 44.6 s

@@ -1,0 +1,78 @@
+{
+  "run_id": "resnet-57aa20a1_lr1e-03__holdout__s1",
+  "plan": "stage3_arch",
+  "name": "resnet-57aa20a1_lr1e-03",
+  "split": "holdout",
+  "fold": null,
+  "seed": 1,
+  "params": 98782,
+  "final_val_acc": 0.9314,
+  "final_val_loss": 0.18597808629274368,
+  "best_val_acc": 0.9316,
+  "best_epoch": 28,
+  "final_train_loss": 0.17850161168055656,
+  "final_train_acc": 0.9354166666666667,
+  "n_epochs": 30,
+  "train_time_s": 198.6,
+  "time_per_epoch_s": 6.53,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "b5a386cfbbb6",
+  "finished_at": "2026-10-31T04:48:11+00:00",
+  "model": {
+    "arch": "resnet",
+    "widths": [
+      12,
+      24,
+      48
+    ],
+    "blocks": [
+      2,
+      2,
+      2
+    ],
+    "kernel_size": 3
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.001
+  },
+  "tags": {
+    "family": "resnet",
+    "shape": {
+      "b1": 2,
+      "b2": 2,
+      "b3": 2,
+      "kernel": 3,
+      "growth": 2.0
+    },
+    "budget": 100000,
+    "lr": 0.001,
+    "stage": "lr_check",
+    "params": 98782,
+    "desc": "resnet widths=12-24-48 blocks=2-2-2 kernel_size=3",
+    "default": true
+  },
+  "reloaded_val_acc": 0.9314,
+  "reloaded_val_loss": 0.18597808629274368,
+  "val_acc_per_class": [
+    0.887,
+    0.987,
+    0.902,
+    0.936,
+    0.906,
+    0.974,
+    0.781,
+    0.975,
+    0.988,
+    0.978
+  ]
+}

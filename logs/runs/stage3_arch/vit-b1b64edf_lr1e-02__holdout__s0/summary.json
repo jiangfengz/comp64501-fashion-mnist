@@ -1,0 +1,73 @@
+{
+  "run_id": "vit-b1b64edf_lr1e-02__holdout__s0",
+  "plan": "stage3_arch",
+  "name": "vit-b1b64edf_lr1e-02",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 95050,
+  "final_val_acc": 0.9062,
+  "final_val_loss": 0.25062827914953234,
+  "best_val_acc": 0.9071,
+  "best_epoch": 28,
+  "final_train_loss": 0.27550255690629666,
+  "final_train_acc": 0.8994991987179487,
+  "n_epochs": 30,
+  "train_time_s": 284.0,
+  "time_per_epoch_s": 9.38,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "64dc15e3487b",
+  "finished_at": "2026-10-31T15:10:13+00:00",
+  "model": {
+    "arch": "vit",
+    "dim": 48,
+    "depth": 3,
+    "heads": 2,
+    "mlp_ratio": 4,
+    "stem": "patch",
+    "patch_size": 2
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "tags": {
+    "family": "vit",
+    "shape": {
+      "depth": 3,
+      "heads": 2,
+      "mlp_ratio": 4,
+      "stem": "patch",
+      "patch": 2
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search2",
+    "params": 95050,
+    "desc": "vit dim=48 depth=3 heads=2 mlp_ratio=4 stem=patch patch_size=2",
+    "trial_round": 2
+  },
+  "reloaded_val_acc": 0.9062,
+  "reloaded_val_loss": 0.25062827914953234,
+  "val_acc_per_class": [
+    0.852,
+    0.983,
+    0.882,
+    0.912,
+    0.858,
+    0.95,
+    0.726,
+    0.948,
+    0.981,
+    0.97
+  ]
+}

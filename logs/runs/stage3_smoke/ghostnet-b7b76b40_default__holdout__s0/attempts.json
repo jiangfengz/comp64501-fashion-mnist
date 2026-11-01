@@ -1,0 +1,17 @@
+[
+  {
+    "started_at": "2026-10-31T04:07:27+00:00",
+    "ended_at": "2026-10-31T04:08:34+00:00",
+    "exit_code": null,
+    "outcome": "interrupted",
+    "reason": "killed mid-run (process gone, no exit marker)"
+  },
+  {
+    "started_at": "2026-10-31T04:08:34+00:00",
+    "ended_at": "2026-10-31T04:09:43+00:00",
+    "exit_code": 0,
+    "outcome": "completed",
+    "reason": null,
+    "seconds": 69.0
+  }
+]

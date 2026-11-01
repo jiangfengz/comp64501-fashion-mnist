@@ -1,0 +1,62 @@
+{
+  "run_id": "ghostnet-a2bb9a21_lr1e-02__holdout__s0",
+  "name": "ghostnet-a2bb9a21_lr1e-02",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      68,
+      102,
+      154
+    ],
+    "blocks": [
+      1,
+      1,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "attention": "se"
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "ghostnet",
+    "shape": {
+      "b1": 1,
+      "b2": 1,
+      "b3": 1,
+      "expansion": 2,
+      "kernel": 5,
+      "attention": "se",
+      "growth": 1.5
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search2",
+    "params": 99346,
+    "desc": "ghostnet widths=68-102-154 blocks=1-1-1 strides=1-2-2 expansion=2 kernel_size=5 stem_width=16 attention=se",
+    "trial_round": 2
+  },
+  "plan": "stage3_arch"
+}

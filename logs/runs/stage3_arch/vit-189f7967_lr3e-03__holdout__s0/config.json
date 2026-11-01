@@ -1,0 +1,47 @@
+{
+  "run_id": "vit-189f7967_lr3e-03__holdout__s0",
+  "name": "vit-189f7967_lr3e-03",
+  "model": {
+    "arch": "vit",
+    "dim": 40,
+    "depth": 6,
+    "heads": 4,
+    "mlp_ratio": 2,
+    "stem": "conv",
+    "patch_size": 4
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.003
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "family": "vit",
+    "shape": {
+      "depth": 6,
+      "heads": 4,
+      "mlp_ratio": 2,
+      "stem": "conv",
+      "patch": 4
+    },
+    "budget": 100000,
+    "lr": 0.003,
+    "stage": "lr_check",
+    "params": 89390,
+    "desc": "vit dim=40 depth=6 heads=4 mlp_ratio=2 stem=conv patch_size=4",
+    "default": true
+  },
+  "plan": "stage3_arch"
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "resnet-28dd83c3_heavy_w3__holdout__s0",
+  "name": "resnet-28dd83c3_heavy_w3",
+  "model": {
+    "arch": "resnet",
+    "widths": [
+      8,
+      14,
+      20
+    ],
+    "blocks": [
+      3,
+      3,
+      3
+    ],
+    "kernel_size": 5
+  },
+  "train": {
+    "n_epochs": 2,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": false,
+  "max_params": 100000,
+  "tags": {
+    "family": "resnet",
+    "kind": "heavy",
+    "shape": {
+      "b1": 3,
+      "b2": 3,
+      "b3": 3,
+      "kernel": 5,
+      "growth": 1.5
+    },
+    "desc": "resnet widths=8-14-20 blocks=3-3-3 kernel_size=5"
+  },
+  "plan": "stage3_smoke"
+}

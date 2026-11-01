@@ -1,0 +1,53 @@
+[2026-10-31T04:06:25+00:00] orchestrator started (pid 63448), plan stage3_smoke
+[2026-10-31T04:06:42+00:00] stage smoke: 14 runs planned, 0 already done, 0 failed before, 14 to run, parallel 3
+[2026-10-31T04:06:42+00:00] start simple_cnn-378fdc7c_default__holdout__s0 (attempt 1, pid 56396, timeout 1080 s)
+[2026-10-31T04:06:42+00:00] start resnet-57aa20a1_default__holdout__s0 (attempt 1, pid 58856, timeout 1080 s)
+[2026-10-31T04:06:42+00:00] start mobilenetv2-b61ba95a_default__holdout__s0 (attempt 1, pid 56940, timeout 1080 s)
+[2026-10-31T04:07:24+00:00] done  simple_cnn-378fdc7c_default__holdout__s0: final val acc 0.9089, 34.4 s
+[2026-10-31T04:07:24+00:00] start ghostnet-b7b76b40_default__holdout__s0 (attempt 1, pid 50052, timeout 1080 s)
+[2026-10-31T04:07:27+00:00] done  resnet-57aa20a1_default__holdout__s0: final val acc 0.8846, 36.7 s
+[2026-10-31T04:07:27+00:00] start shufflenetv2-16555971_default__holdout__s0 (attempt 1, pid 61828, timeout 1080 s)
+[2026-10-31T04:07:36+00:00] done  mobilenetv2-b61ba95a_default__holdout__s0: final val acc 0.8992, 46.8 s
+[2026-10-31T04:07:36+00:00] start convnext-285200b4_default__holdout__s0 (attempt 1, pid 56956, timeout 1080 s)
+[2026-10-31T04:08:17+00:00] orchestrator started (pid 63432), plan stage3_smoke
+[2026-10-31T04:08:34+00:00] ghostnet-b7b76b40_default__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-10-31T04:08:34+00:00] shufflenetv2-16555971_default__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-10-31T04:08:34+00:00] convnext-285200b4_default__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-10-31T04:08:34+00:00] stage smoke: 14 runs planned, 3 already done, 0 failed before, 11 to run, parallel 2
+[2026-10-31T04:08:34+00:00] start ghostnet-b7b76b40_default__holdout__s0 (attempt 2, pid 10484, timeout 1080 s)
+[2026-10-31T04:08:34+00:00] start shufflenetv2-16555971_default__holdout__s0 (attempt 2, pid 61500, timeout 1080 s)
+[2026-10-31T04:09:28+00:00] done  shufflenetv2-16555971_default__holdout__s0: final val acc 0.9018, 44.6 s
+[2026-10-31T04:09:28+00:00] start convnext-285200b4_default__holdout__s0 (attempt 2, pid 57516, timeout 1080 s)
+[2026-10-31T04:09:43+00:00] done  ghostnet-b7b76b40_default__holdout__s0: final val acc 0.9102, 60.8 s
+[2026-10-31T04:09:43+00:00] start convmixer-4a42ffc0_default__holdout__s0 (attempt 1, pid 62328, timeout 1080 s)
+[2026-10-31T04:19:19+00:00] orchestrator started (pid 43088), plan stage3_smoke
+[2026-10-31T04:20:14+00:00] stage smoke: 14 runs planned, 0 already done, 0 failed before, 14 to run, parallel 2
+[2026-10-31T04:20:14+00:00] start simple_cnn-378fdc7c_default_w3__holdout__s0 (attempt 1, pid 48760, timeout 1080 s)
+[2026-10-31T04:20:14+00:00] start resnet-57aa20a1_default_w3__holdout__s0 (attempt 1, pid 59020, timeout 1080 s)
+[2026-10-31T04:20:53+00:00] done  resnet-57aa20a1_default_w3__holdout__s0: final val acc 0.8907, 32.5 s
+[2026-10-31T04:20:53+00:00] start mobilenetv2-b61ba95a_default_w3__holdout__s0 (attempt 1, pid 61916, timeout 1080 s)
+[2026-10-31T04:20:56+00:00] done  simple_cnn-378fdc7c_default_w3__holdout__s0: final val acc 0.9098, 33.8 s
+[2026-10-31T04:20:56+00:00] start ghostnet-b7b76b40_default_w3__holdout__s0 (attempt 1, pid 16368, timeout 1080 s)
+[2026-10-31T04:21:44+00:00] done  mobilenetv2-b61ba95a_default_w3__holdout__s0: final val acc 0.8986, 43.7 s
+[2026-10-31T04:21:44+00:00] start shufflenetv2-16555971_default_w3__holdout__s0 (attempt 1, pid 59720, timeout 1080 s)
+[2026-10-31T04:22:05+00:00] done  ghostnet-b7b76b40_default_w3__holdout__s0: final val acc 0.9103, 61.3 s
+[2026-10-31T04:22:05+00:00] start convnext-285200b4_default_w3__holdout__s0 (attempt 1, pid 47552, timeout 1080 s)
+[2026-10-31T04:22:38+00:00] done  shufflenetv2-16555971_default_w3__holdout__s0: final val acc 0.9056, 44.8 s
+[2026-10-31T04:22:39+00:00] start convmixer-4a42ffc0_default_w3__holdout__s0 (attempt 1, pid 55484, timeout 1080 s)
+[2026-10-31T04:23:09+00:00] done  convnext-285200b4_default_w3__holdout__s0: final val acc 0.8077, 52.9 s
+[2026-10-31T04:23:09+00:00] start vit-189f7967_default_w3__holdout__s0 (attempt 1, pid 57184, timeout 1080 s)
+[2026-10-31T04:23:21+00:00] done  convmixer-4a42ffc0_default_w3__holdout__s0: final val acc 0.8977, 32.6 s
+[2026-10-31T04:23:21+00:00] start resnet-28dd83c3_heavy_w3__holdout__s0 (attempt 1, pid 60704, timeout 1080 s)
+[2026-10-31T04:23:54+00:00] done  vit-189f7967_default_w3__holdout__s0: final val acc 0.784, 35.5 s
+[2026-10-31T04:23:54+00:00] start mobilenetv2-d746597f_heavy_w3__holdout__s0 (attempt 1, pid 53308, timeout 1080 s)
+[2026-10-31T04:24:00+00:00] done  resnet-28dd83c3_heavy_w3__holdout__s0: final val acc 0.8835, 32.8 s
+[2026-10-31T04:24:00+00:00] start shufflenetv2-7b2c7018_heavy_w3__holdout__s0 (attempt 1, pid 49700, timeout 1080 s)
+[2026-10-31T04:25:09+00:00] done  shufflenetv2-7b2c7018_heavy_w3__holdout__s0: final val acc 0.9115, 61.1 s
+[2026-10-31T04:25:09+00:00] start convnext-fd05df59_heavy_w3__holdout__s0 (attempt 1, pid 53696, timeout 1080 s)
+[2026-10-31T04:25:27+00:00] done  mobilenetv2-d746597f_heavy_w3__holdout__s0: final val acc 0.9114, 83.9 s
+[2026-10-31T04:25:27+00:00] start convmixer-fc1f7a6f_heavy_w3__holdout__s0 (attempt 1, pid 40980, timeout 1080 s)
+[2026-10-31T04:26:18+00:00] done  convnext-fd05df59_heavy_w3__holdout__s0: final val acc 0.809, 58.9 s
+[2026-10-31T04:26:18+00:00] start vit-0a9384fa_heavy_w3__holdout__s0 (attempt 1, pid 55192, timeout 1080 s)
+[2026-10-31T04:27:27+00:00] done  convmixer-fc1f7a6f_heavy_w3__holdout__s0: final val acc 0.9115, 108.0 s
+[2026-10-31T04:28:18+00:00] done  vit-0a9384fa_heavy_w3__holdout__s0: final val acc 0.6717, 105.4 s
+[2026-10-31T04:28:18+00:00] finished: 14/14 runs completed

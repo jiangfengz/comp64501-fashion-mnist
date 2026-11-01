@@ -1,0 +1,3473 @@
+[
+  {
+    "run_id": "convmixer-9d0c5e87_lr1e-02__holdout__s0",
+    "name": "convmixer-9d0c5e87_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 102,
+      "depth": 8,
+      "kernel_size": 3,
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 8,
+        "kernel": 3,
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 97216,
+      "desc": "convmixer width=102 depth=8 kernel_size=3 patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convmixer-db4611df_lr1e-02__holdout__s0",
+    "name": "convmixer-db4611df_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 66,
+      "depth": 12,
+      "kernel_size": 7,
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 12,
+        "kernel": 7,
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 96964,
+      "desc": "convmixer width=66 depth=12 kernel_size=7 patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convmixer-c83e588e_lr1e-02__holdout__s0",
+    "name": "convmixer-c83e588e_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 130,
+      "depth": 4,
+      "kernel_size": 7,
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 4,
+        "kernel": 7,
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98420,
+      "desc": "convmixer width=130 depth=4 kernel_size=7 patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convmixer-41e3186d_lr1e-02__holdout__s0",
+    "name": "convmixer-41e3186d_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 102,
+      "depth": 8,
+      "kernel_size": 3,
+      "patch_size": 1
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 8,
+        "kernel": 3,
+        "patch": 1
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 96910,
+      "desc": "convmixer width=102 depth=8 kernel_size=3 patch_size=1",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convmixer-6395b596_lr1e-02__holdout__s0",
+    "name": "convmixer-6395b596_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 118,
+      "depth": 4,
+      "kernel_size": 9,
+      "patch_size": 1
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 4,
+        "kernel": 9,
+        "patch": 1
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98422,
+      "desc": "convmixer width=118 depth=4 kernel_size=9 patch_size=1",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convmixer-4d335956_lr1e-02__holdout__s0",
+    "name": "convmixer-4d335956_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 120,
+      "depth": 6,
+      "kernel_size": 3,
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 6,
+        "kernel": 3,
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99250,
+      "desc": "convmixer width=120 depth=6 kernel_size=3 patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convmixer-c71b19e7_lr1e-02__holdout__s0",
+    "name": "convmixer-c71b19e7_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 112,
+      "depth": 6,
+      "kernel_size": 5,
+      "patch_size": 1
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 6,
+        "kernel": 5,
+        "patch": 1
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 97674,
+      "desc": "convmixer width=112 depth=6 kernel_size=5 patch_size=1",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convmixer-57a39f2f_lr1e-02__holdout__s0",
+    "name": "convmixer-57a39f2f_lr1e-02",
+    "model": {
+      "arch": "convmixer",
+      "width": 74,
+      "depth": 10,
+      "kernel_size": 7,
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convmixer",
+      "shape": {
+        "depth": 10,
+        "kernel": 7,
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 96728,
+      "desc": "convmixer width=74 depth=10 kernel_size=7 patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 28,
+    "timeout_s": 5040
+  },
+  {
+    "run_id": "convnext-c0171dae_lr1e-02__holdout__s0",
+    "name": "convnext-c0171dae_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        16,
+        30,
+        60
+      ],
+      "depths": [
+        1,
+        2,
+        3
+      ],
+      "kernel_size": 5,
+      "mlp_ratio": 3,
+      "stem": "patch2"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 1,
+        "d2": 2,
+        "d3": 3,
+        "kernel": 5,
+        "mlp_ratio": 3,
+        "stem": "patch2"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95728,
+      "desc": "convnext widths=16-30-60 depths=1-2-3 kernel_size=5 mlp_ratio=3 stem=patch2",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "convnext-4678ebba_lr1e-02__holdout__s0",
+    "name": "convnext-4678ebba_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        16,
+        32,
+        64
+      ],
+      "depths": [
+        2,
+        1,
+        3
+      ],
+      "kernel_size": 3,
+      "mlp_ratio": 3,
+      "stem": "conv"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 2,
+        "d2": 1,
+        "d3": 3,
+        "kernel": 3,
+        "mlp_ratio": 3,
+        "stem": "conv"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98698,
+      "desc": "convnext widths=16-32-64 depths=2-1-3 kernel_size=3 mlp_ratio=3 stem=conv",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "convnext-1f45ab6e_lr1e-02__holdout__s0",
+    "name": "convnext-1f45ab6e_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        12,
+        26,
+        52
+      ],
+      "depths": [
+        2,
+        3,
+        3
+      ],
+      "kernel_size": 3,
+      "mlp_ratio": 4,
+      "stem": "conv"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 2,
+        "d2": 3,
+        "d3": 3,
+        "kernel": 3,
+        "mlp_ratio": 4,
+        "stem": "conv"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95656,
+      "desc": "convnext widths=12-26-52 depths=2-3-3 kernel_size=3 mlp_ratio=4 stem=conv",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "convnext-31bab867_lr1e-02__holdout__s0",
+    "name": "convnext-31bab867_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        20,
+        40,
+        82
+      ],
+      "depths": [
+        3,
+        3,
+        1
+      ],
+      "kernel_size": 3,
+      "mlp_ratio": 3,
+      "stem": "patch2"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 3,
+        "d2": 3,
+        "d3": 1,
+        "kernel": 3,
+        "mlp_ratio": 3,
+        "stem": "patch2"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98494,
+      "desc": "convnext widths=20-40-82 depths=3-3-1 kernel_size=3 mlp_ratio=3 stem=patch2",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "convnext-eed20f49_lr1e-02__holdout__s0",
+    "name": "convnext-eed20f49_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        14,
+        28,
+        58
+      ],
+      "depths": [
+        3,
+        3,
+        3
+      ],
+      "kernel_size": 3,
+      "mlp_ratio": 3,
+      "stem": "patch2"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 3,
+        "d2": 3,
+        "d3": 3,
+        "kernel": 3,
+        "mlp_ratio": 3,
+        "stem": "patch2"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 92330,
+      "desc": "convnext widths=14-28-58 depths=3-3-3 kernel_size=3 mlp_ratio=3 stem=patch2",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "convnext-676c459b_lr1e-02__holdout__s0",
+    "name": "convnext-676c459b_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        24,
+        46,
+        92
+      ],
+      "depths": [
+        1,
+        1,
+        1
+      ],
+      "kernel_size": 5,
+      "mlp_ratio": 3,
+      "stem": "conv"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 1,
+        "d2": 1,
+        "d3": 1,
+        "kernel": 5,
+        "mlp_ratio": 3,
+        "stem": "conv"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95306,
+      "desc": "convnext widths=24-46-92 depths=1-1-1 kernel_size=5 mlp_ratio=3 stem=conv",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "convnext-e10b21c5_lr1e-02__holdout__s0",
+    "name": "convnext-e10b21c5_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        20,
+        42,
+        84
+      ],
+      "depths": [
+        3,
+        2,
+        1
+      ],
+      "kernel_size": 3,
+      "mlp_ratio": 3,
+      "stem": "conv"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 3,
+        "d2": 2,
+        "d3": 1,
+        "kernel": 3,
+        "mlp_ratio": 3,
+        "stem": "conv"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 93560,
+      "desc": "convnext widths=20-42-84 depths=3-2-1 kernel_size=3 mlp_ratio=3 stem=conv",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "convnext-1271dac4_lr1e-02__holdout__s0",
+    "name": "convnext-1271dac4_lr1e-02",
+    "model": {
+      "arch": "convnext",
+      "widths": [
+        20,
+        42,
+        84
+      ],
+      "depths": [
+        2,
+        1,
+        1
+      ],
+      "kernel_size": 3,
+      "mlp_ratio": 4,
+      "stem": "patch2"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "convnext",
+      "shape": {
+        "d1": 2,
+        "d2": 1,
+        "d3": 1,
+        "kernel": 3,
+        "mlp_ratio": 4,
+        "stem": "patch2"
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98828,
+      "desc": "convnext widths=20-42-84 depths=2-1-1 kernel_size=3 mlp_ratio=4 stem=patch2",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "ghostnet-42f9a08a_lr1e-02__holdout__s0",
+    "name": "ghostnet-42f9a08a_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        46,
+        68,
+        104
+      ],
+      "blocks": [
+        2,
+        2,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 4,
+      "kernel_size": 5,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 2,
+        "b3": 1,
+        "expansion": 4,
+        "kernel": 5,
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99746,
+      "desc": "ghostnet widths=46-68-104 blocks=2-2-1 strides=1-2-2 expansion=4 kernel_size=5 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-2f9601b2_lr1e-02__holdout__s0",
+    "name": "ghostnet-2f9601b2_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        42,
+        62,
+        94
+      ],
+      "blocks": [
+        1,
+        1,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 3,
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 1,
+        "b2": 1,
+        "b3": 3,
+        "expansion": 3,
+        "kernel": 3,
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99361,
+      "desc": "ghostnet widths=42-62-94 blocks=1-1-3 strides=1-2-2 expansion=3 kernel_size=3 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-338502fc_lr1e-02__holdout__s0",
+    "name": "ghostnet-338502fc_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        68,
+        102,
+        154
+      ],
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 1,
+        "b2": 2,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98229,
+      "desc": "ghostnet widths=68-102-154 blocks=1-2-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-e77f0d80_lr1e-02__holdout__s0",
+    "name": "ghostnet-e77f0d80_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        32,
+        62,
+        124
+      ],
+      "blocks": [
+        1,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 3,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "se"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 1,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 3,
+        "kernel": 3,
+        "attention": "se",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98507,
+      "desc": "ghostnet widths=32-62-124 blocks=1-3-1 strides=1-2-2 expansion=3 kernel_size=3 stem_width=16 attention=se",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-9fa0b831_lr1e-02__holdout__s0",
+    "name": "ghostnet-9fa0b831_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        24,
+        46,
+        92
+      ],
+      "blocks": [
+        1,
+        2,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 3,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "attention": "se"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 1,
+        "b2": 2,
+        "b3": 2,
+        "expansion": 3,
+        "kernel": 5,
+        "attention": "se",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 96981,
+      "desc": "ghostnet widths=24-46-92 blocks=1-2-2 strides=1-2-2 expansion=3 kernel_size=5 stem_width=16 attention=se",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-609fe1e7_lr1e-02__holdout__s0",
+    "name": "ghostnet-609fe1e7_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        38,
+        76,
+        154
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "se"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "se",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98244,
+      "desc": "ghostnet widths=38-76-154 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=se",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-ed05e519_lr1e-02__holdout__s0",
+    "name": "ghostnet-ed05e519_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        24,
+        48,
+        98
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 4,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "attention": "se"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 4,
+        "kernel": 5,
+        "attention": "se",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98895,
+      "desc": "ghostnet widths=24-48-98 blocks=2-3-1 strides=1-2-2 expansion=4 kernel_size=5 stem_width=16 attention=se",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-307dbd4a_lr1e-02__holdout__s0",
+    "name": "ghostnet-307dbd4a_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        28,
+        58,
+        116
+      ],
+      "blocks": [
+        1,
+        2,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 1,
+        "b2": 2,
+        "b3": 1,
+        "expansion": 6,
+        "kernel": 5,
+        "attention": null,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 94962,
+      "desc": "ghostnet widths=28-58-116 blocks=1-2-1 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "mobilenetv2-39d141df_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-39d141df_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98450,
+      "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-02768f7c_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-02768f7c_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        10,
+        20,
+        40
+      ],
+      "blocks": [
+        2,
+        2,
+        4
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 4,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "attention": "se"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 2,
+        "b3": 4,
+        "expansion": 4,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": "se",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98932,
+      "desc": "mobilenetv2 widths=10-20-40 blocks=2-2-4 strides=1-2-2 expansion=4 kernel_size=5 stem_width=16 activation=relu6 attention=se",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-20e8d9fe_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-20e8d9fe_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        30,
+        46
+      ],
+      "blocks": [
+        1,
+        4,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 3,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 97794,
+      "desc": "mobilenetv2 widths=20-30-46 blocks=1-4-2 strides=1-2-2 expansion=6 kernel_size=3 stem_width=16 activation=relu6",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-988e93f9_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-988e93f9_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        22,
+        44,
+        90
+      ],
+      "blocks": [
+        2,
+        4,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "hardswish"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 4,
+        "b3": 2,
+        "expansion": 2,
+        "kernel": 5,
+        "activation": "hardswish",
+        "attention": null,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 94274,
+      "desc": "mobilenetv2 widths=22-44-90 blocks=2-4-2 strides=1-2-2 expansion=2 kernel_size=5 stem_width=16 activation=hardswish",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-586816c4_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-586816c4_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        12,
+        26,
+        52
+      ],
+      "blocks": [
+        1,
+        2,
+        4
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 4,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 2,
+        "b3": 4,
+        "expansion": 4,
+        "kernel": 3,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95554,
+      "desc": "mobilenetv2 widths=12-26-52 blocks=1-2-4 strides=1-2-2 expansion=4 kernel_size=3 stem_width=16 activation=relu6",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-fdd8a548_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-fdd8a548_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        30,
+        44
+      ],
+      "blocks": [
+        2,
+        1,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "activation": "hardswish",
+      "attention": "se"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 1,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 3,
+        "activation": "hardswish",
+        "attention": "se",
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 97615,
+      "desc": "mobilenetv2 widths=20-30-44 blocks=2-1-2 strides=1-2-2 expansion=6 kernel_size=3 stem_width=16 activation=hardswish attention=se",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-163a266c_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-163a266c_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        32,
+        48,
+        72
+      ],
+      "blocks": [
+        2,
+        4,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "activation": "relu6",
+      "attention": "se"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 4,
+        "b3": 2,
+        "expansion": 2,
+        "kernel": 3,
+        "activation": "relu6",
+        "attention": "se",
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98784,
+      "desc": "mobilenetv2 widths=32-48-72 blocks=2-4-2 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 activation=relu6 attention=se",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-f1c9f5de_lr1e-02__holdout__s0",
+    "name": "mobilenetv2-f1c9f5de_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        16,
+        32,
+        66
+      ],
+      "blocks": [
+        2,
+        4,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 4,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "activation": "hardswish"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 4,
+        "b3": 2,
+        "expansion": 4,
+        "kernel": 3,
+        "activation": "hardswish",
+        "attention": null,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 93150,
+      "desc": "mobilenetv2 widths=16-32-66 blocks=2-4-2 strides=1-2-2 expansion=4 kernel_size=3 stem_width=16 activation=hardswish",
+      "trial_round": 0
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "resnet-cf8fbdd7_lr1e-02__holdout__s0",
+    "name": "resnet-cf8fbdd7_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        8,
+        14,
+        20
+      ],
+      "blocks": [
+        3,
+        2,
+        3
+      ],
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 3,
+        "b2": 2,
+        "b3": 3,
+        "kernel": 5,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 85306,
+      "desc": "resnet widths=8-14-20 blocks=3-2-3 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "resnet-1c0fdee3_lr1e-02__holdout__s0",
+    "name": "resnet-1c0fdee3_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        18,
+        36,
+        72
+      ],
+      "blocks": [
+        1,
+        1,
+        1
+      ],
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 1,
+        "b2": 1,
+        "b3": 1,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98200,
+      "desc": "resnet widths=18-36-72 blocks=1-1-1 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "resnet-90809aab_lr1e-02__holdout__s0",
+    "name": "resnet-90809aab_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        6,
+        12,
+        24
+      ],
+      "blocks": [
+        2,
+        2,
+        3
+      ],
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 2,
+        "b2": 2,
+        "b3": 3,
+        "kernel": 5,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 96580,
+      "desc": "resnet widths=6-12-24 blocks=2-2-3 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "resnet-65fac508_lr1e-02__holdout__s0",
+    "name": "resnet-65fac508_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        12,
+        24,
+        46
+      ],
+      "blocks": [
+        3,
+        2,
+        2
+      ],
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 3,
+        "b2": 2,
+        "b3": 2,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95826,
+      "desc": "resnet widths=12-24-46 blocks=3-2-2 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "resnet-1eae3b00_lr1e-02__holdout__s0",
+    "name": "resnet-1eae3b00_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        6,
+        12,
+        26
+      ],
+      "blocks": [
+        1,
+        3,
+        2
+      ],
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 1,
+        "b2": 3,
+        "b3": 2,
+        "kernel": 5,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 81272,
+      "desc": "resnet widths=6-12-26 blocks=1-3-2 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "resnet-99122fb7_lr1e-02__holdout__s0",
+    "name": "resnet-99122fb7_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        8,
+        16,
+        30
+      ],
+      "blocks": [
+        1,
+        1,
+        2
+      ],
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 1,
+        "b2": 1,
+        "b3": 2,
+        "kernel": 5,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 93734,
+      "desc": "resnet widths=8-16-30 blocks=1-1-2 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "resnet-16faf9c6_lr1e-02__holdout__s0",
+    "name": "resnet-16faf9c6_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        24,
+        36,
+        54
+      ],
+      "blocks": [
+        3,
+        1,
+        1
+      ],
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 3,
+        "b2": 1,
+        "b3": 1,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98734,
+      "desc": "resnet widths=24-36-54 blocks=3-1-1 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "resnet-1daecda8_lr1e-02__holdout__s0",
+    "name": "resnet-1daecda8_lr1e-02",
+    "model": {
+      "arch": "resnet",
+      "widths": [
+        16,
+        24,
+        38
+      ],
+      "blocks": [
+        1,
+        2,
+        3
+      ],
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "resnet",
+      "shape": {
+        "b1": 1,
+        "b2": 2,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99502,
+      "desc": "resnet widths=16-24-38 blocks=1-2-3 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "shufflenetv2-57321d3b_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-57321d3b_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        44,
+        88,
+        176
+      ],
+      "blocks": [
+        3,
+        1,
+        4
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 5,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 3,
+        "b2": 1,
+        "b3": 4,
+        "kernel": 5,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99200,
+      "desc": "shufflenetv2 widths=44-88-176 blocks=3-1-4 strides=1-2-2 kernel_size=5 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-70335bdf_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-70335bdf_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        80,
+        122,
+        182
+      ],
+      "blocks": [
+        1,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 5,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 3,
+        "b3": 2,
+        "kernel": 5,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99123,
+      "desc": "shufflenetv2 widths=80-122-182 blocks=1-3-2 strides=1-2-2 kernel_size=5 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-9dad538a_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-9dad538a_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        56,
+        114,
+        228
+      ],
+      "blocks": [
+        4,
+        2,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 4,
+        "b2": 2,
+        "b3": 2,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99215,
+      "desc": "shufflenetv2 widths=56-114-228 blocks=4-2-2 strides=1-2-2 kernel_size=3 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-8aa27220_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-8aa27220_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        56,
+        110,
+        220
+      ],
+      "blocks": [
+        2,
+        2,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 5,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 2,
+        "b3": 2,
+        "kernel": 5,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98635,
+      "desc": "shufflenetv2 widths=56-110-220 blocks=2-2-2 strides=1-2-2 kernel_size=5 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-85cbb957_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-85cbb957_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        46,
+        92,
+        186
+      ],
+      "blocks": [
+        3,
+        1,
+        4
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 3,
+        "b2": 1,
+        "b3": 4,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98753,
+      "desc": "shufflenetv2 widths=46-92-186 blocks=3-1-4 strides=1-2-2 kernel_size=3 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-5dab986f_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-5dab986f_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        92,
+        136,
+        204
+      ],
+      "blocks": [
+        1,
+        4,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 1,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98258,
+      "desc": "shufflenetv2 widths=92-136-204 blocks=1-4-1 strides=1-2-2 kernel_size=3 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-a50755c7_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-a50755c7_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        72,
+        146,
+        292
+      ],
+      "blocks": [
+        3,
+        1,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 3,
+        "b2": 1,
+        "b3": 1,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98516,
+      "desc": "shufflenetv2 widths=72-146-292 blocks=3-1-1 strides=1-2-2 kernel_size=3 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-98e57de8_lr1e-02__holdout__s0",
+    "name": "shufflenetv2-98e57de8_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        78,
+        116,
+        176
+      ],
+      "blocks": [
+        1,
+        3,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 3,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99554,
+      "desc": "shufflenetv2 widths=78-116-176 blocks=1-3-3 strides=1-2-2 kernel_size=3 stem_width=16",
+      "trial_round": 0
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "simple_cnn-20895b43_lr1e-02__holdout__s0",
+    "name": "simple_cnn-20895b43_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        32,
+        66,
+        132
+      ],
+      "convs_per_stage": 1,
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 1,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99494,
+      "desc": "simple_cnn channels=32-66-132 convs_per_stage=1 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "simple_cnn-0f4ef4eb_lr1e-02__holdout__s0",
+    "name": "simple_cnn-0f4ef4eb_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        22,
+        34,
+        50
+      ],
+      "convs_per_stage": 3,
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 3,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 97896,
+      "desc": "simple_cnn channels=22-34-50 convs_per_stage=3 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "simple_cnn-b18d4fa4_lr1e-02__holdout__s0",
+    "name": "simple_cnn-b18d4fa4_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        20,
+        40,
+        78
+      ],
+      "convs_per_stage": 1,
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 1,
+        "kernel": 5,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 99566,
+      "desc": "simple_cnn channels=20-40-78 convs_per_stage=1 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "simple_cnn-258e7e7c_lr1e-02__holdout__s0",
+    "name": "simple_cnn-258e7e7c_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        12,
+        22,
+        44
+      ],
+      "convs_per_stage": 2,
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 2,
+        "kernel": 5,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95962,
+      "desc": "simple_cnn channels=12-22-44 convs_per_stage=2 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "simple_cnn-7760ade3_lr1e-02__holdout__s0",
+    "name": "simple_cnn-7760ade3_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        14,
+        28,
+        58
+      ],
+      "convs_per_stage": 3,
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 97652,
+      "desc": "simple_cnn channels=14-28-58 convs_per_stage=3 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "simple_cnn-4fcaa6ea_lr1e-02__holdout__s0",
+    "name": "simple_cnn-4fcaa6ea_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        28,
+        42,
+        64
+      ],
+      "convs_per_stage": 1,
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 1,
+        "kernel": 5,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98218,
+      "desc": "simple_cnn channels=28-42-64 convs_per_stage=1 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "simple_cnn-23684f4d_lr1e-02__holdout__s0",
+    "name": "simple_cnn-23684f4d_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        16,
+        26,
+        38
+      ],
+      "convs_per_stage": 2,
+      "kernel_size": 5
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 2,
+        "kernel": 5,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95610,
+      "desc": "simple_cnn channels=16-26-38 convs_per_stage=2 kernel_size=5",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "simple_cnn-b36e1231_lr1e-02__holdout__s0",
+    "name": "simple_cnn-b36e1231_lr1e-02",
+    "model": {
+      "arch": "simple_cnn",
+      "channels": [
+        48,
+        70,
+        106
+      ],
+      "convs_per_stage": 1,
+      "kernel_size": 3
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "simple_cnn",
+      "shape": {
+        "convs": 1,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98970,
+      "desc": "simple_cnn channels=48-70-106 convs_per_stage=1 kernel_size=3",
+      "trial_round": 0
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "vit-0937e15b_lr1e-02__holdout__s0",
+    "name": "vit-0937e15b_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 30,
+      "depth": 8,
+      "heads": 2,
+      "mlp_ratio": 4,
+      "stem": "patch",
+      "patch_size": 4
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 8,
+        "heads": 2,
+        "mlp_ratio": 4,
+        "stem": "patch",
+        "patch": 4
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 91870,
+      "desc": "vit dim=30 depth=8 heads=2 mlp_ratio=4 stem=patch patch_size=4",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  },
+  {
+    "run_id": "vit-3c531532_lr1e-02__holdout__s0",
+    "name": "vit-3c531532_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 34,
+      "depth": 6,
+      "heads": 2,
+      "mlp_ratio": 4,
+      "stem": "conv",
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 6,
+        "heads": 2,
+        "mlp_ratio": 4,
+        "stem": "conv",
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 93340,
+      "desc": "vit dim=34 depth=6 heads=2 mlp_ratio=4 stem=conv patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  },
+  {
+    "run_id": "vit-48893a99_lr1e-02__holdout__s0",
+    "name": "vit-48893a99_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 40,
+      "depth": 4,
+      "heads": 4,
+      "mlp_ratio": 4,
+      "stem": "conv",
+      "patch_size": 4
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 4,
+        "heads": 4,
+        "mlp_ratio": 4,
+        "stem": "conv",
+        "patch": 4
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 88830,
+      "desc": "vit dim=40 depth=4 heads=4 mlp_ratio=4 stem=conv patch_size=4",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  },
+  {
+    "run_id": "vit-dd8d7cd1_lr1e-02__holdout__s0",
+    "name": "vit-dd8d7cd1_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 48,
+      "depth": 5,
+      "heads": 4,
+      "mlp_ratio": 2,
+      "stem": "patch",
+      "patch_size": 4
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 5,
+        "heads": 4,
+        "mlp_ratio": 2,
+        "stem": "patch",
+        "patch": 4
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 98554,
+      "desc": "vit dim=48 depth=5 heads=4 mlp_ratio=2 stem=patch patch_size=4",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  },
+  {
+    "run_id": "vit-1547eab2_lr1e-02__holdout__s0",
+    "name": "vit-1547eab2_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 32,
+      "depth": 6,
+      "heads": 4,
+      "mlp_ratio": 4,
+      "stem": "conv",
+      "patch_size": 4
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 6,
+        "heads": 4,
+        "mlp_ratio": 4,
+        "stem": "conv",
+        "patch": 4
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 83034,
+      "desc": "vit dim=32 depth=6 heads=4 mlp_ratio=4 stem=conv patch_size=4",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  },
+  {
+    "run_id": "vit-a6d48df1_lr1e-02__holdout__s0",
+    "name": "vit-a6d48df1_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 58,
+      "depth": 3,
+      "heads": 2,
+      "mlp_ratio": 2,
+      "stem": "conv",
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 3,
+        "heads": 2,
+        "mlp_ratio": 2,
+        "stem": "conv",
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 95362,
+      "desc": "vit dim=58 depth=3 heads=2 mlp_ratio=2 stem=conv patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  },
+  {
+    "run_id": "vit-e50d8668_lr1e-02__holdout__s0",
+    "name": "vit-e50d8668_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 72,
+      "depth": 2,
+      "heads": 4,
+      "mlp_ratio": 2,
+      "stem": "patch",
+      "patch_size": 4
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 2,
+        "heads": 4,
+        "mlp_ratio": 2,
+        "stem": "patch",
+        "patch": 4
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 90154,
+      "desc": "vit dim=72 depth=2 heads=4 mlp_ratio=2 stem=patch patch_size=4",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  },
+  {
+    "run_id": "vit-25fba3c6_lr1e-02__holdout__s0",
+    "name": "vit-25fba3c6_lr1e-02",
+    "model": {
+      "arch": "vit",
+      "dim": 40,
+      "depth": 6,
+      "heads": 4,
+      "mlp_ratio": 2,
+      "stem": "conv",
+      "patch_size": 2
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "vit",
+      "shape": {
+        "depth": 6,
+        "heads": 4,
+        "mlp_ratio": 2,
+        "stem": "conv",
+        "patch": 2
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "search0",
+      "params": 88210,
+      "desc": "vit dim=40 depth=6 heads=4 mlp_ratio=2 stem=conv patch_size=2",
+      "trial_round": 0
+    },
+    "expected_minutes": 17,
+    "timeout_s": 3060
+  }
+]

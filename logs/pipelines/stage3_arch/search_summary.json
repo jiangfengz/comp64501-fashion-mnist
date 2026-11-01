@@ -1,0 +1,851 @@
+{
+  "simple_cnn": {
+    "n_trials": 12,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "simple_cnn",
+          "channels": [
+            22,
+            34,
+            50
+          ],
+          "convs_per_stage": 3,
+          "kernel_size": 3
+        },
+        "params": 97896,
+        "acc": 0.9484,
+        "desc": "simple_cnn channels=22-34-50 convs_per_stage=3 kernel_size=3"
+      },
+      {
+        "model": {
+          "arch": "simple_cnn",
+          "channels": [
+            14,
+            28,
+            58
+          ],
+          "convs_per_stage": 3,
+          "kernel_size": 3
+        },
+        "params": 97652,
+        "acc": 0.9461,
+        "desc": "simple_cnn channels=14-28-58 convs_per_stage=3 kernel_size=3"
+      },
+      {
+        "model": {
+          "arch": "simple_cnn",
+          "channels": [
+            28,
+            42,
+            64
+          ],
+          "convs_per_stage": 2,
+          "kernel_size": 3
+        },
+        "params": 96010,
+        "acc": 0.9433,
+        "desc": "simple_cnn channels=28-42-64 convs_per_stage=2 kernel_size=3"
+      },
+      {
+        "model": {
+          "arch": "simple_cnn",
+          "channels": [
+            14,
+            20,
+            30
+          ],
+          "convs_per_stage": 3,
+          "kernel_size": 5
+        },
+        "params": 97844,
+        "acc": 0.9432,
+        "desc": "simple_cnn channels=14-20-30 convs_per_stage=3 kernel_size=5"
+      },
+      {
+        "model": {
+          "arch": "simple_cnn",
+          "channels": [
+            16,
+            26,
+            38
+          ],
+          "convs_per_stage": 2,
+          "kernel_size": 5
+        },
+        "params": 95610,
+        "acc": 0.9418,
+        "desc": "simple_cnn channels=16-26-38 convs_per_stage=2 kernel_size=5"
+      }
+    ]
+  },
+  "resnet": {
+    "n_trials": 24,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "resnet",
+          "widths": [
+            22,
+            32,
+            48
+          ],
+          "blocks": [
+            3,
+            2,
+            1
+          ],
+          "kernel_size": 3
+        },
+        "params": 98524,
+        "acc": 0.9454,
+        "desc": "resnet widths=22-32-48 blocks=3-2-1 kernel_size=3"
+      },
+      {
+        "model": {
+          "arch": "resnet",
+          "widths": [
+            24,
+            36,
+            54
+          ],
+          "blocks": [
+            3,
+            1,
+            1
+          ],
+          "kernel_size": 3
+        },
+        "params": 98734,
+        "acc": 0.9452,
+        "desc": "resnet widths=24-36-54 blocks=3-1-1 kernel_size=3"
+      },
+      {
+        "model": {
+          "arch": "resnet",
+          "widths": [
+            20,
+            28,
+            42
+          ],
+          "blocks": [
+            3,
+            1,
+            2
+          ],
+          "kernel_size": 3
+        },
+        "params": 95122,
+        "acc": 0.9452,
+        "desc": "resnet widths=20-28-42 blocks=3-1-2 kernel_size=3"
+      },
+      {
+        "model": {
+          "arch": "resnet",
+          "widths": [
+            14,
+            22,
+            32
+          ],
+          "blocks": [
+            3,
+            3,
+            3
+          ],
+          "kernel_size": 3
+        },
+        "params": 89972,
+        "acc": 0.9447,
+        "desc": "resnet widths=14-22-32 blocks=3-3-3 kernel_size=3"
+      },
+      {
+        "model": {
+          "arch": "resnet",
+          "widths": [
+            24,
+            36,
+            52
+          ],
+          "blocks": [
+            1,
+            2,
+            1
+          ],
+          "kernel_size": 3
+        },
+        "params": 98618,
+        "acc": 0.9444,
+        "desc": "resnet widths=24-36-52 blocks=1-2-1 kernel_size=3"
+      }
+    ]
+  },
+  "mobilenetv2": {
+    "n_trials": 24,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "mobilenetv2",
+          "widths": [
+            8,
+            16,
+            34
+          ],
+          "blocks": [
+            2,
+            4,
+            4
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 6,
+          "kernel_size": 5,
+          "stem_width": 16,
+          "activation": "relu6"
+        },
+        "params": 95266,
+        "acc": 0.9513,
+        "desc": "mobilenetv2 widths=8-16-34 blocks=2-4-4 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+      },
+      {
+        "model": {
+          "arch": "mobilenetv2",
+          "widths": [
+            20,
+            28,
+            42
+          ],
+          "blocks": [
+            2,
+            3,
+            2
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 6,
+          "kernel_size": 5,
+          "stem_width": 16,
+          "activation": "relu6"
+        },
+        "params": 98450,
+        "acc": 0.9496,
+        "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+      },
+      {
+        "model": {
+          "arch": "mobilenetv2",
+          "widths": [
+            10,
+            20,
+            38
+          ],
+          "blocks": [
+            2,
+            4,
+            3
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 6,
+          "kernel_size": 5,
+          "stem_width": 16,
+          "activation": "relu6"
+        },
+        "params": 95914,
+        "acc": 0.9493,
+        "desc": "mobilenetv2 widths=10-20-38 blocks=2-4-3 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+      },
+      {
+        "model": {
+          "arch": "mobilenetv2",
+          "widths": [
+            20,
+            30,
+            46
+          ],
+          "blocks": [
+            2,
+            2,
+            2
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 6,
+          "kernel_size": 5,
+          "stem_width": 16,
+          "activation": "relu6"
+        },
+        "params": 93346,
+        "acc": 0.9492,
+        "desc": "mobilenetv2 widths=20-30-46 blocks=2-2-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+      },
+      {
+        "model": {
+          "arch": "mobilenetv2",
+          "widths": [
+            32,
+            48,
+            72
+          ],
+          "blocks": [
+            2,
+            4,
+            2
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 2,
+          "kernel_size": 3,
+          "stem_width": 16,
+          "activation": "relu6",
+          "attention": "se"
+        },
+        "params": 98784,
+        "acc": 0.9491,
+        "desc": "mobilenetv2 widths=32-48-72 blocks=2-4-2 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 activation=relu6 attention=se"
+      }
+    ]
+  },
+  "ghostnet": {
+    "n_trials": 24,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "ghostnet",
+          "widths": [
+            38,
+            76,
+            154
+          ],
+          "blocks": [
+            2,
+            3,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 2,
+          "kernel_size": 3,
+          "stem_width": 16,
+          "attention": "se"
+        },
+        "params": 98244,
+        "acc": 0.9499,
+        "desc": "ghostnet widths=38-76-154 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=se"
+      },
+      {
+        "model": {
+          "arch": "ghostnet",
+          "widths": [
+            50,
+            76,
+            114
+          ],
+          "blocks": [
+            2,
+            3,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 2,
+          "kernel_size": 3,
+          "stem_width": 16,
+          "attention": "se"
+        },
+        "params": 99806,
+        "acc": 0.9496,
+        "desc": "ghostnet widths=50-76-114 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=se"
+      },
+      {
+        "model": {
+          "arch": "ghostnet",
+          "widths": [
+            32,
+            62,
+            124
+          ],
+          "blocks": [
+            1,
+            3,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 3,
+          "kernel_size": 3,
+          "stem_width": 16,
+          "attention": "se"
+        },
+        "params": 98507,
+        "acc": 0.9492,
+        "desc": "ghostnet widths=32-62-124 blocks=1-3-1 strides=1-2-2 expansion=3 kernel_size=3 stem_width=16 attention=se"
+      },
+      {
+        "model": {
+          "arch": "ghostnet",
+          "widths": [
+            24,
+            48,
+            98
+          ],
+          "blocks": [
+            2,
+            3,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 4,
+          "kernel_size": 5,
+          "stem_width": 16,
+          "attention": "se"
+        },
+        "params": 98895,
+        "acc": 0.9488,
+        "desc": "ghostnet widths=24-48-98 blocks=2-3-1 strides=1-2-2 expansion=4 kernel_size=5 stem_width=16 attention=se"
+      },
+      {
+        "model": {
+          "arch": "ghostnet",
+          "widths": [
+            18,
+            36,
+            74
+          ],
+          "blocks": [
+            2,
+            3,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "expansion": 6,
+          "kernel_size": 3,
+          "stem_width": 16,
+          "attention": "se"
+        },
+        "params": 94688,
+        "acc": 0.9485,
+        "desc": "ghostnet widths=18-36-74 blocks=2-3-1 strides=1-2-2 expansion=6 kernel_size=3 stem_width=16 attention=se"
+      }
+    ]
+  },
+  "shufflenetv2": {
+    "n_trials": 24,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "shufflenetv2",
+          "widths": [
+            58,
+            116,
+            232
+          ],
+          "blocks": [
+            4,
+            4,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "kernel_size": 5,
+          "stem_width": 16
+        },
+        "params": 99885,
+        "acc": 0.9493,
+        "desc": "shufflenetv2 widths=58-116-232 blocks=4-4-1 strides=1-2-2 kernel_size=5 stem_width=16"
+      },
+      {
+        "model": {
+          "arch": "shufflenetv2",
+          "widths": [
+            60,
+            122,
+            244
+          ],
+          "blocks": [
+            4,
+            4,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "kernel_size": 3,
+          "stem_width": 16
+        },
+        "params": 97799,
+        "acc": 0.9492,
+        "desc": "shufflenetv2 widths=60-122-244 blocks=4-4-1 strides=1-2-2 kernel_size=3 stem_width=16"
+      },
+      {
+        "model": {
+          "arch": "shufflenetv2",
+          "widths": [
+            48,
+            96,
+            194
+          ],
+          "blocks": [
+            1,
+            4,
+            3
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "kernel_size": 3,
+          "stem_width": 16
+        },
+        "params": 99578,
+        "acc": 0.9484,
+        "desc": "shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16"
+      },
+      {
+        "model": {
+          "arch": "shufflenetv2",
+          "widths": [
+            76,
+            116,
+            174
+          ],
+          "blocks": [
+            4,
+            4,
+            2
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "kernel_size": 3,
+          "stem_width": 16
+        },
+        "params": 99529,
+        "acc": 0.9483,
+        "desc": "shufflenetv2 widths=76-116-174 blocks=4-4-2 strides=1-2-2 kernel_size=3 stem_width=16"
+      },
+      {
+        "model": {
+          "arch": "shufflenetv2",
+          "widths": [
+            92,
+            136,
+            204
+          ],
+          "blocks": [
+            1,
+            4,
+            1
+          ],
+          "strides": [
+            1,
+            2,
+            2
+          ],
+          "kernel_size": 3,
+          "stem_width": 16
+        },
+        "params": 98258,
+        "acc": 0.9481,
+        "desc": "shufflenetv2 widths=92-136-204 blocks=1-4-1 strides=1-2-2 kernel_size=3 stem_width=16"
+      }
+    ]
+  },
+  "convnext": {
+    "n_trials": 24,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "convnext",
+          "widths": [
+            18,
+            36,
+            70
+          ],
+          "depths": [
+            1,
+            3,
+            1
+          ],
+          "kernel_size": 7,
+          "mlp_ratio": 4,
+          "stem": "conv"
+        },
+        "params": 98216,
+        "acc": 0.9377,
+        "desc": "convnext widths=18-36-70 depths=1-3-1 kernel_size=7 mlp_ratio=4 stem=conv"
+      },
+      {
+        "model": {
+          "arch": "convnext",
+          "widths": [
+            26,
+            52,
+            106
+          ],
+          "depths": [
+            1,
+            1,
+            1
+          ],
+          "kernel_size": 7,
+          "mlp_ratio": 2,
+          "stem": "conv"
+        },
+        "params": 98132,
+        "acc": 0.9369,
+        "desc": "convnext widths=26-52-106 depths=1-1-1 kernel_size=7 mlp_ratio=2 stem=conv"
+      },
+      {
+        "model": {
+          "arch": "convnext",
+          "widths": [
+            16,
+            30,
+            60
+          ],
+          "depths": [
+            2,
+            2,
+            2
+          ],
+          "kernel_size": 7,
+          "mlp_ratio": 4,
+          "stem": "conv"
+        },
+        "params": 98616,
+        "acc": 0.9363,
+        "desc": "convnext widths=16-30-60 depths=2-2-2 kernel_size=7 mlp_ratio=4 stem=conv"
+      },
+      {
+        "model": {
+          "arch": "convnext",
+          "widths": [
+            20,
+            38,
+            76
+          ],
+          "depths": [
+            1,
+            2,
+            1
+          ],
+          "kernel_size": 7,
+          "mlp_ratio": 4,
+          "stem": "conv"
+        },
+        "params": 98472,
+        "acc": 0.9361,
+        "desc": "convnext widths=20-38-76 depths=1-2-1 kernel_size=7 mlp_ratio=4 stem=conv"
+      },
+      {
+        "model": {
+          "arch": "convnext",
+          "widths": [
+            16,
+            30,
+            60
+          ],
+          "depths": [
+            1,
+            3,
+            2
+          ],
+          "kernel_size": 5,
+          "mlp_ratio": 4,
+          "stem": "conv"
+        },
+        "params": 99156,
+        "acc": 0.9359,
+        "desc": "convnext widths=16-30-60 depths=1-3-2 kernel_size=5 mlp_ratio=4 stem=conv"
+      }
+    ]
+  },
+  "convmixer": {
+    "n_trials": 24,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "convmixer",
+          "width": 96,
+          "depth": 8,
+          "kernel_size": 5,
+          "patch_size": 1
+        },
+        "params": 98890,
+        "acc": 0.9472,
+        "desc": "convmixer width=96 depth=8 kernel_size=5 patch_size=1"
+      },
+      {
+        "model": {
+          "arch": "convmixer",
+          "width": 86,
+          "depth": 8,
+          "kernel_size": 7,
+          "patch_size": 1
+        },
+        "params": 98222,
+        "acc": 0.9461,
+        "desc": "convmixer width=86 depth=8 kernel_size=7 patch_size=1"
+      },
+      {
+        "model": {
+          "arch": "convmixer",
+          "width": 76,
+          "depth": 12,
+          "kernel_size": 5,
+          "patch_size": 1
+        },
+        "params": 98658,
+        "acc": 0.9457,
+        "desc": "convmixer width=76 depth=12 kernel_size=5 patch_size=1"
+      },
+      {
+        "model": {
+          "arch": "convmixer",
+          "width": 96,
+          "depth": 8,
+          "kernel_size": 5,
+          "patch_size": 2
+        },
+        "params": 99178,
+        "acc": 0.9455,
+        "desc": "convmixer width=96 depth=8 kernel_size=5 patch_size=2"
+      },
+      {
+        "model": {
+          "arch": "convmixer",
+          "width": 102,
+          "depth": 8,
+          "kernel_size": 3,
+          "patch_size": 2
+        },
+        "params": 97216,
+        "acc": 0.9451,
+        "desc": "convmixer width=102 depth=8 kernel_size=3 patch_size=2"
+      }
+    ]
+  },
+  "vit": {
+    "n_trials": 24,
+    "n_failed": 0,
+    "best": [
+      {
+        "model": {
+          "arch": "vit",
+          "dim": 38,
+          "depth": 5,
+          "heads": 2,
+          "mlp_ratio": 4,
+          "stem": "conv",
+          "patch_size": 2
+        },
+        "params": 97442,
+        "acc": 0.9205,
+        "desc": "vit dim=38 depth=5 heads=2 mlp_ratio=4 stem=conv patch_size=2"
+      },
+      {
+        "model": {
+          "arch": "vit",
+          "dim": 46,
+          "depth": 5,
+          "heads": 2,
+          "mlp_ratio": 2,
+          "stem": "conv",
+          "patch_size": 2
+        },
+        "params": 97254,
+        "acc": 0.92,
+        "desc": "vit dim=46 depth=5 heads=2 mlp_ratio=2 stem=conv patch_size=2"
+      },
+      {
+        "model": {
+          "arch": "vit",
+          "dim": 44,
+          "depth": 5,
+          "heads": 4,
+          "mlp_ratio": 2,
+          "stem": "conv",
+          "patch_size": 2
+        },
+        "params": 89506,
+        "acc": 0.9199,
+        "desc": "vit dim=44 depth=5 heads=4 mlp_ratio=2 stem=conv patch_size=2"
+      },
+      {
+        "model": {
+          "arch": "vit",
+          "dim": 46,
+          "depth": 5,
+          "heads": 2,
+          "mlp_ratio": 2,
+          "stem": "conv",
+          "patch_size": 4
+        },
+        "params": 99853,
+        "acc": 0.9189,
+        "desc": "vit dim=46 depth=5 heads=2 mlp_ratio=2 stem=conv patch_size=4"
+      },
+      {
+        "model": {
+          "arch": "vit",
+          "dim": 58,
+          "depth": 3,
+          "heads": 2,
+          "mlp_ratio": 2,
+          "stem": "conv",
+          "patch_size": 2
+        },
+        "params": 95362,
+        "acc": 0.9181,
+        "desc": "vit dim=58 depth=3 heads=2 mlp_ratio=2 stem=conv patch_size=2"
+      }
+    ]
+  }
+}

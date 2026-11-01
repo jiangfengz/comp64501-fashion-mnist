@@ -1,0 +1,84 @@
+{
+  "run_id": "shufflenetv2-911be202_lr1e-02__holdout__s0",
+  "plan": "stage3_arch",
+  "name": "shufflenetv2-911be202_lr1e-02",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99472,
+  "final_val_acc": 0.9463,
+  "final_val_loss": 0.16112080067396164,
+  "best_val_acc": 0.9466,
+  "best_epoch": 28,
+  "final_train_loss": 0.117367914901712,
+  "final_train_acc": 0.9593149038461538,
+  "n_epochs": 30,
+  "train_time_s": 644.6,
+  "time_per_epoch_s": 21.4,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "a48f866+dirty",
+  "config_hash": "c5c8381b9320",
+  "finished_at": "2026-10-31T18:19:02+00:00",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      100,
+      152,
+      228
+    ],
+    "blocks": [
+      4,
+      1,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "tags": {
+    "family": "shufflenetv2",
+    "shape": {
+      "b1": 4,
+      "b2": 1,
+      "b3": 1,
+      "kernel": 3,
+      "growth": 1.5
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "search3",
+    "params": 99472,
+    "desc": "shufflenetv2 widths=100-152-228 blocks=4-1-1 strides=1-2-2 kernel_size=3 stem_width=16",
+    "trial_round": 3
+  },
+  "reloaded_val_acc": 0.9463,
+  "reloaded_val_loss": 0.16112080067396164,
+  "val_acc_per_class": [
+    0.908,
+    0.99,
+    0.919,
+    0.942,
+    0.938,
+    0.987,
+    0.822,
+    0.985,
+    0.993,
+    0.979
+  ]
+}

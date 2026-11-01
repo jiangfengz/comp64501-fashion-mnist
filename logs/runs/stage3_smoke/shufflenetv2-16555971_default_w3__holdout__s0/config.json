@@ -1,0 +1,54 @@
+{
+  "run_id": "shufflenetv2-16555971_default_w3__holdout__s0",
+  "name": "shufflenetv2-16555971_default_w3",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      56,
+      112,
+      224
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16
+  },
+  "train": {
+    "n_epochs": 2,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": false,
+  "max_params": 100000,
+  "tags": {
+    "family": "shufflenetv2",
+    "kind": "default",
+    "shape": {
+      "b1": 2,
+      "b2": 3,
+      "b3": 2,
+      "kernel": 3,
+      "growth": 2.0
+    },
+    "desc": "shufflenetv2 widths=56-112-224 blocks=2-3-2 strides=1-2-2 kernel_size=3 stem_width=16"
+  },
+  "plan": "stage3_smoke"
+}

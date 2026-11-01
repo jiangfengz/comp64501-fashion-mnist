@@ -1,0 +1,633 @@
+[2026-10-31T04:36:23+00:00] orchestrator started (pid 49444), plan stage3_arch
+[2026-10-31T04:36:23+00:00] stage lr_check: 48 runs planned, 0 already done, 0 failed before, 48 to run, parallel 2
+[2026-10-31T04:36:23+00:00] start simple_cnn-378fdc7c_lr1e-03__holdout__s0 (attempt 1, pid 61804, timeout 1080 s)
+[2026-10-31T04:36:23+00:00] start simple_cnn-378fdc7c_lr1e-03__holdout__s1 (attempt 1, pid 48080, timeout 1080 s)
+[2026-10-31T04:39:14+00:00] done  simple_cnn-378fdc7c_lr1e-03__holdout__s0: final val acc 0.9392, 164.0 s
+[2026-10-31T04:39:14+00:00] done  simple_cnn-378fdc7c_lr1e-03__holdout__s1: final val acc 0.9409, 161.8 s
+[2026-10-31T04:39:14+00:00] start simple_cnn-378fdc7c_lr3e-03__holdout__s0 (attempt 1, pid 50360, timeout 1080 s)
+[2026-10-31T04:39:14+00:00] start simple_cnn-378fdc7c_lr3e-03__holdout__s1 (attempt 1, pid 54900, timeout 1080 s)
+[2026-10-31T04:41:59+00:00] done  simple_cnn-378fdc7c_lr3e-03__holdout__s0: final val acc 0.9425, 158.9 s
+[2026-10-31T04:41:59+00:00] done  simple_cnn-378fdc7c_lr3e-03__holdout__s1: final val acc 0.9397, 159.0 s
+[2026-10-31T04:41:59+00:00] start simple_cnn-378fdc7c_lr1e-02__holdout__s0 (attempt 1, pid 52128, timeout 1080 s)
+[2026-10-31T04:41:59+00:00] start simple_cnn-378fdc7c_lr1e-02__holdout__s1 (attempt 1, pid 46180, timeout 1080 s)
+[2026-10-31T04:44:47+00:00] done  simple_cnn-378fdc7c_lr1e-02__holdout__s0: final val acc 0.9411, 159.5 s
+[2026-10-31T04:44:47+00:00] done  simple_cnn-378fdc7c_lr1e-02__holdout__s1: final val acc 0.9439, 159.7 s
+[2026-10-31T04:44:47+00:00] start resnet-57aa20a1_lr1e-03__holdout__s0 (attempt 1, pid 62436, timeout 1080 s)
+[2026-10-31T04:44:47+00:00] start resnet-57aa20a1_lr1e-03__holdout__s1 (attempt 1, pid 46864, timeout 1080 s)
+[2026-10-31T04:48:14+00:00] done  resnet-57aa20a1_lr1e-03__holdout__s0: final val acc 0.9325, 198.6 s
+[2026-10-31T04:48:14+00:00] done  resnet-57aa20a1_lr1e-03__holdout__s1: final val acc 0.9314, 198.6 s
+[2026-10-31T04:48:14+00:00] start resnet-57aa20a1_lr3e-03__holdout__s0 (attempt 1, pid 55968, timeout 1080 s)
+[2026-10-31T04:48:14+00:00] start resnet-57aa20a1_lr3e-03__holdout__s1 (attempt 1, pid 61032, timeout 1080 s)
+[2026-10-31T04:51:39+00:00] done  resnet-57aa20a1_lr3e-03__holdout__s0: final val acc 0.9423, 197.8 s
+[2026-10-31T04:51:39+00:00] start resnet-57aa20a1_lr1e-02__holdout__s0 (attempt 1, pid 49488, timeout 1080 s)
+[2026-10-31T04:51:42+00:00] done  resnet-57aa20a1_lr3e-03__holdout__s1: final val acc 0.942, 198.5 s
+[2026-10-31T04:51:42+00:00] start resnet-57aa20a1_lr1e-02__holdout__s1 (attempt 1, pid 54160, timeout 1080 s)
+[2026-10-31T04:55:00+00:00] done  resnet-57aa20a1_lr1e-02__holdout__s0: final val acc 0.9417, 194.7 s
+[2026-10-31T04:55:00+00:00] start mobilenetv2-b61ba95a_lr1e-03__holdout__s0 (attempt 1, pid 61500, timeout 1620 s)
+[2026-10-31T04:55:03+00:00] done  resnet-57aa20a1_lr1e-02__holdout__s1: final val acc 0.9458, 194.9 s
+[2026-10-31T04:55:03+00:00] start mobilenetv2-b61ba95a_lr1e-03__holdout__s1 (attempt 1, pid 62748, timeout 1620 s)
+[2026-10-31T05:00:21+00:00] done  mobilenetv2-b61ba95a_lr1e-03__holdout__s0: final val acc 0.9415, 312.6 s
+[2026-10-31T05:00:21+00:00] done  mobilenetv2-b61ba95a_lr1e-03__holdout__s1: final val acc 0.9372, 311.8 s
+[2026-10-31T05:00:21+00:00] start mobilenetv2-b61ba95a_lr3e-03__holdout__s0 (attempt 1, pid 61068, timeout 1620 s)
+[2026-10-31T05:00:21+00:00] start mobilenetv2-b61ba95a_lr3e-03__holdout__s1 (attempt 1, pid 52268, timeout 1620 s)
+[2026-10-31T05:05:42+00:00] done  mobilenetv2-b61ba95a_lr3e-03__holdout__s0: final val acc 0.9435, 314.6 s
+[2026-10-31T05:05:42+00:00] start mobilenetv2-b61ba95a_lr1e-02__holdout__s0 (attempt 1, pid 51692, timeout 1620 s)
+[2026-10-31T05:05:45+00:00] done  mobilenetv2-b61ba95a_lr3e-03__holdout__s1: final val acc 0.9428, 315.5 s
+[2026-10-31T05:05:45+00:00] start mobilenetv2-b61ba95a_lr1e-02__holdout__s1 (attempt 1, pid 50808, timeout 1620 s)
+[2026-10-31T05:11:06+00:00] done  mobilenetv2-b61ba95a_lr1e-02__holdout__s0: final val acc 0.9416, 315.9 s
+[2026-10-31T05:11:06+00:00] done  mobilenetv2-b61ba95a_lr1e-02__holdout__s1: final val acc 0.9448, 314.7 s
+[2026-10-31T05:11:06+00:00] start ghostnet-b7b76b40_lr1e-03__holdout__s0 (attempt 1, pid 49076, timeout 1800 s)
+[2026-10-31T05:11:06+00:00] start ghostnet-b7b76b40_lr1e-03__holdout__s1 (attempt 1, pid 58700, timeout 1800 s)
+[2026-10-31T05:18:48+00:00] done  ghostnet-b7b76b40_lr1e-03__holdout__s0: final val acc 0.9416, 453.2 s
+[2026-10-31T05:18:48+00:00] done  ghostnet-b7b76b40_lr1e-03__holdout__s1: final val acc 0.9396, 453.0 s
+[2026-10-31T05:18:48+00:00] start ghostnet-b7b76b40_lr3e-03__holdout__s0 (attempt 1, pid 52676, timeout 1800 s)
+[2026-10-31T05:18:48+00:00] start ghostnet-b7b76b40_lr3e-03__holdout__s1 (attempt 1, pid 43204, timeout 1800 s)
+[2026-10-31T05:26:28+00:00] done  ghostnet-b7b76b40_lr3e-03__holdout__s0: final val acc 0.9474, 450.8 s
+[2026-10-31T05:26:28+00:00] done  ghostnet-b7b76b40_lr3e-03__holdout__s1: final val acc 0.9485, 450.9 s
+[2026-10-31T05:26:28+00:00] start ghostnet-b7b76b40_lr1e-02__holdout__s0 (attempt 1, pid 52232, timeout 1800 s)
+[2026-10-31T05:26:28+00:00] start ghostnet-b7b76b40_lr1e-02__holdout__s1 (attempt 1, pid 57136, timeout 1800 s)
+[2026-10-31T05:34:10+00:00] done  ghostnet-b7b76b40_lr1e-02__holdout__s0: final val acc 0.9482, 453.9 s
+[2026-10-31T05:34:10+00:00] done  ghostnet-b7b76b40_lr1e-02__holdout__s1: final val acc 0.9492, 453.9 s
+[2026-10-31T05:34:10+00:00] start shufflenetv2-16555971_lr1e-03__holdout__s0 (attempt 1, pid 59196, timeout 1980 s)
+[2026-10-31T05:34:10+00:00] start shufflenetv2-16555971_lr1e-03__holdout__s1 (attempt 1, pid 42984, timeout 1980 s)
+[2026-10-31T05:40:34+00:00] done  shufflenetv2-16555971_lr1e-03__holdout__s0: final val acc 0.9403, 376.6 s
+[2026-10-31T05:40:34+00:00] done  shufflenetv2-16555971_lr1e-03__holdout__s1: final val acc 0.9378, 376.6 s
+[2026-10-31T05:40:34+00:00] start shufflenetv2-16555971_lr3e-03__holdout__s0 (attempt 1, pid 50988, timeout 1980 s)
+[2026-10-31T05:40:34+00:00] start shufflenetv2-16555971_lr3e-03__holdout__s1 (attempt 1, pid 57180, timeout 1980 s)
+[2026-10-31T05:46:58+00:00] done  shufflenetv2-16555971_lr3e-03__holdout__s0: final val acc 0.945, 376.3 s
+[2026-10-31T05:46:58+00:00] done  shufflenetv2-16555971_lr3e-03__holdout__s1: final val acc 0.9487, 376.3 s
+[2026-10-31T05:46:58+00:00] start shufflenetv2-16555971_lr1e-02__holdout__s0 (attempt 1, pid 60396, timeout 1980 s)
+[2026-10-31T05:46:58+00:00] start shufflenetv2-16555971_lr1e-02__holdout__s1 (attempt 1, pid 63264, timeout 1980 s)
+[2026-10-31T05:53:22+00:00] done  shufflenetv2-16555971_lr1e-02__holdout__s0: final val acc 0.9473, 376.7 s
+[2026-10-31T05:53:22+00:00] done  shufflenetv2-16555971_lr1e-02__holdout__s1: final val acc 0.9478, 376.7 s
+[2026-10-31T05:53:22+00:00] start convnext-285200b4_lr1e-03__holdout__s0 (attempt 1, pid 55156, timeout 1620 s)
+[2026-10-31T05:53:22+00:00] start convnext-285200b4_lr1e-03__holdout__s1 (attempt 1, pid 60028, timeout 1620 s)
+[2026-10-31T05:59:41+00:00] done  convnext-285200b4_lr1e-03__holdout__s0: final val acc 0.9191, 368.6 s
+[2026-10-31T05:59:41+00:00] done  convnext-285200b4_lr1e-03__holdout__s1: final val acc 0.9174, 368.2 s
+[2026-10-31T05:59:41+00:00] start convnext-285200b4_lr3e-03__holdout__s0 (attempt 1, pid 54216, timeout 1620 s)
+[2026-10-31T05:59:41+00:00] start convnext-285200b4_lr3e-03__holdout__s1 (attempt 1, pid 54576, timeout 1620 s)
+[2026-10-31T06:05:56+00:00] done  convnext-285200b4_lr3e-03__holdout__s0: final val acc 0.9313, 367.4 s
+[2026-10-31T06:05:56+00:00] done  convnext-285200b4_lr3e-03__holdout__s1: final val acc 0.9319, 368.1 s
+[2026-10-31T06:05:56+00:00] start convnext-285200b4_lr1e-02__holdout__s0 (attempt 1, pid 42400, timeout 1620 s)
+[2026-10-31T06:05:56+00:00] start convnext-285200b4_lr1e-02__holdout__s1 (attempt 1, pid 62252, timeout 1620 s)
+[2026-10-31T06:12:17+00:00] done  convnext-285200b4_lr1e-02__holdout__s0: final val acc 0.9363, 372.4 s
+[2026-10-31T06:12:17+00:00] done  convnext-285200b4_lr1e-02__holdout__s1: final val acc 0.9342, 372.1 s
+[2026-10-31T06:12:17+00:00] start convmixer-4a42ffc0_lr1e-03__holdout__s0 (attempt 1, pid 47880, timeout 5040 s)
+[2026-10-31T06:12:17+00:00] start convmixer-4a42ffc0_lr1e-03__holdout__s1 (attempt 1, pid 47660, timeout 5040 s)
+[2026-10-31T06:20:17+00:00] done  convmixer-4a42ffc0_lr1e-03__holdout__s0: final val acc 0.9301, 471.9 s
+[2026-10-31T06:20:17+00:00] start convmixer-4a42ffc0_lr3e-03__holdout__s0 (attempt 1, pid 48088, timeout 5040 s)
+[2026-10-31T06:20:20+00:00] done  convmixer-4a42ffc0_lr1e-03__holdout__s1: final val acc 0.9331, 473.9 s
+[2026-10-31T06:20:20+00:00] start convmixer-4a42ffc0_lr3e-03__holdout__s1 (attempt 1, pid 62404, timeout 5040 s)
+[2026-10-31T06:28:20+00:00] done  convmixer-4a42ffc0_lr3e-03__holdout__s0: final val acc 0.9366, 475.9 s
+[2026-10-31T06:28:20+00:00] done  convmixer-4a42ffc0_lr3e-03__holdout__s1: final val acc 0.9395, 473.4 s
+[2026-10-31T06:28:20+00:00] start convmixer-4a42ffc0_lr1e-02__holdout__s0 (attempt 1, pid 41444, timeout 5040 s)
+[2026-10-31T06:28:20+00:00] start convmixer-4a42ffc0_lr1e-02__holdout__s1 (attempt 1, pid 49268, timeout 5040 s)
+[2026-10-31T06:36:24+00:00] done  convmixer-4a42ffc0_lr1e-02__holdout__s1: final val acc 0.9395, 474.6 s
+[2026-10-31T06:36:24+00:00] start vit-189f7967_lr1e-03__holdout__s0 (attempt 1, pid 58656, timeout 3060 s)
+[2026-10-31T06:36:27+00:00] done  convmixer-4a42ffc0_lr1e-02__holdout__s0: final val acc 0.942, 477.0 s
+[2026-10-31T06:36:27+00:00] start vit-189f7967_lr1e-03__holdout__s1 (attempt 1, pid 57656, timeout 3060 s)
+[2026-10-31T06:42:06+00:00] done  vit-189f7967_lr1e-03__holdout__s0: final val acc 0.9046, 335.1 s
+[2026-10-31T06:42:06+00:00] start vit-189f7967_lr3e-03__holdout__s0 (attempt 1, pid 57584, timeout 3060 s)
+[2026-10-31T06:42:09+00:00] done  vit-189f7967_lr1e-03__holdout__s1: final val acc 0.902, 335.6 s
+[2026-10-31T06:42:09+00:00] start vit-189f7967_lr3e-03__holdout__s1 (attempt 1, pid 51620, timeout 3060 s)
+[2026-10-31T06:47:48+00:00] done  vit-189f7967_lr3e-03__holdout__s0: final val acc 0.9157, 334.7 s
+[2026-10-31T06:47:48+00:00] start vit-189f7967_lr1e-02__holdout__s0 (attempt 1, pid 58488, timeout 3060 s)
+[2026-10-31T06:47:51+00:00] done  vit-189f7967_lr3e-03__holdout__s1: final val acc 0.9161, 334.6 s
+[2026-10-31T06:47:51+00:00] start vit-189f7967_lr1e-02__holdout__s1 (attempt 1, pid 54352, timeout 3060 s)
+[2026-10-31T06:53:27+00:00] done  vit-189f7967_lr1e-02__holdout__s0: final val acc 0.9159, 332.1 s
+[2026-10-31T06:53:30+00:00] done  vit-189f7967_lr1e-02__holdout__s1: final val acc 0.9208, 332.5 s
+[2026-10-31T06:53:30+00:00] lr check simple_cnn: 0.001 0.9401, 0.003 0.9411, 0.01 0.9425 -> 0.01
+[2026-10-31T06:53:30+00:00] lr check resnet: 0.001 0.9320, 0.003 0.9422, 0.01 0.9437 -> 0.01
+[2026-10-31T06:53:30+00:00] lr check mobilenetv2: 0.001 0.9394, 0.003 0.9431, 0.01 0.9432 -> 0.01
+[2026-10-31T06:53:30+00:00] lr check ghostnet: 0.001 0.9406, 0.003 0.9480, 0.01 0.9487 -> 0.01
+[2026-10-31T06:53:30+00:00] lr check shufflenetv2: 0.001 0.9390, 0.003 0.9468, 0.01 0.9476 -> 0.01
+[2026-10-31T06:53:30+00:00] lr check convnext: 0.001 0.9183, 0.003 0.9316, 0.01 0.9353 -> 0.01
+[2026-10-31T06:53:30+00:00] lr check convmixer: 0.001 0.9316, 0.003 0.9381, 0.01 0.9407 -> 0.01
+[2026-10-31T06:53:30+00:00] lr check vit: 0.001 0.9033, 0.003 0.9159, 0.01 0.9183 -> 0.01
+[2026-10-31T06:53:31+00:00] stage search0: 64 runs planned, 0 already done, 0 failed before, 64 to run, parallel 2
+[2026-10-31T06:53:31+00:00] start convmixer-9d0c5e87_lr1e-02__holdout__s0 (attempt 1, pid 52016, timeout 5040 s)
+[2026-10-31T06:53:31+00:00] start convmixer-db4611df_lr1e-02__holdout__s0 (attempt 1, pid 46756, timeout 5040 s)
+[2026-10-31T06:58:37+00:00] done  convmixer-9d0c5e87_lr1e-02__holdout__s0: final val acc 0.9451, 298.0 s
+[2026-10-31T06:58:37+00:00] start convmixer-c83e588e_lr1e-02__holdout__s0 (attempt 1, pid 55200, timeout 5040 s)
+[2026-10-31T07:02:19+00:00] done  convmixer-db4611df_lr1e-02__holdout__s0: final val acc 0.9388, 520.4 s
+[2026-10-31T07:02:19+00:00] start convmixer-41e3186d_lr1e-02__holdout__s0 (attempt 1, pid 52936, timeout 5040 s)
+[2026-10-31T07:04:58+00:00] done  convmixer-c83e588e_lr1e-02__holdout__s0: final val acc 0.9397, 373.0 s
+[2026-10-31T07:04:58+00:00] start convmixer-6395b596_lr1e-02__holdout__s0 (attempt 1, pid 39844, timeout 5040 s)
+[2026-10-31T07:25:32+00:00] done  convmixer-41e3186d_lr1e-02__holdout__s0: final val acc 0.9438, 1381.5 s
+[2026-10-31T07:25:32+00:00] start convmixer-4d335956_lr1e-02__holdout__s0 (attempt 1, pid 47084, timeout 5040 s)
+[2026-10-31T07:30:20+00:00] done  convmixer-4d335956_lr1e-02__holdout__s0: final val acc 0.9448, 279.7 s
+[2026-10-31T07:30:20+00:00] start convmixer-c71b19e7_lr1e-02__holdout__s0 (attempt 1, pid 59412, timeout 5040 s)
+[2026-10-31T07:35:26+00:00] done  convmixer-6395b596_lr1e-02__holdout__s0: final val acc 0.9381, 1817.2 s
+[2026-10-31T07:35:26+00:00] start convmixer-57a39f2f_lr1e-02__holdout__s0 (attempt 1, pid 59120, timeout 5040 s)
+[2026-10-31T07:44:35+00:00] done  convmixer-57a39f2f_lr1e-02__holdout__s0: final val acc 0.9405, 539.6 s
+[2026-10-31T07:44:35+00:00] start convnext-c0171dae_lr1e-02__holdout__s0 (attempt 1, pid 54164, timeout 1620 s)
+[2026-10-31T07:48:56+00:00] done  convnext-c0171dae_lr1e-02__holdout__s0: final val acc 0.9183, 252.5 s
+[2026-10-31T07:48:56+00:00] start convnext-4678ebba_lr1e-02__holdout__s0 (attempt 1, pid 50316, timeout 1620 s)
+[2026-10-31T07:49:44+00:00] done  convmixer-c71b19e7_lr1e-02__holdout__s0: final val acc 0.9444, 1154.5 s
+[2026-10-31T07:49:44+00:00] start convnext-1f45ab6e_lr1e-02__holdout__s0 (attempt 1, pid 60356, timeout 1620 s)
+[2026-10-31T07:53:54+00:00] done  convnext-4678ebba_lr1e-02__holdout__s0: final val acc 0.9311, 289.5 s
+[2026-10-31T07:53:54+00:00] start convnext-31bab867_lr1e-02__holdout__s0 (attempt 1, pid 60776, timeout 1620 s)
+[2026-10-31T07:55:24+00:00] done  convnext-1f45ab6e_lr1e-02__holdout__s0: final val acc 0.9349, 331.2 s
+[2026-10-31T07:55:24+00:00] start convnext-eed20f49_lr1e-02__holdout__s0 (attempt 1, pid 55100, timeout 1620 s)
+[2026-10-31T07:58:12+00:00] done  convnext-31bab867_lr1e-02__holdout__s0: final val acc 0.9324, 250.7 s
+[2026-10-31T07:58:12+00:00] start convnext-676c459b_lr1e-02__holdout__s0 (attempt 1, pid 63068, timeout 1620 s)
+[2026-10-31T08:00:30+00:00] done  convnext-eed20f49_lr1e-02__holdout__s0: final val acc 0.9292, 299.7 s
+[2026-10-31T08:00:30+00:00] start convnext-e10b21c5_lr1e-02__holdout__s0 (attempt 1, pid 54196, timeout 1620 s)
+[2026-10-31T08:02:09+00:00] done  convnext-676c459b_lr1e-02__holdout__s0: final val acc 0.9329, 227.5 s
+[2026-10-31T08:02:09+00:00] start convnext-1271dac4_lr1e-02__holdout__s0 (attempt 1, pid 59436, timeout 1620 s)
+[2026-10-31T08:05:33+00:00] done  convnext-1271dac4_lr1e-02__holdout__s0: final val acc 0.9305, 197.0 s
+[2026-10-31T08:05:33+00:00] start ghostnet-42f9a08a_lr1e-02__holdout__s0 (attempt 1, pid 54736, timeout 1800 s)
+[2026-10-31T08:05:57+00:00] done  convnext-e10b21c5_lr1e-02__holdout__s0: final val acc 0.9271, 317.6 s
+[2026-10-31T08:05:57+00:00] start ghostnet-2f9601b2_lr1e-02__holdout__s0 (attempt 1, pid 47172, timeout 1800 s)
+[2026-10-31T08:12:57+00:00] done  ghostnet-2f9601b2_lr1e-02__holdout__s0: final val acc 0.9467, 411.7 s
+[2026-10-31T08:12:57+00:00] start ghostnet-338502fc_lr1e-02__holdout__s0 (attempt 1, pid 62676, timeout 1800 s)
+[2026-10-31T08:16:21+00:00] done  ghostnet-42f9a08a_lr1e-02__holdout__s0: final val acc 0.9484, 639.6 s
+[2026-10-31T08:16:21+00:00] start ghostnet-e77f0d80_lr1e-02__holdout__s0 (attempt 1, pid 56844, timeout 1800 s)
+[2026-10-31T08:19:51+00:00] done  ghostnet-338502fc_lr1e-02__holdout__s0: final val acc 0.9468, 407.3 s
+[2026-10-31T08:19:51+00:00] start ghostnet-9fa0b831_lr1e-02__holdout__s0 (attempt 1, pid 62300, timeout 1800 s)
+[2026-10-31T08:23:46+00:00] done  ghostnet-e77f0d80_lr1e-02__holdout__s0: final val acc 0.9492, 436.8 s
+[2026-10-31T08:23:46+00:00] start ghostnet-609fe1e7_lr1e-02__holdout__s0 (attempt 1, pid 63064, timeout 1800 s)
+[2026-10-31T08:27:07+00:00] done  ghostnet-9fa0b831_lr1e-02__holdout__s0: final val acc 0.9457, 425.9 s
+[2026-10-31T08:27:07+00:00] start ghostnet-ed05e519_lr1e-02__holdout__s0 (attempt 1, pid 62480, timeout 1800 s)
+[2026-10-31T08:32:22+00:00] done  ghostnet-609fe1e7_lr1e-02__holdout__s0: final val acc 0.9499, 506.3 s
+[2026-10-31T08:32:22+00:00] start ghostnet-307dbd4a_lr1e-02__holdout__s0 (attempt 1, pid 47540, timeout 1800 s)
+[2026-10-31T08:37:13+00:00] done  ghostnet-ed05e519_lr1e-02__holdout__s0: final val acc 0.9488, 597.5 s
+[2026-10-31T08:37:13+00:00] start mobilenetv2-39d141df_lr1e-02__holdout__s0 (attempt 1, pid 50268, timeout 1620 s)
+[2026-10-31T08:41:13+00:00] done  ghostnet-307dbd4a_lr1e-02__holdout__s0: final val acc 0.9476, 521.5 s
+[2026-10-31T08:41:13+00:00] start mobilenetv2-02768f7c_lr1e-02__holdout__s0 (attempt 1, pid 58444, timeout 1620 s)
+[2026-10-31T08:47:55+00:00] done  mobilenetv2-39d141df_lr1e-02__holdout__s0: final val acc 0.9496, 632.9 s
+[2026-10-31T08:47:55+00:00] start mobilenetv2-20e8d9fe_lr1e-02__holdout__s0 (attempt 1, pid 55576, timeout 1620 s)
+[2026-10-31T08:49:43+00:00] done  mobilenetv2-02768f7c_lr1e-02__holdout__s0: final val acc 0.9449, 501.0 s
+[2026-10-31T08:49:43+00:00] start mobilenetv2-988e93f9_lr1e-02__holdout__s0 (attempt 1, pid 50476, timeout 1620 s)
+[2026-10-31T08:55:32+00:00] done  mobilenetv2-20e8d9fe_lr1e-02__holdout__s0: final val acc 0.9457, 447.1 s
+[2026-10-31T08:55:32+00:00] start mobilenetv2-586816c4_lr1e-02__holdout__s0 (attempt 1, pid 47736, timeout 1620 s)
+[2026-10-31T08:56:11+00:00] done  mobilenetv2-988e93f9_lr1e-02__holdout__s0: final val acc 0.9462, 379.2 s
+[2026-10-31T08:56:11+00:00] start mobilenetv2-fdd8a548_lr1e-02__holdout__s0 (attempt 1, pid 56648, timeout 1620 s)
+[2026-10-31T09:00:20+00:00] done  mobilenetv2-586816c4_lr1e-02__holdout__s0: final val acc 0.9421, 279.1 s
+[2026-10-31T09:00:20+00:00] start mobilenetv2-163a266c_lr1e-02__holdout__s0 (attempt 1, pid 46400, timeout 1620 s)
+[2026-10-31T09:05:20+00:00] done  mobilenetv2-fdd8a548_lr1e-02__holdout__s0: final val acc 0.946, 541.0 s
+[2026-10-31T09:05:20+00:00] start mobilenetv2-f1c9f5de_lr1e-02__holdout__s0 (attempt 1, pid 55680, timeout 1620 s)
+[2026-10-31T09:08:11+00:00] done  mobilenetv2-163a266c_lr1e-02__holdout__s0: final val acc 0.9491, 462.4 s
+[2026-10-31T09:08:11+00:00] start resnet-cf8fbdd7_lr1e-02__holdout__s0 (attempt 1, pid 37564, timeout 1080 s)
+[2026-10-31T09:11:32+00:00] done  mobilenetv2-f1c9f5de_lr1e-02__holdout__s0: final val acc 0.9473, 364.3 s
+[2026-10-31T09:11:32+00:00] start resnet-1c0fdee3_lr1e-02__holdout__s0 (attempt 1, pid 52136, timeout 1080 s)
+[2026-10-31T09:12:44+00:00] done  resnet-cf8fbdd7_lr1e-02__holdout__s0: final val acc 0.9373, 265.1 s
+[2026-10-31T09:12:44+00:00] start resnet-90809aab_lr1e-02__holdout__s0 (attempt 1, pid 45640, timeout 1080 s)
+[2026-10-31T09:14:20+00:00] done  resnet-1c0fdee3_lr1e-02__holdout__s0: final val acc 0.943, 160.9 s
+[2026-10-31T09:14:20+00:00] start resnet-65fac508_lr1e-02__holdout__s0 (attempt 1, pid 53240, timeout 1080 s)
+[2026-10-31T09:16:26+00:00] done  resnet-90809aab_lr1e-02__holdout__s0: final val acc 0.9394, 213.5 s
+[2026-10-31T09:16:26+00:00] start resnet-1eae3b00_lr1e-02__holdout__s0 (attempt 1, pid 62436, timeout 1080 s)
+[2026-10-31T09:18:05+00:00] done  resnet-65fac508_lr1e-02__holdout__s0: final val acc 0.9435, 217.5 s
+[2026-10-31T09:18:05+00:00] start resnet-99122fb7_lr1e-02__holdout__s0 (attempt 1, pid 27196, timeout 1080 s)
+[2026-10-31T09:19:38+00:00] done  resnet-1eae3b00_lr1e-02__holdout__s0: final val acc 0.9362, 184.8 s
+[2026-10-31T09:19:38+00:00] start resnet-16faf9c6_lr1e-02__holdout__s0 (attempt 1, pid 56448, timeout 1080 s)
+[2026-10-31T09:20:47+00:00] done  resnet-99122fb7_lr1e-02__holdout__s0: final val acc 0.9401, 154.4 s
+[2026-10-31T09:20:47+00:00] start resnet-1daecda8_lr1e-02__holdout__s0 (attempt 1, pid 55960, timeout 1080 s)
+[2026-10-31T09:23:02+00:00] done  resnet-16faf9c6_lr1e-02__holdout__s0: final val acc 0.9452, 195.0 s
+[2026-10-31T09:23:02+00:00] start shufflenetv2-57321d3b_lr1e-02__holdout__s0 (attempt 1, pid 54656, timeout 1980 s)
+[2026-10-31T09:24:11+00:00] done  resnet-1daecda8_lr1e-02__holdout__s0: final val acc 0.9418, 195.9 s
+[2026-10-31T09:24:11+00:00] start shufflenetv2-70335bdf_lr1e-02__holdout__s0 (attempt 1, pid 63328, timeout 1980 s)
+[2026-10-31T09:29:42+00:00] done  shufflenetv2-57321d3b_lr1e-02__holdout__s0: final val acc 0.9469, 390.3 s
+[2026-10-31T09:29:42+00:00] start shufflenetv2-9dad538a_lr1e-02__holdout__s0 (attempt 1, pid 61912, timeout 1980 s)
+[2026-10-31T09:30:45+00:00] done  shufflenetv2-70335bdf_lr1e-02__holdout__s0: final val acc 0.9452, 385.3 s
+[2026-10-31T09:30:45+00:00] start shufflenetv2-8aa27220_lr1e-02__holdout__s0 (attempt 1, pid 62688, timeout 1980 s)
+[2026-10-31T09:37:03+00:00] done  shufflenetv2-9dad538a_lr1e-02__holdout__s0: final val acc 0.9455, 431.3 s
+[2026-10-31T09:37:03+00:00] start shufflenetv2-85cbb957_lr1e-02__holdout__s0 (attempt 1, pid 46256, timeout 1980 s)
+[2026-10-31T09:37:24+00:00] done  shufflenetv2-8aa27220_lr1e-02__holdout__s0: final val acc 0.9473, 391.4 s
+[2026-10-31T09:37:24+00:00] start shufflenetv2-5dab986f_lr1e-02__holdout__s0 (attempt 1, pid 55744, timeout 1980 s)
+[2026-10-31T09:43:30+00:00] done  shufflenetv2-85cbb957_lr1e-02__holdout__s0: final val acc 0.9462, 379.9 s
+[2026-10-31T09:43:30+00:00] start shufflenetv2-a50755c7_lr1e-02__holdout__s0 (attempt 1, pid 62788, timeout 1980 s)
+[2026-10-31T09:43:54+00:00] done  shufflenetv2-5dab986f_lr1e-02__holdout__s0: final val acc 0.9481, 381.0 s
+[2026-10-31T09:43:54+00:00] start shufflenetv2-98e57de8_lr1e-02__holdout__s0 (attempt 1, pid 61908, timeout 1980 s)
+[2026-10-31T09:50:12+00:00] done  shufflenetv2-98e57de8_lr1e-02__holdout__s0: final val acc 0.9472, 371.5 s
+[2026-10-31T09:50:12+00:00] start simple_cnn-20895b43_lr1e-02__holdout__s0 (attempt 1, pid 55668, timeout 1080 s)
+[2026-10-31T09:50:18+00:00] done  shufflenetv2-a50755c7_lr1e-02__holdout__s0: final val acc 0.9433, 399.8 s
+[2026-10-31T09:50:18+00:00] start simple_cnn-0f4ef4eb_lr1e-02__holdout__s0 (attempt 1, pid 62020, timeout 1080 s)
+[2026-10-31T09:52:54+00:00] done  simple_cnn-20895b43_lr1e-02__holdout__s0: final val acc 0.9353, 154.6 s
+[2026-10-31T09:52:54+00:00] start simple_cnn-b18d4fa4_lr1e-02__holdout__s0 (attempt 1, pid 49076, timeout 1080 s)
+[2026-10-31T09:53:06+00:00] done  simple_cnn-0f4ef4eb_lr1e-02__holdout__s0: final val acc 0.9484, 159.8 s
+[2026-10-31T09:53:06+00:00] start simple_cnn-258e7e7c_lr1e-02__holdout__s0 (attempt 1, pid 62832, timeout 1080 s)
+[2026-10-31T09:55:27+00:00] done  simple_cnn-b18d4fa4_lr1e-02__holdout__s0: final val acc 0.934, 145.8 s
+[2026-10-31T09:55:27+00:00] start simple_cnn-7760ade3_lr1e-02__holdout__s0 (attempt 1, pid 51372, timeout 1080 s)
+[2026-10-31T09:55:45+00:00] done  simple_cnn-258e7e7c_lr1e-02__holdout__s0: final val acc 0.9386, 150.7 s
+[2026-10-31T09:55:45+00:00] start simple_cnn-4fcaa6ea_lr1e-02__holdout__s0 (attempt 1, pid 59684, timeout 1080 s)
+[2026-10-31T09:58:12+00:00] done  simple_cnn-7760ade3_lr1e-02__holdout__s0: final val acc 0.9461, 157.2 s
+[2026-10-31T09:58:13+00:00] start simple_cnn-23684f4d_lr1e-02__holdout__s0 (attempt 1, pid 62124, timeout 1080 s)
+[2026-10-31T09:58:19+00:00] done  simple_cnn-4fcaa6ea_lr1e-02__holdout__s0: final val acc 0.9333, 147.4 s
+[2026-10-31T09:58:19+00:00] start simple_cnn-b36e1231_lr1e-02__holdout__s0 (attempt 1, pid 58468, timeout 1080 s)
+[2026-10-31T10:00:52+00:00] done  simple_cnn-23684f4d_lr1e-02__holdout__s0: final val acc 0.9418, 152.7 s
+[2026-10-31T10:00:52+00:00] start vit-0937e15b_lr1e-02__holdout__s0 (attempt 1, pid 51836, timeout 3060 s)
+[2026-10-31T10:00:58+00:00] done  simple_cnn-b36e1231_lr1e-02__holdout__s0: final val acc 0.9362, 151.5 s
+[2026-10-31T10:00:58+00:00] start vit-3c531532_lr1e-02__holdout__s0 (attempt 1, pid 62784, timeout 3060 s)
+[2026-10-31T10:07:37+00:00] done  vit-0937e15b_lr1e-02__holdout__s0: final val acc 0.906, 396.8 s
+[2026-10-31T10:07:37+00:00] start vit-48893a99_lr1e-02__holdout__s0 (attempt 1, pid 62180, timeout 3060 s)
+[2026-10-31T10:11:52+00:00] done  vit-48893a99_lr1e-02__holdout__s0: final val acc 0.9145, 246.5 s
+[2026-10-31T10:11:52+00:00] start vit-dd8d7cd1_lr1e-02__holdout__s0 (attempt 1, pid 51444, timeout 3060 s)
+[2026-10-31T10:16:07+00:00] done  vit-3c531532_lr1e-02__holdout__s0: final val acc 0.915, 898.0 s
+[2026-10-31T10:16:07+00:00] start vit-1547eab2_lr1e-02__holdout__s0 (attempt 1, pid 60656, timeout 3060 s)
+[2026-10-31T10:16:43+00:00] done  vit-dd8d7cd1_lr1e-02__holdout__s0: final val acc 0.9085, 284.4 s
+[2026-10-31T10:16:43+00:00] start vit-a6d48df1_lr1e-02__holdout__s0 (attempt 1, pid 52028, timeout 3060 s)
+[2026-10-31T10:20:34+00:00] done  vit-1547eab2_lr1e-02__holdout__s0: final val acc 0.9136, 259.8 s
+[2026-10-31T10:20:34+00:00] start vit-e50d8668_lr1e-02__holdout__s0 (attempt 1, pid 58892, timeout 3060 s)
+[2026-10-31T10:23:16+00:00] done  vit-e50d8668_lr1e-02__holdout__s0: final val acc 0.9061, 153.4 s
+[2026-10-31T10:23:16+00:00] start vit-25fba3c6_lr1e-02__holdout__s0 (attempt 1, pid 60448, timeout 3060 s)
+[2026-10-31T10:25:07+00:00] done  vit-a6d48df1_lr1e-02__holdout__s0: final val acc 0.9181, 493.9 s
+[2026-10-31T10:36:20+00:00] done  vit-25fba3c6_lr1e-02__holdout__s0: final val acc 0.9129, 775.1 s
+[2026-10-31T10:36:20+00:00] stage search1: 38 runs planned, 0 already done, 0 failed before, 38 to run, parallel 2
+[2026-10-31T10:36:20+00:00] start convmixer-b5376b2c_lr1e-02__holdout__s0 (attempt 1, pid 57148, timeout 5040 s)
+[2026-10-31T10:36:20+00:00] start convmixer-f73c0ebd_lr1e-02__holdout__s0 (attempt 1, pid 60144, timeout 5040 s)
+[2026-10-31T10:43:44+00:00] done  convmixer-f73c0ebd_lr1e-02__holdout__s0: final val acc 0.9429, 435.8 s
+[2026-10-31T10:43:44+00:00] start convmixer-5efc432a_lr1e-02__holdout__s0 (attempt 1, pid 54756, timeout 5040 s)
+[2026-10-31T10:45:26+00:00] done  convmixer-b5376b2c_lr1e-02__holdout__s0: final val acc 0.9374, 536.6 s
+[2026-10-31T10:45:26+00:00] start convmixer-22f7e400_lr1e-02__holdout__s0 (attempt 1, pid 49804, timeout 5040 s)
+[2026-10-31T10:47:59+00:00] done  convmixer-5efc432a_lr1e-02__holdout__s0: final val acc 0.9397, 248.0 s
+[2026-10-31T10:47:59+00:00] start convmixer-f3077575_lr1e-02__holdout__s0 (attempt 1, pid 59824, timeout 5040 s)
+[2026-10-31T10:54:18+00:00] done  convmixer-f3077575_lr1e-02__holdout__s0: final val acc 0.9455, 370.5 s
+[2026-10-31T10:54:18+00:00] start convnext-17b01b6b_lr1e-02__holdout__s0 (attempt 1, pid 34592, timeout 1620 s)
+[2026-10-31T11:01:39+00:00] done  convnext-17b01b6b_lr1e-02__holdout__s0: final val acc 0.9343, 433.4 s
+[2026-10-31T11:01:39+00:00] start convnext-7ce17986_lr1e-02__holdout__s0 (attempt 1, pid 51184, timeout 1620 s)
+[2026-10-31T11:05:39+00:00] done  convmixer-22f7e400_lr1e-02__holdout__s0: final val acc 0.9439, 1203.6 s
+[2026-10-31T11:05:39+00:00] start convnext-07981de5_lr1e-02__holdout__s0 (attempt 1, pid 41368, timeout 1620 s)
+[2026-10-31T11:05:42+00:00] done  convnext-7ce17986_lr1e-02__holdout__s0: final val acc 0.9162, 235.3 s
+[2026-10-31T11:05:42+00:00] start convnext-5fc9a1a9_lr1e-02__holdout__s0 (attempt 1, pid 54484, timeout 1620 s)
+[2026-10-31T11:10:30+00:00] done  convnext-07981de5_lr1e-02__holdout__s0: final val acc 0.9177, 284.6 s
+[2026-10-31T11:10:30+00:00] start convnext-fbe98867_lr1e-02__holdout__s0 (attempt 1, pid 61036, timeout 1620 s)
+[2026-10-31T11:11:06+00:00] done  convnext-5fc9a1a9_lr1e-02__holdout__s0: final val acc 0.9377, 315.7 s
+[2026-10-31T11:11:06+00:00] start ghostnet-478915e3_lr1e-02__holdout__s0 (attempt 1, pid 62940, timeout 1800 s)
+[2026-10-31T11:16:09+00:00] done  convnext-fbe98867_lr1e-02__holdout__s0: final val acc 0.9325, 331.2 s
+[2026-10-31T11:16:09+00:00] start ghostnet-e2d8be36_lr1e-02__holdout__s0 (attempt 1, pid 45564, timeout 1800 s)
+[2026-10-31T11:21:12+00:00] done  ghostnet-478915e3_lr1e-02__holdout__s0: final val acc 0.9485, 597.2 s
+[2026-10-31T11:21:12+00:00] start ghostnet-8645197f_lr1e-02__holdout__s0 (attempt 1, pid 59356, timeout 1800 s)
+[2026-10-31T11:25:42+00:00] done  ghostnet-e2d8be36_lr1e-02__holdout__s0: final val acc 0.9467, 565.8 s
+[2026-10-31T11:25:43+00:00] start ghostnet-7c4a0405_lr1e-02__holdout__s0 (attempt 1, pid 50952, timeout 1800 s)
+[2026-10-31T11:28:19+00:00] done  ghostnet-8645197f_lr1e-02__holdout__s0: final val acc 0.9466, 417.4 s
+[2026-10-31T11:28:19+00:00] start ghostnet-0bb835e4_lr1e-02__holdout__s0 (attempt 1, pid 60280, timeout 1800 s)
+[2026-10-31T11:33:04+00:00] done  ghostnet-7c4a0405_lr1e-02__holdout__s0: final val acc 0.948, 431.8 s
+[2026-10-31T11:33:04+00:00] start mobilenetv2-42494c2d_lr1e-02__holdout__s0 (attempt 1, pid 48632, timeout 1620 s)
+[2026-10-31T11:38:04+00:00] done  ghostnet-0bb835e4_lr1e-02__holdout__s0: final val acc 0.9496, 577.0 s
+[2026-10-31T11:38:04+00:00] start mobilenetv2-f9e1c24b_lr1e-02__holdout__s0 (attempt 1, pid 56412, timeout 1620 s)
+[2026-10-31T11:46:10+00:00] done  mobilenetv2-42494c2d_lr1e-02__holdout__s0: final val acc 0.9481, 776.1 s
+[2026-10-31T11:46:10+00:00] start mobilenetv2-e64e8ae1_lr1e-02__holdout__s0 (attempt 1, pid 59856, timeout 1620 s)
+[2026-10-31T11:49:13+00:00] done  mobilenetv2-f9e1c24b_lr1e-02__holdout__s0: final val acc 0.9492, 661.2 s
+[2026-10-31T11:49:13+00:00] start mobilenetv2-107aaebf_lr1e-02__holdout__s0 (attempt 1, pid 55576, timeout 1620 s)
+[2026-10-31T11:51:49+00:00] done  mobilenetv2-e64e8ae1_lr1e-02__holdout__s0: final val acc 0.9458, 330.6 s
+[2026-10-31T11:51:49+00:00] start mobilenetv2-b329154c_lr1e-02__holdout__s0 (attempt 1, pid 47508, timeout 1620 s)
+[2026-10-31T11:57:46+00:00] done  mobilenetv2-107aaebf_lr1e-02__holdout__s0: final val acc 0.949, 505.7 s
+[2026-10-31T11:57:47+00:00] start resnet-73bf889b_lr1e-02__holdout__s0 (attempt 1, pid 52088, timeout 1080 s)
+[2026-10-31T12:01:17+00:00] done  mobilenetv2-b329154c_lr1e-02__holdout__s0: final val acc 0.9493, 557.6 s
+[2026-10-31T12:01:17+00:00] start resnet-22ca8ecc_lr1e-02__holdout__s0 (attempt 1, pid 50560, timeout 1080 s)
+[2026-10-31T12:02:32+00:00] done  resnet-73bf889b_lr1e-02__holdout__s0: final val acc 0.9408, 276.9 s
+[2026-10-31T12:02:32+00:00] start resnet-e4e147f4_lr1e-02__holdout__s0 (attempt 1, pid 46356, timeout 1080 s)
+[2026-10-31T12:04:59+00:00] done  resnet-22ca8ecc_lr1e-02__holdout__s0: final val acc 0.9443, 214.2 s
+[2026-10-31T12:04:59+00:00] start resnet-5501b419_lr1e-02__holdout__s0 (attempt 1, pid 63164, timeout 1080 s)
+[2026-10-31T12:06:05+00:00] done  resnet-e4e147f4_lr1e-02__holdout__s0: final val acc 0.943, 204.8 s
+[2026-10-31T12:06:05+00:00] start resnet-aeaa4973_lr1e-02__holdout__s0 (attempt 1, pid 54136, timeout 1080 s)
+[2026-10-31T12:07:44+00:00] done  resnet-5501b419_lr1e-02__holdout__s0: final val acc 0.9406, 157.7 s
+[2026-10-31T12:07:44+00:00] start shufflenetv2-e36f6aa3_lr1e-02__holdout__s0 (attempt 1, pid 41644, timeout 1980 s)
+[2026-10-31T12:09:53+00:00] done  resnet-aeaa4973_lr1e-02__holdout__s0: final val acc 0.9422, 221.4 s
+[2026-10-31T12:09:53+00:00] start shufflenetv2-fd456eb0_lr1e-02__holdout__s0 (attempt 1, pid 62784, timeout 1980 s)
+[2026-10-31T12:14:50+00:00] done  shufflenetv2-e36f6aa3_lr1e-02__holdout__s0: final val acc 0.9464, 417.8 s
+[2026-10-31T12:14:50+00:00] start shufflenetv2-51eb0c0c_lr1e-02__holdout__s0 (attempt 1, pid 42444, timeout 1980 s)
+[2026-10-31T12:20:11+00:00] done  shufflenetv2-fd456eb0_lr1e-02__holdout__s0: final val acc 0.9475, 609.8 s
+[2026-10-31T12:20:11+00:00] start shufflenetv2-200fba54_lr1e-02__holdout__s0 (attempt 1, pid 53932, timeout 1980 s)
+[2026-10-31T12:24:20+00:00] done  shufflenetv2-51eb0c0c_lr1e-02__holdout__s0: final val acc 0.9468, 561.8 s
+[2026-10-31T12:24:20+00:00] start shufflenetv2-2f79aa8d_lr1e-02__holdout__s0 (attempt 1, pid 49176, timeout 1980 s)
+[2026-10-31T12:26:08+00:00] done  shufflenetv2-200fba54_lr1e-02__holdout__s0: final val acc 0.9484, 348.5 s
+[2026-10-31T12:26:08+00:00] start simple_cnn-e0986722_lr1e-02__holdout__s0 (attempt 1, pid 62760, timeout 1080 s)
+[2026-10-31T12:29:02+00:00] done  simple_cnn-e0986722_lr1e-02__holdout__s0: final val acc 0.9433, 165.3 s
+[2026-10-31T12:29:02+00:00] start simple_cnn-d63464da_lr1e-02__holdout__s0 (attempt 1, pid 49164, timeout 1080 s)
+[2026-10-31T12:29:09+00:00] done  shufflenetv2-2f79aa8d_lr1e-02__holdout__s0: final val acc 0.948, 281.6 s
+[2026-10-31T12:29:09+00:00] start simple_cnn-c2d2f619_lr1e-02__holdout__s0 (attempt 1, pid 53964, timeout 1080 s)
+[2026-10-31T12:31:48+00:00] done  simple_cnn-d63464da_lr1e-02__holdout__s0: final val acc 0.9432, 156.8 s
+[2026-10-31T12:31:48+00:00] start vit-adcc0c88_lr1e-02__holdout__s0 (attempt 1, pid 52888, timeout 3060 s)
+[2026-10-31T12:31:54+00:00] done  simple_cnn-c2d2f619_lr1e-02__holdout__s0: final val acc 0.9403, 158.1 s
+[2026-10-31T12:31:54+00:00] start vit-ceb79c34_lr1e-02__holdout__s0 (attempt 1, pid 62968, timeout 3060 s)
+[2026-10-31T12:34:42+00:00] done  vit-ceb79c34_lr1e-02__holdout__s0: final val acc 0.9174, 161.9 s
+[2026-10-31T12:34:42+00:00] start vit-04fef038_lr1e-02__holdout__s0 (attempt 1, pid 60172, timeout 3060 s)
+[2026-10-31T12:37:36+00:00] done  vit-04fef038_lr1e-02__holdout__s0: final val acc 0.9159, 165.2 s
+[2026-10-31T12:37:36+00:00] start vit-e8dc7411_lr1e-02__holdout__s0 (attempt 1, pid 53780, timeout 3060 s)
+[2026-10-31T12:53:27+00:00] done  vit-adcc0c88_lr1e-02__holdout__s0: final val acc 0.904, 1288.8 s
+[2026-10-31T12:53:27+00:00] start vit-e9fd4104_lr1e-02__holdout__s0 (attempt 1, pid 60564, timeout 3060 s)
+[2026-10-31T12:54:30+00:00] done  vit-e8dc7411_lr1e-02__holdout__s0: final val acc 0.9146, 1005.6 s
+[2026-10-31T13:00:36+00:00] done  vit-e9fd4104_lr1e-02__holdout__s0: final val acc 0.9109, 420.3 s
+[2026-10-31T13:00:37+00:00] stage search2: 35 runs planned, 0 already done, 0 failed before, 35 to run, parallel 2
+[2026-10-31T13:00:37+00:00] start convmixer-abe08391_lr1e-02__holdout__s0 (attempt 1, pid 47124, timeout 5040 s)
+[2026-10-31T13:00:37+00:00] start convmixer-0bc00608_lr1e-02__holdout__s0 (attempt 1, pid 48444, timeout 5040 s)
+[2026-10-31T13:06:37+00:00] done  convmixer-abe08391_lr1e-02__holdout__s0: final val acc 0.9413, 353.3 s
+[2026-10-31T13:06:37+00:00] start convmixer-3804751d_lr1e-02__holdout__s0 (attempt 1, pid 49520, timeout 5040 s)
+[2026-10-31T13:13:34+00:00] done  convmixer-3804751d_lr1e-02__holdout__s0: final val acc 0.9427, 409.8 s
+[2026-10-31T13:13:34+00:00] start convmixer-7c005dbd_lr1e-02__holdout__s0 (attempt 1, pid 57168, timeout 5040 s)
+[2026-10-31T13:18:55+00:00] done  convmixer-7c005dbd_lr1e-02__holdout__s0: final val acc 0.9421, 313.8 s
+[2026-10-31T13:18:55+00:00] start convmixer-15231fd5_lr1e-02__holdout__s0 (attempt 1, pid 50960, timeout 5040 s)
+[2026-10-31T13:23:52+00:00] done  convmixer-0bc00608_lr1e-02__holdout__s0: final val acc 0.9472, 1383.8 s
+[2026-10-31T13:23:52+00:00] start convnext-f05d6ea4_lr1e-02__holdout__s0 (attempt 1, pid 58292, timeout 1620 s)
+[2026-10-31T13:24:09+00:00] orchestrator started (pid 57304), plan stage3_arch
+[2026-10-31T13:24:09+00:00] stage lr_check: 48 runs planned, 48 already done, 0 failed before, 0 to run, parallel 1
+[2026-10-31T13:24:09+00:00] lr check simple_cnn: 0.001 0.9401, 0.003 0.9411, 0.01 0.9425 -> 0.01
+[2026-10-31T13:24:09+00:00] lr check resnet: 0.001 0.9320, 0.003 0.9422, 0.01 0.9437 -> 0.01
+[2026-10-31T13:24:09+00:00] lr check mobilenetv2: 0.001 0.9394, 0.003 0.9431, 0.01 0.9432 -> 0.01
+[2026-10-31T13:24:09+00:00] lr check ghostnet: 0.001 0.9406, 0.003 0.9480, 0.01 0.9487 -> 0.01
+[2026-10-31T13:24:09+00:00] lr check shufflenetv2: 0.001 0.9390, 0.003 0.9468, 0.01 0.9476 -> 0.01
+[2026-10-31T13:24:09+00:00] lr check convnext: 0.001 0.9183, 0.003 0.9316, 0.01 0.9353 -> 0.01
+[2026-10-31T13:24:09+00:00] lr check convmixer: 0.001 0.9316, 0.003 0.9381, 0.01 0.9407 -> 0.01
+[2026-10-31T13:24:09+00:00] lr check vit: 0.001 0.9033, 0.003 0.9159, 0.01 0.9183 -> 0.01
+[2026-10-31T13:24:09+00:00] stage search0: 64 runs planned, 64 already done, 0 failed before, 0 to run, parallel 1
+[2026-10-31T13:24:09+00:00] stage search1: 38 runs planned, 38 already done, 0 failed before, 0 to run, parallel 1
+[2026-10-31T13:24:09+00:00] convmixer-15231fd5_lr1e-02__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-10-31T13:24:09+00:00] stage search2: 35 runs planned, 4 already done, 0 failed before, 31 to run, parallel 1
+[2026-10-31T13:24:09+00:00] start convmixer-15231fd5_lr1e-02__holdout__s0 (attempt 2, pid 55760, timeout 5040 s)
+[2026-10-31T13:29:18+00:00] done  convmixer-15231fd5_lr1e-02__holdout__s0: final val acc 0.9404, 300.6 s
+[2026-10-31T13:29:18+00:00] start convnext-f05d6ea4_lr1e-02__holdout__s0 (attempt 1, pid 22096, timeout 1620 s)
+[2026-10-31T13:33:15+00:00] done  convnext-f05d6ea4_lr1e-02__holdout__s0: final val acc 0.9285, 228.2 s
+[2026-10-31T13:33:15+00:00] start convnext-4af59c3c_lr1e-02__holdout__s0 (attempt 1, pid 58840, timeout 1620 s)
+[2026-10-31T13:36:49+00:00] done  convnext-4af59c3c_lr1e-02__holdout__s0: final val acc 0.9222, 206.0 s
+[2026-10-31T13:36:49+00:00] start convnext-193266bb_lr1e-02__holdout__s0 (attempt 1, pid 54372, timeout 1620 s)
+[2026-10-31T13:39:58+00:00] done  convnext-193266bb_lr1e-02__holdout__s0: final val acc 0.9369, 180.9 s
+[2026-10-31T13:39:58+00:00] start convnext-dc12882e_lr1e-02__holdout__s0 (attempt 1, pid 55484, timeout 1620 s)
+[2026-10-31T13:43:46+00:00] done  convnext-dc12882e_lr1e-02__holdout__s0: final val acc 0.9327, 221.7 s
+[2026-10-31T13:43:46+00:00] start convnext-f284c37f_lr1e-02__holdout__s0 (attempt 1, pid 56440, timeout 1620 s)
+[2026-10-31T13:44:17+00:00] orchestrator started (pid 63032), plan stage3_arch
+[2026-10-31T13:44:17+00:00] stage lr_check: 48 runs planned, 48 already done, 0 failed before, 0 to run, parallel 2
+[2026-10-31T13:44:18+00:00] lr check simple_cnn: 0.001 0.9401, 0.003 0.9411, 0.01 0.9425 -> 0.01
+[2026-10-31T13:44:18+00:00] lr check resnet: 0.001 0.9320, 0.003 0.9422, 0.01 0.9437 -> 0.01
+[2026-10-31T13:44:18+00:00] lr check mobilenetv2: 0.001 0.9394, 0.003 0.9431, 0.01 0.9432 -> 0.01
+[2026-10-31T13:44:18+00:00] lr check ghostnet: 0.001 0.9406, 0.003 0.9480, 0.01 0.9487 -> 0.01
+[2026-10-31T13:44:18+00:00] lr check shufflenetv2: 0.001 0.9390, 0.003 0.9468, 0.01 0.9476 -> 0.01
+[2026-10-31T13:44:18+00:00] lr check convnext: 0.001 0.9183, 0.003 0.9316, 0.01 0.9353 -> 0.01
+[2026-10-31T13:44:18+00:00] lr check convmixer: 0.001 0.9316, 0.003 0.9381, 0.01 0.9407 -> 0.01
+[2026-10-31T13:44:18+00:00] lr check vit: 0.001 0.9033, 0.003 0.9159, 0.01 0.9183 -> 0.01
+[2026-10-31T13:44:18+00:00] stage search0: 64 runs planned, 64 already done, 0 failed before, 0 to run, parallel 2
+[2026-10-31T13:44:18+00:00] stage search1: 38 runs planned, 38 already done, 0 failed before, 0 to run, parallel 2
+[2026-10-31T13:44:18+00:00] convnext-f284c37f_lr1e-02__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-10-31T13:44:18+00:00] stage search2: 35 runs planned, 9 already done, 0 failed before, 26 to run, parallel 2
+[2026-10-31T13:44:18+00:00] start convnext-f284c37f_lr1e-02__holdout__s0 (attempt 2, pid 55284, timeout 1620 s)
+[2026-10-31T13:44:18+00:00] start ghostnet-86e96e22_lr1e-02__holdout__s0 (attempt 1, pid 63244, timeout 1800 s)
+[2026-10-31T13:50:03+00:00] done  convnext-f284c37f_lr1e-02__holdout__s0: final val acc 0.9359, 334.8 s
+[2026-10-31T13:50:03+00:00] start ghostnet-100dfceb_lr1e-02__holdout__s0 (attempt 1, pid 59352, timeout 1800 s)
+[2026-10-31T13:55:18+00:00] done  ghostnet-86e96e22_lr1e-02__holdout__s0: final val acc 0.9478, 650.6 s
+[2026-10-31T13:55:18+00:00] start ghostnet-eeff89d0_lr1e-02__holdout__s0 (attempt 1, pid 47040, timeout 1800 s)
+[2026-10-31T14:05:04+00:00] done  ghostnet-100dfceb_lr1e-02__holdout__s0: final val acc 0.9481, 891.5 s
+[2026-10-31T14:05:04+00:00] done  ghostnet-eeff89d0_lr1e-02__holdout__s0: final val acc 0.9441, 575.4 s
+[2026-10-31T14:05:04+00:00] start ghostnet-be7cfa52_lr1e-02__holdout__s0 (attempt 1, pid 43256, timeout 1800 s)
+[2026-10-31T14:05:04+00:00] start ghostnet-a2bb9a21_lr1e-02__holdout__s0 (attempt 1, pid 55916, timeout 1800 s)
+[2026-10-31T14:13:46+00:00] done  ghostnet-a2bb9a21_lr1e-02__holdout__s0: final val acc 0.9437, 512.2 s
+[2026-10-31T14:13:46+00:00] start mobilenetv2-69b65030_lr1e-02__holdout__s0 (attempt 1, pid 49720, timeout 1620 s)
+[2026-10-31T14:15:40+00:00] done  ghostnet-be7cfa52_lr1e-02__holdout__s0: final val acc 0.9466, 625.1 s
+[2026-10-31T14:15:40+00:00] start mobilenetv2-78b0bb52_lr1e-02__holdout__s0 (attempt 1, pid 52720, timeout 1620 s)
+[2026-10-31T14:25:01+00:00] done  mobilenetv2-69b65030_lr1e-02__holdout__s0: final val acc 0.9464, 665.8 s
+[2026-10-31T14:25:01+00:00] start mobilenetv2-0ed41cb4_lr1e-02__holdout__s0 (attempt 1, pid 13224, timeout 1620 s)
+[2026-10-31T14:25:22+00:00] done  mobilenetv2-78b0bb52_lr1e-02__holdout__s0: final val acc 0.9513, 574.4 s
+[2026-10-31T14:25:22+00:00] start mobilenetv2-03bf1629_lr1e-02__holdout__s0 (attempt 1, pid 62024, timeout 1620 s)
+[2026-10-31T14:30:28+00:00] done  mobilenetv2-0ed41cb4_lr1e-02__holdout__s0: final val acc 0.9434, 318.1 s
+[2026-10-31T14:30:28+00:00] start mobilenetv2-2a3398ca_lr1e-02__holdout__s0 (attempt 1, pid 48500, timeout 1620 s)
+[2026-10-31T14:34:37+00:00] done  mobilenetv2-03bf1629_lr1e-02__holdout__s0: final val acc 0.949, 547.1 s
+[2026-10-31T14:34:37+00:00] start resnet-076622dd_lr1e-02__holdout__s0 (attempt 1, pid 50100, timeout 1080 s)
+[2026-10-31T14:39:29+00:00] done  resnet-076622dd_lr1e-02__holdout__s0: final val acc 0.9452, 282.1 s
+[2026-10-31T14:39:29+00:00] start resnet-480327c3_lr1e-02__holdout__s0 (attempt 1, pid 42644, timeout 1080 s)
+[2026-10-31T14:41:29+00:00] done  mobilenetv2-2a3398ca_lr1e-02__holdout__s0: final val acc 0.9469, 650.6 s
+[2026-10-31T14:41:29+00:00] start resnet-f7647fd0_lr1e-02__holdout__s0 (attempt 1, pid 58812, timeout 1080 s)
+[2026-10-31T14:43:41+00:00] done  resnet-480327c3_lr1e-02__holdout__s0: final val acc 0.9454, 242.6 s
+[2026-10-31T14:43:41+00:00] start resnet-321ae4e9_lr1e-02__holdout__s0 (attempt 1, pid 34408, timeout 1080 s)
+[2026-10-31T14:44:56+00:00] done  resnet-f7647fd0_lr1e-02__holdout__s0: final val acc 0.9441, 200.5 s
+[2026-10-31T14:44:56+00:00] start resnet-271b41d0_lr1e-02__holdout__s0 (attempt 1, pid 58304, timeout 1080 s)
+[2026-10-31T14:47:53+00:00] done  resnet-271b41d0_lr1e-02__holdout__s0: final val acc 0.9425, 168.1 s
+[2026-10-31T14:47:53+00:00] start shufflenetv2-93a61011_lr1e-02__holdout__s0 (attempt 1, pid 43800, timeout 1980 s)
+[2026-10-31T14:48:02+00:00] done  resnet-321ae4e9_lr1e-02__holdout__s0: final val acc 0.9447, 254.2 s
+[2026-10-31T14:48:02+00:00] start shufflenetv2-e048121b_lr1e-02__holdout__s0 (attempt 1, pid 58168, timeout 1980 s)
+[2026-10-31T14:54:32+00:00] done  shufflenetv2-93a61011_lr1e-02__holdout__s0: final val acc 0.9475, 390.6 s
+[2026-10-31T14:54:32+00:00] start shufflenetv2-ad63b6ae_lr1e-02__holdout__s0 (attempt 1, pid 42344, timeout 1980 s)
+[2026-10-31T14:54:35+00:00] done  shufflenetv2-e048121b_lr1e-02__holdout__s0: final val acc 0.946, 385.8 s
+[2026-10-31T14:54:35+00:00] start shufflenetv2-687677c5_lr1e-02__holdout__s0 (attempt 1, pid 49272, timeout 1980 s)
+[2026-10-31T15:00:05+00:00] done  shufflenetv2-ad63b6ae_lr1e-02__holdout__s0: final val acc 0.9454, 326.0 s
+[2026-10-31T15:00:05+00:00] start shufflenetv2-220826ef_lr1e-02__holdout__s0 (attempt 1, pid 59684, timeout 1980 s)
+[2026-10-31T15:02:20+00:00] done  shufflenetv2-687677c5_lr1e-02__holdout__s0: final val acc 0.9492, 457.6 s
+[2026-10-31T15:02:20+00:00] start vit-eb6da50b_lr1e-02__holdout__s0 (attempt 1, pid 55880, timeout 3060 s)
+[2026-10-31T15:05:23+00:00] done  shufflenetv2-220826ef_lr1e-02__holdout__s0: final val acc 0.945, 311.3 s
+[2026-10-31T15:05:23+00:00] start vit-b1b64edf_lr1e-02__holdout__s0 (attempt 1, pid 56800, timeout 3060 s)
+[2026-10-31T15:10:15+00:00] done  vit-b1b64edf_lr1e-02__holdout__s0: final val acc 0.9062, 284.0 s
+[2026-10-31T15:10:15+00:00] start vit-e9e787a7_lr1e-02__holdout__s0 (attempt 1, pid 59356, timeout 3060 s)
+[2026-10-31T15:16:12+00:00] done  vit-eb6da50b_lr1e-02__holdout__s0: final val acc 0.9137, 819.9 s
+[2026-10-31T15:16:12+00:00] start vit-d5b97fd5_lr1e-02__holdout__s0 (attempt 1, pid 48644, timeout 3060 s)
+[2026-10-31T15:28:27+00:00] done  vit-e9e787a7_lr1e-02__holdout__s0: final val acc 0.92, 1082.6 s
+[2026-10-31T15:28:27+00:00] done  vit-d5b97fd5_lr1e-02__holdout__s0: final val acc 0.9054, 725.8 s
+[2026-10-31T15:28:27+00:00] start vit-95c2982f_lr1e-02__holdout__s0 (attempt 1, pid 46260, timeout 3060 s)
+[2026-10-31T15:35:09+00:00] done  vit-95c2982f_lr1e-02__holdout__s0: final val acc 0.9115, 392.6 s
+[2026-10-31T15:35:10+00:00] stage search3: 35 runs planned, 0 already done, 0 failed before, 35 to run, parallel 2
+[2026-10-31T15:35:10+00:00] start convmixer-1e902be7_lr1e-02__holdout__s0 (attempt 1, pid 44196, timeout 5040 s)
+[2026-10-31T15:35:10+00:00] start convmixer-0e62ab85_lr1e-02__holdout__s0 (attempt 1, pid 47996, timeout 5040 s)
+[2026-10-31T16:02:35+00:00] done  convmixer-1e902be7_lr1e-02__holdout__s0: final val acc 0.9442, 1634.3 s
+[2026-10-31T16:02:35+00:00] start convmixer-f3c97f01_lr1e-02__holdout__s0 (attempt 1, pid 1676, timeout 5040 s)
+[2026-10-31T16:07:02+00:00] done  convmixer-0e62ab85_lr1e-02__holdout__s0: final val acc 0.9461, 1899.0 s
+[2026-10-31T16:07:02+00:00] start convmixer-049563e0_lr1e-02__holdout__s0 (attempt 1, pid 60436, timeout 5040 s)
+[2026-10-31T16:28:44+00:00] done  convmixer-049563e0_lr1e-02__holdout__s0: final val acc 0.9449, 1292.4 s
+[2026-10-31T16:28:44+00:00] start convmixer-6195b056_lr1e-02__holdout__s0 (attempt 1, pid 57400, timeout 5040 s)
+[2026-10-31T16:38:15+00:00] done  convmixer-f3c97f01_lr1e-02__holdout__s0: final val acc 0.943, 2128.9 s
+[2026-10-31T16:38:15+00:00] start convnext-58d3e068_lr1e-02__holdout__s0 (attempt 1, pid 41372, timeout 1620 s)
+[2026-10-31T16:44:06+00:00] done  convnext-58d3e068_lr1e-02__holdout__s0: final val acc 0.9319, 342.3 s
+[2026-10-31T16:44:06+00:00] start convnext-862c9649_lr1e-02__holdout__s0 (attempt 1, pid 60012, timeout 1620 s)
+[2026-10-31T16:52:36+00:00] done  convnext-862c9649_lr1e-02__holdout__s0: final val acc 0.9332, 501.2 s
+[2026-10-31T16:52:36+00:00] start convnext-7ba08dc9_lr1e-02__holdout__s0 (attempt 1, pid 57404, timeout 1620 s)
+[2026-10-31T16:53:12+00:00] done  convmixer-6195b056_lr1e-02__holdout__s0: final val acc 0.9457, 1456.7 s
+[2026-10-31T16:53:12+00:00] start convnext-12b92c9f_lr1e-02__holdout__s0 (attempt 1, pid 46760, timeout 1620 s)
+[2026-10-31T16:56:30+00:00] done  convnext-7ba08dc9_lr1e-02__holdout__s0: final val acc 0.9361, 226.9 s
+[2026-10-31T16:56:30+00:00] start convnext-db6a2455_lr1e-02__holdout__s0 (attempt 1, pid 59592, timeout 1620 s)
+[2026-10-31T16:57:36+00:00] done  convnext-12b92c9f_lr1e-02__holdout__s0: final val acc 0.9131, 257.9 s
+[2026-10-31T16:57:36+00:00] start ghostnet-6dc82411_lr1e-02__holdout__s0 (attempt 1, pid 44184, timeout 1800 s)
+[2026-10-31T17:03:57+00:00] done  convnext-db6a2455_lr1e-02__holdout__s0: final val acc 0.9342, 436.5 s
+[2026-10-31T17:03:57+00:00] start ghostnet-7ffe57a0_lr1e-02__holdout__s0 (attempt 1, pid 43164, timeout 1800 s)
+[2026-10-31T17:08:52+00:00] done  ghostnet-6dc82411_lr1e-02__holdout__s0: final val acc 0.9475, 666.4 s
+[2026-10-31T17:08:52+00:00] start ghostnet-b73d2c48_lr1e-02__holdout__s0 (attempt 1, pid 43672, timeout 1800 s)
+[2026-10-31T17:14:19+00:00] done  ghostnet-7ffe57a0_lr1e-02__holdout__s0: final val acc 0.9469, 611.1 s
+[2026-10-31T17:14:19+00:00] start ghostnet-d0e99d6a_lr1e-02__holdout__s0 (attempt 1, pid 51120, timeout 1800 s)
+[2026-10-31T17:18:22+00:00] done  ghostnet-b73d2c48_lr1e-02__holdout__s0: final val acc 0.9467, 560.4 s
+[2026-10-31T17:18:22+00:00] start ghostnet-65fe743d_lr1e-02__holdout__s0 (attempt 1, pid 44216, timeout 1800 s)
+[2026-10-31T17:22:01+00:00] done  ghostnet-d0e99d6a_lr1e-02__holdout__s0: final val acc 0.9471, 452.9 s
+[2026-10-31T17:22:01+00:00] start mobilenetv2-18b54cb4_lr1e-02__holdout__s0 (attempt 1, pid 63076, timeout 1620 s)
+[2026-10-31T17:27:22+00:00] done  ghostnet-65fe743d_lr1e-02__holdout__s0: final val acc 0.9446, 530.6 s
+[2026-10-31T17:27:22+00:00] start mobilenetv2-84ce7c6f_lr1e-02__holdout__s0 (attempt 1, pid 48300, timeout 1620 s)
+[2026-10-31T17:28:52+00:00] done  mobilenetv2-18b54cb4_lr1e-02__holdout__s0: final val acc 0.9459, 401.8 s
+[2026-10-31T17:28:52+00:00] start mobilenetv2-f376c885_lr1e-02__holdout__s0 (attempt 1, pid 57240, timeout 1620 s)
+[2026-10-31T17:33:04+00:00] done  mobilenetv2-84ce7c6f_lr1e-02__holdout__s0: final val acc 0.9447, 333.2 s
+[2026-10-31T17:33:04+00:00] start mobilenetv2-de9ce350_lr1e-02__holdout__s0 (attempt 1, pid 61088, timeout 1620 s)
+[2026-10-31T17:36:04+00:00] done  mobilenetv2-f376c885_lr1e-02__holdout__s0: final val acc 0.9459, 424.1 s
+[2026-10-31T17:36:04+00:00] start mobilenetv2-766d4f35_lr1e-02__holdout__s0 (attempt 1, pid 44380, timeout 1620 s)
+[2026-10-31T17:40:35+00:00] done  mobilenetv2-de9ce350_lr1e-02__holdout__s0: final val acc 0.9484, 442.0 s
+[2026-10-31T17:40:35+00:00] start resnet-676fea5d_lr1e-02__holdout__s0 (attempt 1, pid 47872, timeout 1080 s)
+[2026-10-31T17:44:23+00:00] done  mobilenetv2-766d4f35_lr1e-02__holdout__s0: final val acc 0.9483, 491.3 s
+[2026-10-31T17:44:23+00:00] start resnet-d78c30a9_lr1e-02__holdout__s0 (attempt 1, pid 47140, timeout 1080 s)
+[2026-10-31T17:44:35+00:00] done  resnet-676fea5d_lr1e-02__holdout__s0: final val acc 0.942, 233.3 s
+[2026-10-31T17:44:35+00:00] start resnet-3aa700a5_lr1e-02__holdout__s0 (attempt 1, pid 49524, timeout 1080 s)
+[2026-10-31T17:47:32+00:00] done  resnet-3aa700a5_lr1e-02__holdout__s0: final val acc 0.9444, 170.2 s
+[2026-10-31T17:47:32+00:00] start resnet-c6de3157_lr1e-02__holdout__s0 (attempt 1, pid 50380, timeout 1080 s)
+[2026-10-31T17:47:59+00:00] done  resnet-d78c30a9_lr1e-02__holdout__s0: final val acc 0.9401, 207.5 s
+[2026-10-31T17:47:59+00:00] start resnet-4c1769e9_lr1e-02__holdout__s0 (attempt 1, pid 51144, timeout 1080 s)
+[2026-10-31T17:51:35+00:00] done  resnet-c6de3157_lr1e-02__holdout__s0: final val acc 0.9443, 234.7 s
+[2026-10-31T17:51:35+00:00] start shufflenetv2-8935c10e_lr1e-02__holdout__s0 (attempt 1, pid 57560, timeout 1980 s)
+[2026-10-31T17:51:44+00:00] done  resnet-4c1769e9_lr1e-02__holdout__s0: final val acc 0.9433, 217.9 s
+[2026-10-31T17:51:44+00:00] start shufflenetv2-0c3f9971_lr1e-02__holdout__s0 (attempt 1, pid 47272, timeout 1980 s)
+[2026-10-31T18:00:14+00:00] done  shufflenetv2-0c3f9971_lr1e-02__holdout__s0: final val acc 0.9472, 500.3 s
+[2026-10-31T18:00:14+00:00] start shufflenetv2-532b267a_lr1e-02__holdout__s0 (attempt 1, pid 42344, timeout 1980 s)
+[2026-10-31T18:00:56+00:00] done  shufflenetv2-8935c10e_lr1e-02__holdout__s0: final val acc 0.9493, 553.1 s
+[2026-10-31T18:00:56+00:00] start shufflenetv2-b6fae1b3_lr1e-02__holdout__s0 (attempt 1, pid 45320, timeout 1980 s)
+[2026-10-31T18:08:11+00:00] done  shufflenetv2-532b267a_lr1e-02__holdout__s0: final val acc 0.9469, 469.7 s
+[2026-10-31T18:08:11+00:00] start shufflenetv2-911be202_lr1e-02__holdout__s0 (attempt 1, pid 60368, timeout 1980 s)
+[2026-10-31T18:10:17+00:00] done  shufflenetv2-b6fae1b3_lr1e-02__holdout__s0: final val acc 0.9483, 551.8 s
+[2026-10-31T18:10:17+00:00] start vit-0c8c8828_lr1e-02__holdout__s0 (attempt 1, pid 50716, timeout 3060 s)
+[2026-10-31T18:19:06+00:00] done  shufflenetv2-911be202_lr1e-02__holdout__s0: final val acc 0.9463, 644.6 s
+[2026-10-31T18:19:06+00:00] start vit-a1d93d52_lr1e-02__holdout__s0 (attempt 1, pid 5852, timeout 3060 s)
+[2026-10-31T18:24:03+00:00] done  vit-a1d93d52_lr1e-02__holdout__s0: final val acc 0.9189, 289.1 s
+[2026-10-31T18:24:03+00:00] start vit-d2ca35b4_lr1e-02__holdout__s0 (attempt 1, pid 43956, timeout 3060 s)
+[2026-10-31T18:25:48+00:00] done  vit-0c8c8828_lr1e-02__holdout__s0: final val acc 0.9205, 917.9 s
+[2026-10-31T18:25:48+00:00] start vit-f0d5fc3d_lr1e-02__holdout__s0 (attempt 1, pid 62472, timeout 3060 s)
+[2026-10-31T18:44:46+00:00] done  vit-f0d5fc3d_lr1e-02__holdout__s0: final val acc 0.9045, 1125.5 s
+[2026-10-31T18:44:46+00:00] start vit-54a638f1_lr1e-02__holdout__s0 (attempt 1, pid 45180, timeout 3060 s)
+[2026-10-31T18:50:10+00:00] done  vit-d2ca35b4_lr1e-02__holdout__s0: final val acc 0.9199, 1555.2 s
+[2026-10-31T18:51:43+00:00] done  vit-54a638f1_lr1e-02__holdout__s0: final val acc 0.9055, 408.7 s
+[2026-10-31T18:51:43+00:00] search simple_cnn: 12 trials, best seed-0 0.9484 simple_cnn channels=22-34-50 convs_per_stage=3 kernel_size=3
+[2026-10-31T18:51:43+00:00] search resnet: 24 trials, best seed-0 0.9454 resnet widths=22-32-48 blocks=3-2-1 kernel_size=3
+[2026-10-31T18:51:43+00:00] search mobilenetv2: 24 trials, best seed-0 0.9513 mobilenetv2 widths=8-16-34 blocks=2-4-4 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6
+[2026-10-31T18:51:43+00:00] search ghostnet: 24 trials, best seed-0 0.9499 ghostnet widths=38-76-154 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=se
+[2026-10-31T18:51:43+00:00] search shufflenetv2: 24 trials, best seed-0 0.9493 shufflenetv2 widths=58-116-232 blocks=4-4-1 strides=1-2-2 kernel_size=5 stem_width=16
+[2026-10-31T18:51:43+00:00] search convnext: 24 trials, best seed-0 0.9377 convnext widths=18-36-70 depths=1-3-1 kernel_size=7 mlp_ratio=4 stem=conv
+[2026-10-31T18:51:43+00:00] search convmixer: 24 trials, best seed-0 0.9472 convmixer width=96 depth=8 kernel_size=5 patch_size=1
+[2026-10-31T18:51:43+00:00] search vit: 24 trials, best seed-0 0.9205 vit dim=38 depth=5 heads=2 mlp_ratio=4 stem=conv patch_size=2
+[2026-10-31T18:51:43+00:00] stage confirm: 72 runs planned, 25 already done, 0 failed before, 47 to run, parallel 2
+[2026-10-31T18:51:43+00:00] start convmixer-0bc00608_lr1e-02__holdout__s1 (attempt 1, pid 42064, timeout 5040 s)
+[2026-10-31T18:51:43+00:00] start convmixer-0bc00608_lr1e-02__holdout__s2 (attempt 1, pid 50816, timeout 5040 s)
+[2026-10-31T19:17:50+00:00] done  convmixer-0bc00608_lr1e-02__holdout__s2: final val acc 0.9443, 1554.5 s
+[2026-10-31T19:17:50+00:00] start convmixer-0e62ab85_lr1e-02__holdout__s1 (attempt 1, pid 44940, timeout 5040 s)
+[2026-10-31T19:17:59+00:00] done  convmixer-0bc00608_lr1e-02__holdout__s1: final val acc 0.9462, 1565.8 s
+[2026-10-31T19:17:59+00:00] start convmixer-0e62ab85_lr1e-02__holdout__s2 (attempt 1, pid 43404, timeout 5040 s)
+[2026-10-31T19:50:03+00:00] done  convmixer-0e62ab85_lr1e-02__holdout__s1: final val acc 0.9406, 1924.8 s
+[2026-10-31T19:50:03+00:00] done  convmixer-0e62ab85_lr1e-02__holdout__s2: final val acc 0.9455, 1914.4 s
+[2026-10-31T19:50:03+00:00] start convmixer-6195b056_lr1e-02__holdout__s1 (attempt 1, pid 48660, timeout 5040 s)
+[2026-10-31T19:50:03+00:00] start convmixer-6195b056_lr1e-02__holdout__s2 (attempt 1, pid 46276, timeout 5040 s)
+[2026-10-31T20:19:19+00:00] done  convmixer-6195b056_lr1e-02__holdout__s1: final val acc 0.9448, 1742.9 s
+[2026-10-31T20:19:19+00:00] start convnext-5fc9a1a9_lr1e-02__holdout__s1 (attempt 1, pid 46672, timeout 1620 s)
+[2026-10-31T20:19:25+00:00] done  convmixer-6195b056_lr1e-02__holdout__s2: final val acc 0.9429, 1752.9 s
+[2026-10-31T20:19:25+00:00] start convnext-5fc9a1a9_lr1e-02__holdout__s2 (attempt 1, pid 54104, timeout 1620 s)
+[2026-10-31T20:26:40+00:00] done  convnext-5fc9a1a9_lr1e-02__holdout__s1: final val acc 0.9328, 432.3 s
+[2026-10-31T20:26:40+00:00] start convnext-193266bb_lr1e-02__holdout__s1 (attempt 1, pid 60084, timeout 1620 s)
+[2026-10-31T20:26:46+00:00] done  convnext-5fc9a1a9_lr1e-02__holdout__s2: final val acc 0.9322, 432.7 s
+[2026-10-31T20:26:46+00:00] start convnext-193266bb_lr1e-02__holdout__s2 (attempt 1, pid 57652, timeout 1620 s)
+[2026-10-31T20:33:11+00:00] done  convnext-193266bb_lr1e-02__holdout__s1: final val acc 0.9318, 380.5 s
+[2026-10-31T20:33:11+00:00] start convnext-285200b4_lr1e-02__holdout__s2 (attempt 1, pid 59904, timeout 1620 s)
+[2026-10-31T20:33:17+00:00] done  convnext-193266bb_lr1e-02__holdout__s2: final val acc 0.9298, 381.6 s
+[2026-10-31T20:33:17+00:00] start ghostnet-609fe1e7_lr1e-02__holdout__s1 (attempt 1, pid 30204, timeout 1800 s)
+[2026-10-31T20:39:38+00:00] done  convnext-285200b4_lr1e-02__holdout__s2: final val acc 0.9337, 379.0 s
+[2026-10-31T20:39:38+00:00] start ghostnet-609fe1e7_lr1e-02__holdout__s2 (attempt 1, pid 50248, timeout 1800 s)
+[2026-10-31T20:42:26+00:00] done  ghostnet-609fe1e7_lr1e-02__holdout__s1: final val acc 0.9465, 541.3 s
+[2026-10-31T20:42:26+00:00] start ghostnet-0bb835e4_lr1e-02__holdout__s1 (attempt 1, pid 48488, timeout 1800 s)
+[2026-10-31T20:48:53+00:00] done  ghostnet-609fe1e7_lr1e-02__holdout__s2: final val acc 0.9506, 546.9 s
+[2026-10-31T20:48:53+00:00] start ghostnet-0bb835e4_lr1e-02__holdout__s2 (attempt 1, pid 54028, timeout 1800 s)
+[2026-10-31T20:52:11+00:00] done  ghostnet-0bb835e4_lr1e-02__holdout__s1: final val acc 0.9466, 576.2 s
+[2026-10-31T20:52:11+00:00] start ghostnet-e77f0d80_lr1e-02__holdout__s1 (attempt 1, pid 42024, timeout 1800 s)
+[2026-10-31T20:58:26+00:00] done  ghostnet-0bb835e4_lr1e-02__holdout__s2: final val acc 0.9477, 562.4 s
+[2026-10-31T20:58:26+00:00] start ghostnet-e77f0d80_lr1e-02__holdout__s2 (attempt 1, pid 55536, timeout 1800 s)
+[2026-10-31T20:59:47+00:00] done  ghostnet-e77f0d80_lr1e-02__holdout__s1: final val acc 0.9471, 447.4 s
+[2026-10-31T20:59:47+00:00] start mobilenetv2-78b0bb52_lr1e-02__holdout__s1 (attempt 1, pid 57712, timeout 1620 s)
+[2026-10-31T21:06:11+00:00] done  ghostnet-e77f0d80_lr1e-02__holdout__s2: final val acc 0.9449, 457.1 s
+[2026-10-31T21:06:11+00:00] start mobilenetv2-78b0bb52_lr1e-02__holdout__s2 (attempt 1, pid 61576, timeout 1620 s)
+[2026-10-31T21:08:30+00:00] done  mobilenetv2-78b0bb52_lr1e-02__holdout__s1: final val acc 0.9467, 514.2 s
+[2026-10-31T21:08:30+00:00] start mobilenetv2-39d141df_lr1e-02__holdout__s1 (attempt 1, pid 59932, timeout 1620 s)
+[2026-10-31T21:15:27+00:00] done  mobilenetv2-78b0bb52_lr1e-02__holdout__s2: final val acc 0.9445, 547.1 s
+[2026-10-31T21:15:27+00:00] start mobilenetv2-39d141df_lr1e-02__holdout__s2 (attempt 1, pid 53664, timeout 1620 s)
+[2026-10-31T21:20:33+00:00] done  mobilenetv2-39d141df_lr1e-02__holdout__s1: final val acc 0.9516, 712.8 s
+[2026-10-31T21:20:33+00:00] start mobilenetv2-b329154c_lr1e-02__holdout__s1 (attempt 1, pid 55684, timeout 1620 s)
+[2026-10-31T21:27:30+00:00] done  mobilenetv2-39d141df_lr1e-02__holdout__s2: final val acc 0.9488, 713.9 s
+[2026-10-31T21:27:30+00:00] start mobilenetv2-b329154c_lr1e-02__holdout__s2 (attempt 1, pid 52976, timeout 1620 s)
+[2026-10-31T21:30:15+00:00] done  mobilenetv2-b329154c_lr1e-02__holdout__s1: final val acc 0.9473, 572.7 s
+[2026-10-31T21:30:15+00:00] start resnet-480327c3_lr1e-02__holdout__s1 (attempt 1, pid 44988, timeout 1080 s)
+[2026-10-31T21:34:48+00:00] done  resnet-480327c3_lr1e-02__holdout__s1: final val acc 0.9452, 264.4 s
+[2026-10-31T21:34:48+00:00] start resnet-480327c3_lr1e-02__holdout__s2 (attempt 1, pid 44672, timeout 1080 s)
+[2026-10-31T21:36:18+00:00] done  mobilenetv2-b329154c_lr1e-02__holdout__s2: final val acc 0.9463, 518.8 s
+[2026-10-31T21:36:18+00:00] start resnet-076622dd_lr1e-02__holdout__s1 (attempt 1, pid 49676, timeout 1080 s)
+[2026-10-31T21:38:51+00:00] done  resnet-480327c3_lr1e-02__holdout__s2: final val acc 0.9452, 234.7 s
+[2026-10-31T21:38:51+00:00] start resnet-076622dd_lr1e-02__holdout__s2 (attempt 1, pid 44724, timeout 1080 s)
+[2026-10-31T21:40:18+00:00] done  resnet-076622dd_lr1e-02__holdout__s1: final val acc 0.9463, 233.0 s
+[2026-10-31T21:40:18+00:00] start resnet-16faf9c6_lr1e-02__holdout__s1 (attempt 1, pid 16052, timeout 1080 s)
+[2026-10-31T21:42:49+00:00] done  resnet-076622dd_lr1e-02__holdout__s2: final val acc 0.9464, 230.5 s
+[2026-10-31T21:42:49+00:00] start resnet-16faf9c6_lr1e-02__holdout__s2 (attempt 1, pid 48600, timeout 1080 s)
+[2026-10-31T21:44:01+00:00] done  resnet-16faf9c6_lr1e-02__holdout__s1: final val acc 0.9451, 214.0 s
+[2026-10-31T21:44:01+00:00] start shufflenetv2-8935c10e_lr1e-02__holdout__s1 (attempt 1, pid 58676, timeout 1980 s)
+[2026-10-31T21:46:49+00:00] done  resnet-16faf9c6_lr1e-02__holdout__s2: final val acc 0.9452, 231.5 s
+[2026-10-31T21:46:49+00:00] start shufflenetv2-8935c10e_lr1e-02__holdout__s2 (attempt 1, pid 59048, timeout 1980 s)
+[2026-10-31T21:53:34+00:00] done  shufflenetv2-8935c10e_lr1e-02__holdout__s1: final val acc 0.9474, 564.4 s
+[2026-10-31T21:53:34+00:00] start shufflenetv2-687677c5_lr1e-02__holdout__s1 (attempt 1, pid 48640, timeout 1980 s)
+[2026-10-31T21:56:34+00:00] done  shufflenetv2-8935c10e_lr1e-02__holdout__s2: final val acc 0.9455, 576.6 s
+[2026-10-31T21:56:34+00:00] start shufflenetv2-687677c5_lr1e-02__holdout__s2 (attempt 1, pid 43184, timeout 1980 s)
+[2026-10-31T22:01:55+00:00] done  shufflenetv2-687677c5_lr1e-02__holdout__s1: final val acc 0.9446, 493.4 s
+[2026-10-31T22:01:55+00:00] start shufflenetv2-200fba54_lr1e-02__holdout__s1 (attempt 1, pid 63100, timeout 1980 s)
+[2026-10-31T22:04:43+00:00] done  shufflenetv2-687677c5_lr1e-02__holdout__s2: final val acc 0.9444, 480.0 s
+[2026-10-31T22:04:43+00:00] start shufflenetv2-200fba54_lr1e-02__holdout__s2 (attempt 1, pid 41504, timeout 1980 s)
+[2026-10-31T22:07:55+00:00] done  shufflenetv2-200fba54_lr1e-02__holdout__s1: final val acc 0.9485, 353.0 s
+[2026-10-31T22:07:55+00:00] start simple_cnn-0f4ef4eb_lr1e-02__holdout__s1 (attempt 1, pid 47840, timeout 1080 s)
+[2026-10-31T22:10:34+00:00] done  shufflenetv2-200fba54_lr1e-02__holdout__s2: final val acc 0.9463, 342.7 s
+[2026-10-31T22:10:34+00:00] start simple_cnn-0f4ef4eb_lr1e-02__holdout__s2 (attempt 1, pid 44960, timeout 1080 s)
+[2026-10-31T22:10:49+00:00] done  simple_cnn-0f4ef4eb_lr1e-02__holdout__s1: final val acc 0.9477, 166.8 s
+[2026-10-31T22:10:49+00:00] start simple_cnn-7760ade3_lr1e-02__holdout__s1 (attempt 1, pid 51876, timeout 1080 s)
+[2026-10-31T22:13:25+00:00] done  simple_cnn-0f4ef4eb_lr1e-02__holdout__s2: final val acc 0.947, 164.4 s
+[2026-10-31T22:13:25+00:00] start simple_cnn-7760ade3_lr1e-02__holdout__s2 (attempt 1, pid 54136, timeout 1080 s)
+[2026-10-31T22:13:43+00:00] done  simple_cnn-7760ade3_lr1e-02__holdout__s1: final val acc 0.9466, 166.2 s
+[2026-10-31T22:13:44+00:00] start simple_cnn-e0986722_lr1e-02__holdout__s1 (attempt 1, pid 58372, timeout 1080 s)
+[2026-10-31T22:16:14+00:00] done  simple_cnn-7760ade3_lr1e-02__holdout__s2: final val acc 0.9444, 160.7 s
+[2026-10-31T22:16:14+00:00] start simple_cnn-e0986722_lr1e-02__holdout__s2 (attempt 1, pid 48760, timeout 1080 s)
+[2026-10-31T22:16:32+00:00] done  simple_cnn-e0986722_lr1e-02__holdout__s1: final val acc 0.9448, 161.8 s
+[2026-10-31T22:16:32+00:00] start vit-0c8c8828_lr1e-02__holdout__s1 (attempt 1, pid 60872, timeout 3060 s)
+[2026-10-31T22:19:05+00:00] done  simple_cnn-e0986722_lr1e-02__holdout__s2: final val acc 0.9442, 163.1 s
+[2026-10-31T22:19:05+00:00] start vit-0c8c8828_lr1e-02__holdout__s2 (attempt 1, pid 51964, timeout 3060 s)
+[2026-10-31T22:33:32+00:00] done  vit-0c8c8828_lr1e-02__holdout__s1: final val acc 0.9224, 1010.3 s
+[2026-10-31T22:33:32+00:00] start vit-e9e787a7_lr1e-02__holdout__s1 (attempt 1, pid 53712, timeout 3060 s)
+[2026-10-31T22:37:11+00:00] done  vit-0c8c8828_lr1e-02__holdout__s2: final val acc 0.916, 1076.5 s
+[2026-10-31T22:37:11+00:00] start vit-e9e787a7_lr1e-02__holdout__s2 (attempt 1, pid 55652, timeout 3060 s)
+[2026-10-31T22:52:06+00:00] done  vit-e9e787a7_lr1e-02__holdout__s1: final val acc 0.9173, 1101.2 s
+[2026-10-31T22:52:06+00:00] start vit-d2ca35b4_lr1e-02__holdout__s1 (attempt 1, pid 57816, timeout 3060 s)
+[2026-10-31T22:55:33+00:00] done  vit-e9e787a7_lr1e-02__holdout__s2: final val acc 0.9152, 1089.7 s
+[2026-10-31T22:55:33+00:00] start vit-d2ca35b4_lr1e-02__holdout__s2 (attempt 1, pid 48048, timeout 3060 s)
+[2026-10-31T23:19:30+00:00] done  vit-d2ca35b4_lr1e-02__holdout__s1: final val acc 0.9166, 1633.7 s
+[2026-10-31T23:20:57+00:00] done  vit-d2ca35b4_lr1e-02__holdout__s2: final val acc 0.923, 1515.2 s
+[2026-10-31T23:20:58+00:00] family mobilenetv2: 0.9500 +/- 0.0014 (98450 params) mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6
+[2026-10-31T23:20:58+00:00] family ghostnet: 0.9490 +/- 0.0022 (98244 params) ghostnet widths=38-76-154 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=se
+[2026-10-31T23:20:58+00:00] family shufflenetv2: 0.9477 +/- 0.0012 (99578 params) shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16
+[2026-10-31T23:20:58+00:00] family simple_cnn: 0.9477 +/- 0.0007 (97896 params) simple_cnn channels=22-34-50 convs_per_stage=3 kernel_size=3
+[2026-10-31T23:20:58+00:00] family resnet: 0.9460 +/- 0.0007 (95122 params) resnet widths=20-28-42 blocks=3-1-2 kernel_size=3
+[2026-10-31T23:20:58+00:00] family convmixer: 0.9459 +/- 0.0015 (98890 params) convmixer width=96 depth=8 kernel_size=5 patch_size=1
+[2026-10-31T23:20:58+00:00] family convnext: 0.9347 +/- 0.0014 (98616 params) convnext widths=16-30-60 depths=2-2-2 kernel_size=7 mlp_ratio=4 stem=conv
+[2026-10-31T23:20:58+00:00] family vit: 0.9198 +/- 0.0032 (89506 params) vit dim=44 depth=5 heads=4 mlp_ratio=2 stem=conv patch_size=2
+[2026-10-31T23:20:58+00:00] stage scaling: 48 runs planned, 0 already done, 0 failed before, 48 to run, parallel 2
+[2026-10-31T23:20:58+00:00] start mobilenetv2-3059b89e_lr1e-02__holdout__s0 (attempt 1, pid 54376, timeout 1620 s)
+[2026-10-31T23:20:58+00:00] start mobilenetv2-3059b89e_lr1e-02__holdout__s1 (attempt 1, pid 7660, timeout 1620 s)
+[2026-10-31T23:29:13+00:00] done  mobilenetv2-3059b89e_lr1e-02__holdout__s0: final val acc 0.9407, 485.5 s
+[2026-10-31T23:29:13+00:00] done  mobilenetv2-3059b89e_lr1e-02__holdout__s1: final val acc 0.9428, 486.4 s
+[2026-10-31T23:29:13+00:00] start mobilenetv2-3059b89e_lr1e-02__holdout__s2 (attempt 1, pid 49792, timeout 1620 s)
+[2026-10-31T23:29:13+00:00] start mobilenetv2-2687d5bc_lr1e-02__holdout__s0 (attempt 1, pid 59756, timeout 1620 s)
+[2026-10-31T23:39:25+00:00] done  mobilenetv2-3059b89e_lr1e-02__holdout__s2: final val acc 0.9436, 604.2 s
+[2026-10-31T23:39:25+00:00] start mobilenetv2-2687d5bc_lr1e-02__holdout__s1 (attempt 1, pid 58728, timeout 1620 s)
+[2026-10-31T23:40:16+00:00] retry mobilenetv2-2687d5bc_lr1e-02__holdout__s1 after failed (attempt 1 of 3): exit code 1: For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+[2026-10-31T23:40:16+00:00] start mobilenetv2-2687d5bc_lr1e-02__holdout__s2 (attempt 1, pid 46796, timeout 1620 s)
+[2026-10-31T23:40:28+00:00] done  mobilenetv2-2687d5bc_lr1e-02__holdout__s0: final val acc 0.945, 666.7 s
+[2026-10-31T23:40:28+00:00] start ghostnet-4b385800_lr1e-02__holdout__s0 (attempt 1, pid 61744, timeout 1800 s)
+[2026-10-31T23:47:25+00:00] done  ghostnet-4b385800_lr1e-02__holdout__s0: final val acc 0.9431, 408.9 s
+[2026-10-31T23:47:25+00:00] start ghostnet-4b385800_lr1e-02__holdout__s1 (attempt 1, pid 56988, timeout 1800 s)
+[2026-10-31T23:47:40+00:00] done  mobilenetv2-2687d5bc_lr1e-02__holdout__s2: final val acc 0.9484, 436.7 s
+[2026-10-31T23:47:40+00:00] start ghostnet-4b385800_lr1e-02__holdout__s2 (attempt 1, pid 54232, timeout 1800 s)
+[2026-10-31T23:53:46+00:00] done  ghostnet-4b385800_lr1e-02__holdout__s1: final val acc 0.9425, 373.3 s
+[2026-10-31T23:53:47+00:00] start ghostnet-29d0a641_lr1e-02__holdout__s0 (attempt 1, pid 49668, timeout 1800 s)
+[2026-10-31T23:54:02+00:00] done  ghostnet-4b385800_lr1e-02__holdout__s2: final val acc 0.9422, 372.4 s
+[2026-10-31T23:54:02+00:00] start ghostnet-29d0a641_lr1e-02__holdout__s1 (attempt 1, pid 53312, timeout 1800 s)
+[2026-11-01T00:01:44+00:00] done  ghostnet-29d0a641_lr1e-02__holdout__s0: final val acc 0.9475, 468.8 s
+[2026-11-01T00:01:44+00:00] start ghostnet-29d0a641_lr1e-02__holdout__s2 (attempt 1, pid 49660, timeout 1800 s)
+[2026-11-01T00:01:59+00:00] done  ghostnet-29d0a641_lr1e-02__holdout__s1: final val acc 0.9438, 468.6 s
+[2026-11-01T00:01:59+00:00] start shufflenetv2-8928c214_lr1e-02__holdout__s0 (attempt 1, pid 55592, timeout 1980 s)
+[2026-11-01T00:06:53+00:00] done  shufflenetv2-8928c214_lr1e-02__holdout__s0: final val acc 0.941, 286.1 s
+[2026-11-01T00:06:53+00:00] start shufflenetv2-8928c214_lr1e-02__holdout__s1 (attempt 1, pid 42628, timeout 1980 s)
+[2026-11-01T00:08:41+00:00] done  ghostnet-29d0a641_lr1e-02__holdout__s2: final val acc 0.9439, 409.0 s
+[2026-11-01T00:08:41+00:00] start shufflenetv2-8928c214_lr1e-02__holdout__s2 (attempt 1, pid 2148, timeout 1980 s)
+[2026-11-01T00:11:53+00:00] done  shufflenetv2-8928c214_lr1e-02__holdout__s1: final val acc 0.9392, 293.2 s
+[2026-11-01T00:11:53+00:00] start shufflenetv2-0beb758a_lr1e-02__holdout__s0 (attempt 1, pid 54944, timeout 1980 s)
+[2026-11-01T00:14:02+00:00] done  shufflenetv2-8928c214_lr1e-02__holdout__s2: final val acc 0.9383, 311.6 s
+[2026-11-01T00:14:02+00:00] start shufflenetv2-0beb758a_lr1e-02__holdout__s1 (attempt 1, pid 53432, timeout 1980 s)
+[2026-11-01T00:17:38+00:00] done  shufflenetv2-0beb758a_lr1e-02__holdout__s0: final val acc 0.947, 335.4 s
+[2026-11-01T00:17:38+00:00] start shufflenetv2-0beb758a_lr1e-02__holdout__s2 (attempt 1, pid 47920, timeout 1980 s)
+[2026-11-01T00:19:35+00:00] done  shufflenetv2-0beb758a_lr1e-02__holdout__s1: final val acc 0.9434, 324.4 s
+[2026-11-01T00:19:35+00:00] start simple_cnn-338074a6_lr1e-02__holdout__s0 (attempt 1, pid 61868, timeout 1080 s)
