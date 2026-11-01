@@ -6,31 +6,37 @@
     "2"
   ],
   "task_name": "COMP64501-stage3_arch",
-  "pid": 63032,
-  "state": "stopped",
+  "pid": 55724,
+  "state": "finished",
   "first_started_at": "2026-10-31T04:36:23+00:00",
-  "started_at": "2026-10-31T13:44:17+00:00",
+  "started_at": "2026-11-01T02:48:45+00:00",
   "restarts": {},
-  "stage": "scaling",
-  "stage_index": 6,
+  "stage": "report",
+  "stage_index": 9,
   "n_stages": 10,
-  "done": 16,
-  "total": 48,
+  "done": 0,
+  "total": 0,
   "failed": 0,
-  "running": [
-    "shufflenetv2-0beb758a_lr1e-02__holdout__s2",
-    "simple_cnn-338074a6_lr1e-02__holdout__s0"
-  ],
+  "running": [],
   "stages_finished": [
     "lr_check",
     "search0",
     "search1",
     "search2",
     "search3",
-    "confirm"
+    "confirm",
+    "scaling",
+    "attention",
+    "cv",
+    "report"
   ],
-  "message": "stopped by hand at 2026-11-01T00:21:19+00:00",
-  "last_heartbeat": "2026-11-01T00:21:05+00:00",
-  "queued": 30,
-  "eta_minutes": 110.9
+  "message": "finished: 373/373 runs completed",
+  "last_heartbeat": "2026-11-01T07:53:50+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 373,
+    "completed": 373,
+    "missing": []
+  }
 }

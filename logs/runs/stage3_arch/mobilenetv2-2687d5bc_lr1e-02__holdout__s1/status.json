@@ -1,11 +1,11 @@
 {
-  "state": "failed",
-  "pid": 60168,
-  "started_at": "2026-10-31T23:39:29+00:00",
-  "last_heartbeat": "2026-10-31T23:39:29+00:00",
-  "epoch": 0,
+  "state": "completed",
+  "pid": 56900,
+  "started_at": "2026-11-01T02:49:07+00:00",
+  "last_heartbeat": "2026-11-01T02:56:26+00:00",
+  "epoch": 30,
   "n_epochs": 30,
-  "ended_at": "2026-10-31T23:40:13+00:00",
-  "exit_code": 1,
-  "error": "Traceback (most recent call last):\n  File \"E:\\UK\\\u4e0a\u5b66\u671f\\Machine Learning\\code assignment\\experiments\\run_one.py\", line 152, in main\n    summary = run(run_dir)\n              ^^^^^^^^^^^^\n  File \"E:\\UK\\\u4e0a\u5b66\u671f\\Machine Learning\\code assignment\\experiments\\run_one.py\", line 90, in run\n    state_dict, history = train_fashion_model(\n                          ^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\UK\\\u4e0a\u5b66\u671f\\Machine Learning\\code assignment\\submission\\fashion_training.py\", line 134, in train_fashion_model\n    train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"E:\\UK\\\u4e0a\u5b66\u671f\\Machine Learning\\code assignment\\submission\\engine.py\", line 67, in train\n    epoch_loss += loss.item() * inputs.size(0)  # loss.item() is the mean over the batch\n                  ^^^^^^^^^^^\ntorch.AcceleratorError: CUDA error: an illegal memory access was encountered\nSearch for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\n\n"
+  "ended_at": "2026-11-01T02:56:29+00:00",
+  "exit_code": 0,
+  "error": null
 }

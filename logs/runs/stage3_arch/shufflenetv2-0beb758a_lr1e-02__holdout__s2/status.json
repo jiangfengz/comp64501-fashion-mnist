@@ -1,8 +1,11 @@
 {
-  "state": "running",
-  "pid": 46392,
-  "started_at": "2026-11-01T00:17:42+00:00",
-  "last_heartbeat": "2026-11-01T00:21:19+00:00",
-  "epoch": 20,
-  "n_epochs": 30
+  "state": "completed",
+  "pid": 55636,
+  "started_at": "2026-11-01T02:49:07+00:00",
+  "last_heartbeat": "2026-11-01T02:54:39+00:00",
+  "epoch": 30,
+  "n_epochs": 30,
+  "ended_at": "2026-11-01T02:54:42+00:00",
+  "exit_code": 0,
+  "error": null
 }

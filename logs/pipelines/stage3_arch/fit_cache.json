@@ -234343,5 +234343,107 @@
       "attention": "cbam"
     },
     97094
+  ],
+  "mobilenetv2|{\"activation\": \"relu6\", \"attention\": \"eca\", \"b1\": 2, \"b2\": 3, \"b3\": 2, \"expansion\": 6, \"growth\": 1.5, \"kernel\": 5}|100000": [
+    {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "attention": "eca"
+    },
+    98479
+  ],
+  "mobilenetv2|{\"activation\": \"relu6\", \"attention\": \"cbam\", \"b1\": 2, \"b2\": 3, \"b3\": 2, \"expansion\": 6, \"growth\": 1.5, \"kernel\": 5}|100000": [
+    {
+      "arch": "mobilenetv2",
+      "widths": [
+        14,
+        22,
+        32
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "attention": "cbam"
+    },
+    94012
+  ],
+  "ghostnet|{\"attention\": \"eca\", \"b1\": 2, \"b2\": 3, \"b3\": 1, \"expansion\": 2, \"growth\": 2.0, \"kernel\": 3}|100000": [
+    {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca"
+    },
+    99857
+  ],
+  "ghostnet|{\"attention\": \"cbam\", \"b1\": 2, \"b2\": 3, \"b3\": 1, \"expansion\": 2, \"growth\": 2.0, \"kernel\": 3}|100000": [
+    {
+      "arch": "ghostnet",
+      "widths": [
+        38,
+        76,
+        154
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "cbam"
+    },
+    98832
   ]
 }

@@ -1,0 +1,917 @@
+[
+  {
+    "run_id": "mobilenetv2-39d141df_lr1e-02__cv0__s0",
+    "name": "mobilenetv2-39d141df_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 0,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 98450,
+      "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-39d141df_lr1e-02__cv1__s0",
+    "name": "mobilenetv2-39d141df_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 1,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 98450,
+      "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-39d141df_lr1e-02__cv2__s0",
+    "name": "mobilenetv2-39d141df_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 2,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 98450,
+      "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-39d141df_lr1e-02__cv3__s0",
+    "name": "mobilenetv2-39d141df_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 3,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 98450,
+      "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "mobilenetv2-39d141df_lr1e-02__cv4__s0",
+    "name": "mobilenetv2-39d141df_lr1e-02",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 4,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "mobilenetv2",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 98450,
+      "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+    },
+    "expected_minutes": 9,
+    "timeout_s": 1620
+  },
+  {
+    "run_id": "ghostnet-dc59298a_lr1e-02__cv0__s0",
+    "name": "ghostnet-dc59298a_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 0,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "eca",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99857,
+      "desc": "ghostnet widths=44-88-174 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=eca"
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-dc59298a_lr1e-02__cv1__s0",
+    "name": "ghostnet-dc59298a_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 1,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "eca",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99857,
+      "desc": "ghostnet widths=44-88-174 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=eca"
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-dc59298a_lr1e-02__cv2__s0",
+    "name": "ghostnet-dc59298a_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 2,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "eca",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99857,
+      "desc": "ghostnet widths=44-88-174 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=eca"
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-dc59298a_lr1e-02__cv3__s0",
+    "name": "ghostnet-dc59298a_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 3,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "eca",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99857,
+      "desc": "ghostnet widths=44-88-174 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=eca"
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "ghostnet-dc59298a_lr1e-02__cv4__s0",
+    "name": "ghostnet-dc59298a_lr1e-02",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca"
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 4,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "ghostnet",
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "eca",
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99857,
+      "desc": "ghostnet widths=44-88-174 blocks=2-3-1 strides=1-2-2 expansion=2 kernel_size=3 stem_width=16 attention=eca"
+    },
+    "expected_minutes": 10,
+    "timeout_s": 1800
+  },
+  {
+    "run_id": "shufflenetv2-200fba54_lr1e-02__cv0__s0",
+    "name": "shufflenetv2-200fba54_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 0,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99578,
+      "desc": "shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16"
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-200fba54_lr1e-02__cv1__s0",
+    "name": "shufflenetv2-200fba54_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 1,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99578,
+      "desc": "shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16"
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-200fba54_lr1e-02__cv2__s0",
+    "name": "shufflenetv2-200fba54_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 2,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99578,
+      "desc": "shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16"
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-200fba54_lr1e-02__cv3__s0",
+    "name": "shufflenetv2-200fba54_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 3,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99578,
+      "desc": "shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16"
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  },
+  {
+    "run_id": "shufflenetv2-200fba54_lr1e-02__cv4__s0",
+    "name": "shufflenetv2-200fba54_lr1e-02",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16
+    },
+    "train": {
+      "n_epochs": 30,
+      "batch_size": 128,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "scheduler": "onecycle",
+      "augment": "basic",
+      "num_workers": 3,
+      "amp": true,
+      "learning_rate": 0.01
+    },
+    "split": "cv",
+    "fold": 4,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "family": "shufflenetv2",
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "budget": 100000,
+      "lr": 0.01,
+      "stage": "cv",
+      "params": 99578,
+      "desc": "shufflenetv2 widths=48-96-194 blocks=1-4-3 strides=1-2-2 kernel_size=3 stem_width=16"
+    },
+    "expected_minutes": 11,
+    "timeout_s": 1980
+  }
+]

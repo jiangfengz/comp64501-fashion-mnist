@@ -1,0 +1,88 @@
+{
+  "run_id": "mobilenetv2-39d141df_lr1e-02__cv1__s0",
+  "plan": "stage3_arch",
+  "name": "mobilenetv2-39d141df_lr1e-02",
+  "split": "cv",
+  "fold": 1,
+  "seed": 0,
+  "params": 98450,
+  "final_val_acc": 0.94875,
+  "final_val_loss": 0.14887197688221931,
+  "best_val_acc": 0.9488333333333333,
+  "best_epoch": 28,
+  "final_train_loss": 0.08519997451702754,
+  "final_train_acc": 0.9695833333333334,
+  "n_epochs": 30,
+  "train_time_s": 770.6,
+  "time_per_epoch_s": 25.59,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e06d36c+dirty",
+  "config_hash": "88b52c9b497e",
+  "finished_at": "2026-11-01T06:56:26+00:00",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      20,
+      28,
+      42
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "activation": "relu6"
+  },
+  "train": {
+    "n_epochs": 30,
+    "batch_size": 128,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "scheduler": "onecycle",
+    "augment": "basic",
+    "num_workers": 3,
+    "amp": true,
+    "learning_rate": 0.01
+  },
+  "tags": {
+    "family": "mobilenetv2",
+    "shape": {
+      "b1": 2,
+      "b2": 3,
+      "b3": 2,
+      "expansion": 6,
+      "kernel": 5,
+      "activation": "relu6",
+      "attention": null,
+      "growth": 1.5
+    },
+    "budget": 100000,
+    "lr": 0.01,
+    "stage": "cv",
+    "params": 98450,
+    "desc": "mobilenetv2 widths=20-28-42 blocks=2-3-2 strides=1-2-2 expansion=6 kernel_size=5 stem_width=16 activation=relu6"
+  },
+  "reloaded_val_acc": 0.94875,
+  "reloaded_val_loss": 0.14887197688221931,
+  "val_acc_per_class": [
+    0.8933333333333333,
+    0.9908333333333333,
+    0.9208333333333333,
+    0.9516666666666667,
+    0.9391666666666667,
+    0.9891666666666666,
+    0.8583333333333333,
+    0.9816666666666667,
+    0.9941666666666666,
+    0.9683333333333334
+  ]
+}

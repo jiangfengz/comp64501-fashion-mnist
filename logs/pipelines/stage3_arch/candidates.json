@@ -1,0 +1,440 @@
+{
+  "rule": "best 3-seed hold-out config of each family (attention variants included); the 3 best families go to CV",
+  "candidates": [
+    {
+      "name": "mobilenetv2-39d141df_lr1e-02",
+      "family": "mobilenetv2",
+      "model": {
+        "arch": "mobilenetv2",
+        "widths": [
+          20,
+          28,
+          42
+        ],
+        "blocks": [
+          2,
+          3,
+          2
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "expansion": 6,
+        "kernel_size": 5,
+        "stem_width": 16,
+        "activation": "relu6"
+      },
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "lr": 0.01,
+      "params": 98450,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9496,
+        "1": 0.9516,
+        "2": 0.9488
+      },
+      "mean": 0.9500000000000001,
+      "std": 0.0014422205101856061,
+      "n_seeds": 3
+    },
+    {
+      "name": "ghostnet-dc59298a_lr1e-02",
+      "family": "ghostnet",
+      "model": {
+        "arch": "ghostnet",
+        "widths": [
+          44,
+          88,
+          174
+        ],
+        "blocks": [
+          2,
+          3,
+          1
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "expansion": 2,
+        "kernel_size": 3,
+        "stem_width": 16,
+        "attention": "eca"
+      },
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "eca",
+        "growth": 2.0
+      },
+      "lr": 0.01,
+      "params": 99857,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9511,
+        "1": 0.9487,
+        "2": 0.9493
+      },
+      "mean": 0.9497,
+      "std": 0.0012489995996796488,
+      "n_seeds": 3
+    },
+    {
+      "name": "shufflenetv2-200fba54_lr1e-02",
+      "family": "shufflenetv2",
+      "model": {
+        "arch": "shufflenetv2",
+        "widths": [
+          48,
+          96,
+          194
+        ],
+        "blocks": [
+          1,
+          4,
+          3
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "kernel_size": 3,
+        "stem_width": 16
+      },
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "lr": 0.01,
+      "params": 99578,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9484,
+        "1": 0.9485,
+        "2": 0.9463
+      },
+      "mean": 0.9477333333333333,
+      "std": 0.0012423096769056063,
+      "n_seeds": 3
+    }
+  ],
+  "all_families": [
+    {
+      "name": "mobilenetv2-39d141df_lr1e-02",
+      "family": "mobilenetv2",
+      "model": {
+        "arch": "mobilenetv2",
+        "widths": [
+          20,
+          28,
+          42
+        ],
+        "blocks": [
+          2,
+          3,
+          2
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "expansion": 6,
+        "kernel_size": 5,
+        "stem_width": 16,
+        "activation": "relu6"
+      },
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 2,
+        "expansion": 6,
+        "kernel": 5,
+        "activation": "relu6",
+        "attention": null,
+        "growth": 1.5
+      },
+      "lr": 0.01,
+      "params": 98450,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9496,
+        "1": 0.9516,
+        "2": 0.9488
+      },
+      "mean": 0.9500000000000001,
+      "std": 0.0014422205101856061,
+      "n_seeds": 3
+    },
+    {
+      "name": "ghostnet-dc59298a_lr1e-02",
+      "family": "ghostnet",
+      "model": {
+        "arch": "ghostnet",
+        "widths": [
+          44,
+          88,
+          174
+        ],
+        "blocks": [
+          2,
+          3,
+          1
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "expansion": 2,
+        "kernel_size": 3,
+        "stem_width": 16,
+        "attention": "eca"
+      },
+      "shape": {
+        "b1": 2,
+        "b2": 3,
+        "b3": 1,
+        "expansion": 2,
+        "kernel": 3,
+        "attention": "eca",
+        "growth": 2.0
+      },
+      "lr": 0.01,
+      "params": 99857,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9511,
+        "1": 0.9487,
+        "2": 0.9493
+      },
+      "mean": 0.9497,
+      "std": 0.0012489995996796488,
+      "n_seeds": 3
+    },
+    {
+      "name": "shufflenetv2-200fba54_lr1e-02",
+      "family": "shufflenetv2",
+      "model": {
+        "arch": "shufflenetv2",
+        "widths": [
+          48,
+          96,
+          194
+        ],
+        "blocks": [
+          1,
+          4,
+          3
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "kernel_size": 3,
+        "stem_width": 16
+      },
+      "shape": {
+        "b1": 1,
+        "b2": 4,
+        "b3": 3,
+        "kernel": 3,
+        "growth": 2.0
+      },
+      "lr": 0.01,
+      "params": 99578,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9484,
+        "1": 0.9485,
+        "2": 0.9463
+      },
+      "mean": 0.9477333333333333,
+      "std": 0.0012423096769056063,
+      "n_seeds": 3
+    },
+    {
+      "name": "simple_cnn-0f4ef4eb_lr1e-02",
+      "family": "simple_cnn",
+      "model": {
+        "arch": "simple_cnn",
+        "channels": [
+          22,
+          34,
+          50
+        ],
+        "convs_per_stage": 3,
+        "kernel_size": 3
+      },
+      "shape": {
+        "convs": 3,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "lr": 0.01,
+      "params": 97896,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9484,
+        "1": 0.9477,
+        "2": 0.947
+      },
+      "mean": 0.9477000000000001,
+      "std": 0.0007000000000000339,
+      "n_seeds": 3
+    },
+    {
+      "name": "resnet-076622dd_lr1e-02",
+      "family": "resnet",
+      "model": {
+        "arch": "resnet",
+        "widths": [
+          20,
+          28,
+          42
+        ],
+        "blocks": [
+          3,
+          1,
+          2
+        ],
+        "kernel_size": 3
+      },
+      "shape": {
+        "b1": 3,
+        "b2": 1,
+        "b3": 2,
+        "kernel": 3,
+        "growth": 1.5
+      },
+      "lr": 0.01,
+      "params": 95122,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9452,
+        "1": 0.9463,
+        "2": 0.9464
+      },
+      "mean": 0.9459666666666667,
+      "std": 0.0006658328118479299,
+      "n_seeds": 3
+    },
+    {
+      "name": "convmixer-0bc00608_lr1e-02",
+      "family": "convmixer",
+      "model": {
+        "arch": "convmixer",
+        "width": 96,
+        "depth": 8,
+        "kernel_size": 5,
+        "patch_size": 1
+      },
+      "shape": {
+        "depth": 8,
+        "kernel": 5,
+        "patch": 1
+      },
+      "lr": 0.01,
+      "params": 98890,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9472,
+        "1": 0.9462,
+        "2": 0.9443
+      },
+      "mean": 0.9459000000000001,
+      "std": 0.001473091986265631,
+      "n_seeds": 3
+    },
+    {
+      "name": "convnext-285200b4_lr1e-02",
+      "family": "convnext",
+      "model": {
+        "arch": "convnext",
+        "widths": [
+          16,
+          30,
+          60
+        ],
+        "depths": [
+          2,
+          2,
+          2
+        ],
+        "kernel_size": 7,
+        "mlp_ratio": 4,
+        "stem": "conv"
+      },
+      "shape": {
+        "d1": 2,
+        "d2": 2,
+        "d3": 2,
+        "kernel": 7,
+        "mlp_ratio": 4,
+        "stem": "conv"
+      },
+      "lr": 0.01,
+      "params": 98616,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9363,
+        "1": 0.9342,
+        "2": 0.9337
+      },
+      "mean": 0.9347333333333333,
+      "std": 0.0013796134724383409,
+      "n_seeds": 3
+    },
+    {
+      "name": "vit-d2ca35b4_lr1e-02",
+      "family": "vit",
+      "model": {
+        "arch": "vit",
+        "dim": 44,
+        "depth": 5,
+        "heads": 4,
+        "mlp_ratio": 2,
+        "stem": "conv",
+        "patch_size": 2
+      },
+      "shape": {
+        "depth": 5,
+        "heads": 4,
+        "mlp_ratio": 2,
+        "stem": "conv",
+        "patch": 2
+      },
+      "lr": 0.01,
+      "params": 89506,
+      "budget": 100000,
+      "accs": {
+        "0": 0.9199,
+        "1": 0.9166,
+        "2": 0.923
+      },
+      "mean": 0.9198333333333334,
+      "std": 0.003200520790954742,
+      "n_seeds": 3
+    }
+  ]
+}
