@@ -1,0 +1,75 @@
+{
+  "run_id": "ghost_heavy__holdout__s0",
+  "name": "ghost_heavy",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.3
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 64,
+    "learning_rate": 0.1,
+    "optimizer": "sgd",
+    "weight_decay": 0.0005,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 1,
+    "label_smoothing": 0.1,
+    "augment": {
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5
+    },
+    "mix": "cutmix",
+    "ema": 0.999,
+    "num_workers": 3,
+    "amp": true,
+    "channels_last": false
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "cand": "ghost",
+    "recipe": {
+      "optimizer": "sgd",
+      "lr": 0.1,
+      "weight_decay": 0.0005,
+      "batch_size": 64,
+      "scheduler": "cosine",
+      "label_smoothing": 0.1,
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5,
+      "mix": "cutmix",
+      "ema": true,
+      "dropout": 0.3
+    },
+    "desc": "sgd lr 0.1 wd 0.0005, bs 64, cosine, ls 0.1, crop 4 + flip, trivial, erase 0.5, cutmix, ema, drop 0.3"
+  },
+  "plan": "stage4_smoke"
+}

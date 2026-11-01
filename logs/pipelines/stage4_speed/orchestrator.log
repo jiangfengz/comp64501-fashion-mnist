@@ -1,0 +1,28 @@
+[2026-11-01T12:58:22+00:00] orchestrator started (pid 44276), plan stage4_speed
+[2026-11-01T12:58:22+00:00] stage p2: 6 runs planned, 0 already done, 0 failed before, 6 to run, parallel 2
+[2026-11-01T12:58:22+00:00] start mbv2_base_p2__holdout__s0 (attempt 1, pid 51048, timeout 1080 s)
+[2026-11-01T12:58:22+00:00] start mbv2_heavy_p2__holdout__s0 (attempt 1, pid 53456, timeout 1080 s)
+[2026-11-01T13:00:50+00:00] done  mbv2_base_p2__holdout__s0: final val acc 0.929, 137.5 s
+[2026-11-01T13:00:50+00:00] start ghost_base_p2__holdout__s0 (attempt 1, pid 51464, timeout 1080 s)
+[2026-11-01T13:01:08+00:00] done  mbv2_heavy_p2__holdout__s0: final val acc 0.9015, 156.6 s
+[2026-11-01T13:01:08+00:00] start ghost_heavy_p2__holdout__s0 (attempt 1, pid 59424, timeout 1080 s)
+[2026-11-01T13:02:26+00:00] done  ghost_base_p2__holdout__s0: final val acc 0.9296, 87.9 s
+[2026-11-01T13:02:26+00:00] start shuffle_base_p2__holdout__s0 (attempt 1, pid 60148, timeout 1080 s)
+[2026-11-01T13:03:23+00:00] done  ghost_heavy_p2__holdout__s0: final val acc 0.8939, 126.0 s
+[2026-11-01T13:03:23+00:00] start shuffle_heavy_p2__holdout__s0 (attempt 1, pid 48492, timeout 1080 s)
+[2026-11-01T13:03:35+00:00] done  shuffle_base_p2__holdout__s0: final val acc 0.9231, 61.7 s
+[2026-11-01T13:05:20+00:00] done  shuffle_heavy_p2__holdout__s0: final val acc 0.8889, 108.5 s
+[2026-11-01T13:05:20+00:00] stage p3: 6 runs planned, 0 already done, 0 failed before, 6 to run, parallel 3
+[2026-11-01T13:05:20+00:00] start mbv2_base_p3__holdout__s0 (attempt 1, pid 60036, timeout 1080 s)
+[2026-11-01T13:05:20+00:00] start mbv2_heavy_p3__holdout__s0 (attempt 1, pid 53456, timeout 1080 s)
+[2026-11-01T13:05:20+00:00] start ghost_base_p3__holdout__s0 (attempt 1, pid 47192, timeout 1080 s)
+[2026-11-01T13:07:20+00:00] done  ghost_base_p3__holdout__s0: final val acc 0.9287, 110.3 s
+[2026-11-01T13:07:20+00:00] start ghost_heavy_p3__holdout__s0 (attempt 1, pid 62116, timeout 1080 s)
+[2026-11-01T13:08:05+00:00] done  mbv2_base_p3__holdout__s0: final val acc 0.929, 154.5 s
+[2026-11-01T13:08:05+00:00] start shuffle_base_p3__holdout__s0 (attempt 1, pid 58144, timeout 1080 s)
+[2026-11-01T13:08:23+00:00] done  mbv2_heavy_p3__holdout__s0: final val acc 0.8992, 174.1 s
+[2026-11-01T13:08:23+00:00] start shuffle_heavy_p3__holdout__s0 (attempt 1, pid 48768, timeout 1080 s)
+[2026-11-01T13:09:23+00:00] done  shuffle_base_p3__holdout__s0: final val acc 0.9231, 69.2 s
+[2026-11-01T13:09:47+00:00] done  ghost_heavy_p3__holdout__s0: final val acc 0.8919, 139.6 s
+[2026-11-01T13:10:23+00:00] done  shuffle_heavy_p3__holdout__s0: final val acc 0.8787, 110.4 s
+[2026-11-01T13:10:23+00:00] finished: 12/12 runs completed

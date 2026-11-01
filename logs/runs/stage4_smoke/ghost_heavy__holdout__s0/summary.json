@@ -1,0 +1,102 @@
+{
+  "run_id": "ghost_heavy__holdout__s0",
+  "plan": "stage4_smoke",
+  "name": "ghost_heavy",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99857,
+  "final_val_acc": 0.8755,
+  "final_val_loss": 0.4072407722473145,
+  "final_val_acc_raw": 0.8761,
+  "best_val_acc": 0.8755,
+  "best_epoch": 3,
+  "final_train_loss": 1.4292499917570058,
+  "final_train_acc": 0.6423255441741357,
+  "n_epochs": 3,
+  "train_time_s": 113.4,
+  "time_per_epoch_s": 37.09,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e4ba79e+dirty",
+  "config_hash": "2809f338aa7e",
+  "finished_at": "2026-11-01T12:37:06+00:00",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.3
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 64,
+    "learning_rate": 0.1,
+    "optimizer": "sgd",
+    "weight_decay": 0.0005,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 1,
+    "label_smoothing": 0.1,
+    "augment": {
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5
+    },
+    "mix": "cutmix",
+    "ema": 0.999,
+    "num_workers": 3,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "ghost",
+    "recipe": {
+      "optimizer": "sgd",
+      "lr": 0.1,
+      "weight_decay": 0.0005,
+      "batch_size": 64,
+      "scheduler": "cosine",
+      "label_smoothing": 0.1,
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5,
+      "mix": "cutmix",
+      "ema": true,
+      "dropout": 0.3
+    },
+    "desc": "sgd lr 0.1 wd 0.0005, bs 64, cosine, ls 0.1, crop 4 + flip, trivial, erase 0.5, cutmix, ema, drop 0.3"
+  },
+  "reloaded_val_acc": 0.8755,
+  "reloaded_val_loss": 0.4072407722473145,
+  "val_acc_per_class": [
+    0.886,
+    0.982,
+    0.827,
+    0.871,
+    0.821,
+    0.892,
+    0.571,
+    0.964,
+    0.967,
+    0.974
+  ]
+}

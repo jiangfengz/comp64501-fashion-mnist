@@ -1,0 +1,59 @@
+{
+  "run_id": "shuffle_heavy_p2__holdout__s0",
+  "name": "shuffle_heavy_p2",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.3
+  },
+  "train": {
+    "n_epochs": 4,
+    "batch_size": 64,
+    "learning_rate": 0.1,
+    "optimizer": "sgd",
+    "weight_decay": 0.0005,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 1,
+    "label_smoothing": 0.1,
+    "augment": {
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5
+    },
+    "mix": "cutmix",
+    "ema": 0.999,
+    "num_workers": 2,
+    "amp": true,
+    "channels_last": false
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "cand": "shuffle",
+    "label": "heavy",
+    "parallel": 2
+  },
+  "plan": "stage4_speed"
+}

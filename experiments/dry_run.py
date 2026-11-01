@@ -23,8 +23,8 @@ def fake_acc(spec):
     def unit(text):
         return int(hashlib.sha256(text.encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
     model = json.dumps(spec['model'], sort_keys=True)
-    lr = spec['train'].get('learning_rate')
-    return 0.90 + 0.03 * unit(model) + 0.004 * unit(f'{lr}') + 0.002 * unit(f"{model}{spec['seed']}{spec['fold']}")
+    train = json.dumps(spec['train'], sort_keys=True)
+    return 0.90 + 0.03 * unit(model) + 0.004 * unit(train) + 0.002 * unit(f"{model}{train}{spec['seed']}{spec['fold']}")
 
 
 def fake_summary(spec):

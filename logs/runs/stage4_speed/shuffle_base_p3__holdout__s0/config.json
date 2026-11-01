@@ -1,0 +1,59 @@
+{
+  "run_id": "shuffle_base_p3__holdout__s0",
+  "name": "shuffle_base_p3",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 4,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.0,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.0
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 2,
+    "amp": true,
+    "channels_last": false
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "cand": "shuffle",
+    "label": "base",
+    "parallel": 3
+  },
+  "plan": "stage4_speed"
+}

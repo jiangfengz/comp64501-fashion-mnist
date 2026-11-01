@@ -1,0 +1,100 @@
+{
+  "run_id": "shuffle_base__holdout__s0",
+  "plan": "stage4_smoke",
+  "name": "shuffle_base",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99578,
+  "final_val_acc": 0.9174,
+  "final_val_loss": 0.229551999270916,
+  "final_val_acc_raw": 0.9174,
+  "best_val_acc": 0.9174,
+  "best_epoch": 3,
+  "final_train_loss": 0.2691635367197868,
+  "final_train_acc": 0.9024038461538462,
+  "n_epochs": 3,
+  "train_time_s": 57.7,
+  "time_per_epoch_s": 18.38,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e4ba79e+dirty",
+  "config_hash": "b2b5ed2a466b",
+  "finished_at": "2026-11-01T12:37:24+00:00",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.0,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.0
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 3,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "shuffle",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.01,
+      "weight_decay": 0.005,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "label_smoothing": 0.0,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.0,
+      "mix": "none",
+      "ema": false,
+      "dropout": 0.0
+    },
+    "desc": "adamw lr 0.01 wd 0.005, bs 128, onecycle, crop 2 + flip"
+  },
+  "reloaded_val_acc": 0.9174,
+  "reloaded_val_loss": 0.229551999270916,
+  "val_acc_per_class": [
+    0.866,
+    0.987,
+    0.877,
+    0.926,
+    0.899,
+    0.968,
+    0.719,
+    0.972,
+    0.982,
+    0.978
+  ]
+}

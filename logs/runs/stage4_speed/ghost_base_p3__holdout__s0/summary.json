@@ -1,0 +1,88 @@
+{
+  "run_id": "ghost_base_p3__holdout__s0",
+  "plan": "stage4_speed",
+  "name": "ghost_base_p3",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99857,
+  "final_val_acc": 0.9287,
+  "final_val_loss": 0.19690259993076326,
+  "final_val_acc_raw": 0.9287,
+  "best_val_acc": 0.9287,
+  "best_epoch": 4,
+  "final_train_loss": 0.22175735082381812,
+  "final_train_acc": 0.9210336538461539,
+  "n_epochs": 4,
+  "train_time_s": 110.3,
+  "time_per_epoch_s": 27.0,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e4ba79e+dirty",
+  "config_hash": "d57e6df42a43",
+  "finished_at": "2026-11-01T13:07:17+00:00",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 4,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.0,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.0
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 2,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "ghost",
+    "label": "base",
+    "parallel": 3
+  },
+  "reloaded_val_acc": 0.9287,
+  "reloaded_val_loss": 0.19690259993076326,
+  "val_acc_per_class": [
+    0.89,
+    0.988,
+    0.915,
+    0.946,
+    0.894,
+    0.975,
+    0.748,
+    0.975,
+    0.986,
+    0.97
+  ]
+}

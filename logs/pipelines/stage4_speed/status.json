@@ -1,0 +1,34 @@
+{
+  "plan": "stage4_speed",
+  "plan_file": "experiments\\plans\\stage4_speed.py",
+  "argv": [
+    "experiments\\plans\\stage4_speed.py",
+    "2"
+  ],
+  "task_name": "COMP64501-stage4_speed",
+  "pid": 44276,
+  "state": "finished",
+  "first_started_at": "2026-11-01T12:58:22+00:00",
+  "started_at": "2026-11-01T12:58:22+00:00",
+  "restarts": {},
+  "stage": "p3",
+  "stage_index": 1,
+  "n_stages": 2,
+  "done": 6,
+  "total": 6,
+  "failed": 0,
+  "running": [],
+  "stages_finished": [
+    "p2",
+    "p3"
+  ],
+  "message": "finished: 12/12 runs completed",
+  "last_heartbeat": "2026-11-01T13:10:23+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 12,
+    "completed": 12,
+    "missing": []
+  }
+}

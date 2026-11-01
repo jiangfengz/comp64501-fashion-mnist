@@ -1,0 +1,86 @@
+{
+  "run_id": "shuffle_heavy_p2__holdout__s0",
+  "plan": "stage4_speed",
+  "name": "shuffle_heavy_p2",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99578,
+  "final_val_acc": 0.8889,
+  "final_val_loss": 0.3797639012336731,
+  "final_val_acc_raw": 0.8899,
+  "best_val_acc": 0.8889,
+  "best_epoch": 4,
+  "final_train_loss": 1.4011100739736715,
+  "final_train_acc": 0.6565300896286812,
+  "n_epochs": 4,
+  "train_time_s": 108.5,
+  "time_per_epoch_s": 26.49,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e4ba79e+dirty",
+  "config_hash": "87309cd5fcc5",
+  "finished_at": "2026-11-01T13:05:17+00:00",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.3
+  },
+  "train": {
+    "n_epochs": 4,
+    "batch_size": 64,
+    "learning_rate": 0.1,
+    "optimizer": "sgd",
+    "weight_decay": 0.0005,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 1,
+    "label_smoothing": 0.1,
+    "augment": {
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5
+    },
+    "mix": "cutmix",
+    "ema": 0.999,
+    "num_workers": 2,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "shuffle",
+    "label": "heavy",
+    "parallel": 2
+  },
+  "reloaded_val_acc": 0.8889,
+  "reloaded_val_loss": 0.3797639012336731,
+  "val_acc_per_class": [
+    0.897,
+    0.983,
+    0.878,
+    0.897,
+    0.838,
+    0.911,
+    0.561,
+    0.97,
+    0.977,
+    0.977
+  ]
+}

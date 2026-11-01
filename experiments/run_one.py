@@ -118,6 +118,8 @@ def run(run_dir):
         'params': n_params,
         'final_val_acc': val_acc[-1] if len(val_idx) else None,
         'final_val_loss': history['val_loss'][-1] if len(val_idx) else None,
+        # with EMA, val_acc is the averaged weights' accuracy and val_acc_raw the trained weights'
+        'final_val_acc_raw': history['val_acc_raw'][-1] if len(val_idx) else None,
         'best_val_acc': max(val_acc) if len(val_idx) else None,
         'best_epoch': best_epoch,
         'final_train_loss': history['train_loss'][-1],

@@ -1,0 +1,33 @@
+{
+  "plan": "stage4_smoke",
+  "plan_file": "experiments\\plans\\stage4_smoke.py",
+  "argv": [
+    "experiments\\plans\\stage4_smoke.py",
+    "2"
+  ],
+  "task_name": "COMP64501-stage4_smoke",
+  "pid": 44120,
+  "state": "finished",
+  "first_started_at": "2026-11-01T12:32:45+00:00",
+  "started_at": "2026-11-01T12:32:45+00:00",
+  "restarts": {},
+  "stage": "smoke",
+  "stage_index": 0,
+  "n_stages": 1,
+  "done": 6,
+  "total": 6,
+  "failed": 0,
+  "running": [],
+  "stages_finished": [
+    "smoke"
+  ],
+  "message": "finished: 6/6 runs completed",
+  "last_heartbeat": "2026-11-01T12:38:46+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 6,
+    "completed": 6,
+    "missing": []
+  }
+}

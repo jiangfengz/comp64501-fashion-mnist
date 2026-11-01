@@ -1,0 +1,15 @@
+[2026-11-01T12:32:45+00:00] orchestrator started (pid 44120), plan stage4_smoke
+[2026-11-01T12:32:45+00:00] stage smoke: 6 runs planned, 0 already done, 0 failed before, 6 to run, parallel 2
+[2026-11-01T12:32:45+00:00] start mbv2_base__holdout__s0 (attempt 1, pid 50484, timeout 900 s)
+[2026-11-01T12:32:45+00:00] start mbv2_heavy__holdout__s0 (attempt 1, pid 62868, timeout 900 s)
+[2026-11-01T12:34:54+00:00] done  mbv2_base__holdout__s0: final val acc 0.928, 119.0 s
+[2026-11-01T12:34:54+00:00] start ghost_base__holdout__s0 (attempt 1, pid 50976, timeout 900 s)
+[2026-11-01T12:35:06+00:00] done  mbv2_heavy__holdout__s0: final val acc 0.8881, 132.5 s
+[2026-11-01T12:35:06+00:00] start ghost_heavy__holdout__s0 (attempt 1, pid 47024, timeout 900 s)
+[2026-11-01T12:36:21+00:00] done  ghost_base__holdout__s0: final val acc 0.9226, 78.6 s
+[2026-11-01T12:36:21+00:00] start shuffle_base__holdout__s0 (attempt 1, pid 42624, timeout 900 s)
+[2026-11-01T12:37:09+00:00] done  ghost_heavy__holdout__s0: final val acc 0.8755, 113.4 s
+[2026-11-01T12:37:09+00:00] start shuffle_heavy__holdout__s0 (attempt 1, pid 61664, timeout 900 s)
+[2026-11-01T12:37:27+00:00] done  shuffle_base__holdout__s0: final val acc 0.9174, 57.7 s
+[2026-11-01T12:38:45+00:00] done  shuffle_heavy__holdout__s0: final val acc 0.8707, 87.1 s
+[2026-11-01T12:38:46+00:00] finished: 6/6 runs completed

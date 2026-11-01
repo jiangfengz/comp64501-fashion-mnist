@@ -1,0 +1,102 @@
+{
+  "run_id": "mbv2_base__holdout__s0",
+  "plan": "stage4_smoke",
+  "name": "mbv2_base",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 98450,
+  "final_val_acc": 0.928,
+  "final_val_loss": 0.20230792611837387,
+  "final_val_acc_raw": 0.928,
+  "best_val_acc": 0.928,
+  "best_epoch": 3,
+  "final_train_loss": 0.23790858819698676,
+  "final_train_acc": 0.9131009615384615,
+  "n_epochs": 3,
+  "train_time_s": 119.0,
+  "time_per_epoch_s": 38.84,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e4ba79e+dirty",
+  "config_hash": "29d704382138",
+  "finished_at": "2026-11-01T12:34:51+00:00",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      20,
+      28,
+      42
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "activation": "relu6",
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.0,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.0
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 3,
+    "amp": true,
+    "channels_last": true
+  },
+  "tags": {
+    "cand": "mbv2",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.01,
+      "weight_decay": 0.005,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "label_smoothing": 0.0,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.0,
+      "mix": "none",
+      "ema": false,
+      "dropout": 0.0
+    },
+    "desc": "adamw lr 0.01 wd 0.005, bs 128, onecycle, crop 2 + flip"
+  },
+  "reloaded_val_acc": 0.928,
+  "reloaded_val_loss": 0.20230625420808793,
+  "val_acc_per_class": [
+    0.876,
+    0.989,
+    0.918,
+    0.931,
+    0.874,
+    0.966,
+    0.787,
+    0.968,
+    0.987,
+    0.984
+  ]
+}

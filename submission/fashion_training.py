@@ -57,7 +57,12 @@ def train_fashion_model(fashion_mnist,
                         amp=False,
                         eval_batch_size=1000,
                         epoch_callback=None,
-                        verbose=True):
+                        verbose=True,
+                        mix=None,
+                        mix_alpha=None,
+                        mix_prob=0.5,
+                        ema=None,
+                        channels_last=False):
     """
     You can modify the contents of this function as needed, but DO NOT CHANGE the arguments,
     the function name, or the return value when return_state_dict_only=True, as this will be called during marking!
@@ -72,10 +77,20 @@ def train_fashion_model(fashion_mnist,
       scheduler: None (constant), 'onecycle' or 'cosine' (linear warmup for warmup_epochs, then cosine to 0).
       label_smoothing: for the training loss only; validation loss is plain cross-entropy.
       augment: None (DEFAULT_AUGMENT), a preset name from AUGMENT_PRESETS, or a dict (see get_transforms).
+      mix: None (off), 'mixup' or 'cutmix', applied to whole training batches.
+      mix_alpha: Beta(alpha, alpha) parameter; None uses 0.2 for MixUp and 1.0 for CutMix.
+      mix_prob: probability of mixing each batch (0.5 by default).
+      ema: None (off) or a decay in (0, 1); validation and returned weights use the moving average.
+          val_loss_raw and val_acc_raw always record the trained model's validation metrics.
+      channels_last: use channels-last memory format for the models and input batches (speed only).
       num_workers, amp, eval_batch_size: speed only (DataLoader processes, bfloat16 autocast on the GPU).
       epoch_callback: called after every epoch with a dict of that epoch's metrics.
     With return_state_dict_only=False, returns (state_dict, history), history being per-epoch lists.
     """
+    mix_alpha = engine.resolve_mix(mix, mix_alpha, mix_prob)
+    if ema is not None and not 0 < ema < 1:
+        raise ValueError('ema must be between 0 and 1 (exclusive).')
+
     # Optionally fix the random seed, so that results can be repeated
     if seed is not None:
         engine.set_seed(seed)
@@ -121,22 +136,34 @@ def train_fashion_model(fashion_mnist,
     # Initialize model, loss function, and optimizer
     model = Net(**(model_kwargs or {}))
     model.to(device)
+    if channels_last:
+        model.to(memory_format=torch.channels_last)
+    model_ema = engine.ModelEMA(model, ema) if ema is not None else None
     criterion = torch.nn.CrossEntropyLoss(label_smoothing=label_smoothing).to(device)
     eval_criterion = torch.nn.CrossEntropyLoss().to(device)
     opt = make_optimizer(model, optimizer, learning_rate, weight_decay, momentum)
     sched = make_scheduler(opt, scheduler, learning_rate, n_epochs, len(train_loader), warmup_epochs)
 
     # Training loop
-    history = {key: [] for key in ('epoch', 'lr', 'train_loss', 'train_acc', 'val_loss', 'val_acc', 'epoch_time')}
+    history = {key: [] for key in ('epoch', 'lr', 'train_loss', 'train_acc', 'val_loss', 'val_acc',
+                                  'val_loss_raw', 'val_acc_raw', 'epoch_time')}
     for epoch in range(1, n_epochs + 1):
         start = time.perf_counter()
         lr = opt.param_groups[0]['lr']
-        train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp)
+        train_loss, train_acc = engine.train(model, train_loader, criterion, opt, device, sched, amp,
+                                             mix=mix, mix_alpha=mix_alpha, mix_prob=mix_prob,
+                                             ema=model_ema, channels_last=channels_last)
         val_loss, val_acc = float('nan'), float('nan')
         if val_loader is not None:
-            val_loss, val_acc = engine.evaluate(model, val_loader, eval_criterion, device, amp)
+            val_loss, val_acc = engine.evaluate(model, val_loader, eval_criterion, device, amp,
+                                                channels_last=channels_last)
+        val_loss_raw, val_acc_raw = val_loss, val_acc
+        if val_loader is not None and model_ema is not None:
+            val_loss, val_acc = engine.evaluate(model_ema.model, val_loader, eval_criterion, device, amp,
+                                                channels_last=channels_last)
         row = {'epoch': epoch, 'lr': lr, 'train_loss': train_loss, 'train_acc': train_acc,
-               'val_loss': val_loss, 'val_acc': val_acc, 'epoch_time': time.perf_counter() - start}
+               'val_loss': val_loss, 'val_acc': val_acc, 'val_loss_raw': val_loss_raw,
+               'val_acc_raw': val_acc_raw, 'epoch_time': time.perf_counter() - start}
         for key, value in row.items():
             history[key].append(value)
         if verbose:
@@ -146,7 +173,8 @@ def train_fashion_model(fashion_mnist,
             epoch_callback(row)
 
     # Return the model's state_dict (weights) - DO NOT CHANGE THIS
-    state_dict = {name: tensor.detach().cpu() for name, tensor in model.state_dict().items()}
+    saved_model = model_ema.model if model_ema is not None else model
+    state_dict = {name: tensor.detach().cpu().contiguous() for name, tensor in saved_model.state_dict().items()}
     if return_state_dict_only:
         return state_dict
     # Add whatever else you want to return here - return_state_dict_only=True will be enforced at runtime

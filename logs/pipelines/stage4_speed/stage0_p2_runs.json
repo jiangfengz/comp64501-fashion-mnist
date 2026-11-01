@@ -1,0 +1,370 @@
+[
+  {
+    "run_id": "mbv2_base_p2__holdout__s0",
+    "name": "mbv2_base_p2",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.0
+    },
+    "train": {
+      "n_epochs": 4,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.0,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.0
+      },
+      "mix": null,
+      "ema": null,
+      "num_workers": 2,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "label": "base",
+      "parallel": 2
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "mbv2_heavy_p2__holdout__s0",
+    "name": "mbv2_heavy_p2",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.3
+    },
+    "train": {
+      "n_epochs": 4,
+      "batch_size": 64,
+      "learning_rate": 0.1,
+      "optimizer": "sgd",
+      "weight_decay": 0.0005,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1,
+      "augment": {
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": "trivial",
+        "erasing": 0.5
+      },
+      "mix": "cutmix",
+      "ema": 0.999,
+      "num_workers": 2,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "label": "heavy",
+      "parallel": 2
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "ghost_base_p2__holdout__s0",
+    "name": "ghost_base_p2",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.0
+    },
+    "train": {
+      "n_epochs": 4,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.0,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.0
+      },
+      "mix": null,
+      "ema": null,
+      "num_workers": 2,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "label": "base",
+      "parallel": 2
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "ghost_heavy_p2__holdout__s0",
+    "name": "ghost_heavy_p2",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.3
+    },
+    "train": {
+      "n_epochs": 4,
+      "batch_size": 64,
+      "learning_rate": 0.1,
+      "optimizer": "sgd",
+      "weight_decay": 0.0005,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1,
+      "augment": {
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": "trivial",
+        "erasing": 0.5
+      },
+      "mix": "cutmix",
+      "ema": 0.999,
+      "num_workers": 2,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "label": "heavy",
+      "parallel": 2
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "shuffle_base_p2__holdout__s0",
+    "name": "shuffle_base_p2",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.0
+    },
+    "train": {
+      "n_epochs": 4,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "adamw",
+      "weight_decay": 0.005,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.0,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.0
+      },
+      "mix": null,
+      "ema": null,
+      "num_workers": 2,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "label": "base",
+      "parallel": 2
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  },
+  {
+    "run_id": "shuffle_heavy_p2__holdout__s0",
+    "name": "shuffle_heavy_p2",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.3
+    },
+    "train": {
+      "n_epochs": 4,
+      "batch_size": 64,
+      "learning_rate": 0.1,
+      "optimizer": "sgd",
+      "weight_decay": 0.0005,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1,
+      "augment": {
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": "trivial",
+        "erasing": 0.5
+      },
+      "mix": "cutmix",
+      "ema": 0.999,
+      "num_workers": 2,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "label": "heavy",
+      "parallel": 2
+    },
+    "expected_minutes": 6,
+    "timeout_s": 1080
+  }
+]

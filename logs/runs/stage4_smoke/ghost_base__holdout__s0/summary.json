@@ -1,0 +1,102 @@
+{
+  "run_id": "ghost_base__holdout__s0",
+  "plan": "stage4_smoke",
+  "name": "ghost_base",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99857,
+  "final_val_acc": 0.9226,
+  "final_val_loss": 0.2157736673951149,
+  "final_val_acc_raw": 0.9226,
+  "best_val_acc": 0.9226,
+  "best_epoch": 3,
+  "final_train_loss": 0.2515143835009673,
+  "final_train_acc": 0.90859375,
+  "n_epochs": 3,
+  "train_time_s": 78.6,
+  "time_per_epoch_s": 25.4,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e4ba79e+dirty",
+  "config_hash": "8e6e491bb908",
+  "finished_at": "2026-11-01T12:36:19+00:00",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.0,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.0
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 3,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "ghost",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.01,
+      "weight_decay": 0.005,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "label_smoothing": 0.0,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.0,
+      "mix": "none",
+      "ema": false,
+      "dropout": 0.0
+    },
+    "desc": "adamw lr 0.01 wd 0.005, bs 128, onecycle, crop 2 + flip"
+  },
+  "reloaded_val_acc": 0.9226,
+  "reloaded_val_loss": 0.2157736673951149,
+  "val_acc_per_class": [
+    0.871,
+    0.99,
+    0.915,
+    0.92,
+    0.868,
+    0.966,
+    0.764,
+    0.969,
+    0.986,
+    0.977
+  ]
+}

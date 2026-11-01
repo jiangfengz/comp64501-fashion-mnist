@@ -1,0 +1,100 @@
+{
+  "run_id": "shuffle_heavy__holdout__s0",
+  "plan": "stage4_smoke",
+  "name": "shuffle_heavy",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99578,
+  "final_val_acc": 0.8707,
+  "final_val_loss": 0.41548357009887693,
+  "final_val_acc_raw": 0.8731,
+  "best_val_acc": 0.8707,
+  "best_epoch": 3,
+  "final_train_loss": 1.4574191907609166,
+  "final_train_acc": 0.6238196222791293,
+  "n_epochs": 3,
+  "train_time_s": 87.1,
+  "time_per_epoch_s": 28.2,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "e4ba79e+dirty",
+  "config_hash": "4da8bfbc75fc",
+  "finished_at": "2026-11-01T12:38:42+00:00",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.3
+  },
+  "train": {
+    "n_epochs": 3,
+    "batch_size": 64,
+    "learning_rate": 0.1,
+    "optimizer": "sgd",
+    "weight_decay": 0.0005,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 1,
+    "label_smoothing": 0.1,
+    "augment": {
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5
+    },
+    "mix": "cutmix",
+    "ema": 0.999,
+    "num_workers": 3,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "shuffle",
+    "recipe": {
+      "optimizer": "sgd",
+      "lr": 0.1,
+      "weight_decay": 0.0005,
+      "batch_size": 64,
+      "scheduler": "cosine",
+      "label_smoothing": 0.1,
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "trivial",
+      "erasing": 0.5,
+      "mix": "cutmix",
+      "ema": true,
+      "dropout": 0.3
+    },
+    "desc": "sgd lr 0.1 wd 0.0005, bs 64, cosine, ls 0.1, crop 4 + flip, trivial, erase 0.5, cutmix, ema, drop 0.3"
+  },
+  "reloaded_val_acc": 0.8707,
+  "reloaded_val_loss": 0.41548357009887693,
+  "val_acc_per_class": [
+    0.88,
+    0.979,
+    0.858,
+    0.882,
+    0.833,
+    0.9,
+    0.462,
+    0.973,
+    0.975,
+    0.965
+  ]
+}
