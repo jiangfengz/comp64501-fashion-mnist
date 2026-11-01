@@ -45,6 +45,16 @@ def run_for(cand, recipe, epochs, seed, stage, **tags):
                           'desc': space.describe(recipe), **tags})
 
 
+def interleave(groups):
+    """Round-robin merge of per-candidate run lists, so the runs sharing the GPU are usually different models: three
+    MobileNetV2 runs at once took 25-31 s per epoch each, against 14-19 s next to a GhostNet and a ShuffleNetV2.
+    The order within each candidate (and so every hook's input) is unchanged."""
+    out = []
+    for i in range(max((len(g) for g in groups), default=0)):
+        out += [g[i] for g in groups if i < len(g)]
+    return out
+
+
 def results(ctx, stages):
     """(spec, summary or None) of every planned run of the given stages, in a fixed order."""
     return [(spec, ctx.summary(spec)) for stage in stages for spec in ctx.specs(stage)]
@@ -78,16 +88,16 @@ def seed0_trials(ctx, cand, stages):
 
 def search_runs(round_index):
     def runs(ctx):
-        out = []
+        groups = []
         earlier = SEARCH_STAGES[:round_index]
         for i, cand in enumerate(CANDS):
             fixed = [space.BASELINE, space.MODERN] if round_index == 0 else []
             proposals = space.propose(seed0_trials(ctx, cand, earlier), ROUNDS[round_index],
                                       seed=64501 + 100 * round_index + i, fixed=fixed, n_startup=N_STARTUP)
-            out += [run_for(cand, recipe, SEARCH_EPOCHS, 0, f'search{round_index}', trial_round=round_index,
-                            baseline=space.recipe_key(recipe) == space.recipe_key(space.BASELINE))
-                    for recipe in proposals]
-        return out
+            groups.append([run_for(cand, recipe, SEARCH_EPOCHS, 0, f'search{round_index}', trial_round=round_index,
+                                   baseline=space.recipe_key(recipe) == space.recipe_key(space.BASELINE))
+                           for recipe in proposals])
+        return interleave(groups)
     return runs
 
 
@@ -105,8 +115,9 @@ def search_summary(ctx):
 
 # ---- confirm -----------------------------------------------------------------------------------------------
 def confirm_runs(ctx):
-    runs = []
+    groups = []
     for cand in CANDS:
+        runs = []
         done = [t for t in seed0_trials(ctx, cand, SEARCH_STAGES) if t[1] is not None]
         done.sort(key=lambda t: (-t[1], space.recipe_id(t[0])))
         top = [r for r, _ in done[:TOP_CONFIRM]]
@@ -114,7 +125,8 @@ def confirm_runs(ctx):
             top.append(space.BASELINE)   # stage 3's recipe at 60 epochs: what the search bought
         for rank, recipe in enumerate(top):
             runs += [run_for(cand, recipe, SEARCH_EPOCHS, seed, 'confirm', rank=rank) for seed in SEEDS]
-    return runs
+        groups.append(runs)
+    return interleave(groups)
 
 
 def summarise_confirm(ctx):
@@ -168,10 +180,10 @@ def ablation_runs(ctx):
 
 # ---- long training -----------------------------------------------------------------------------------------
 def long_runs(ctx):
-    runs = []
-    for cand, row in sorted(best_recipes(ctx).items()):
-        runs += [run_for(cand, row['recipe'], epochs, seed, 'long') for epochs in LONG_EPOCHS for seed in SEEDS]
-    return runs
+    # longest runs first, so the stage does not end with one long run alone on the GPU
+    groups = [[run_for(cand, row['recipe'], epochs, seed, 'long') for epochs in sorted(LONG_EPOCHS, reverse=True)
+               for seed in SEEDS] for cand, row in sorted(best_recipes(ctx).items())]
+    return interleave(groups)
 
 
 def summarise_long(ctx):
