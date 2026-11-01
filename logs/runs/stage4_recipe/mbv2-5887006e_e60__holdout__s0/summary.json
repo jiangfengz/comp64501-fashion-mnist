@@ -1,0 +1,108 @@
+{
+  "run_id": "mbv2-5887006e_e60__holdout__s0",
+  "plan": "stage4_recipe",
+  "name": "mbv2-5887006e_e60",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 98450,
+  "final_val_acc": 0.949,
+  "final_val_loss": 0.18614028990268708,
+  "final_val_acc_raw": 0.949,
+  "best_val_acc": 0.9495,
+  "best_epoch": 54,
+  "final_train_loss": 0.03847845517672025,
+  "final_train_acc": 0.9869391025641026,
+  "n_epochs": 60,
+  "train_time_s": 1568.0,
+  "time_per_epoch_s": 26.09,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "0da52d2+dirty",
+  "config_hash": "202278ccd409",
+  "finished_at": "2026-11-01T13:45:25+00:00",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      20,
+      28,
+      42
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "activation": "relu6",
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.0,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.0
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": true
+  },
+  "tags": {
+    "cand": "mbv2",
+    "family": "mobilenetv2",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.01,
+      "weight_decay": 0.005,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "label_smoothing": 0.0,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.0,
+      "mix": "none",
+      "ema": false,
+      "dropout": 0.0
+    },
+    "recipe_id": "5887006e",
+    "epochs": 60,
+    "stage": "search0",
+    "desc": "adamw lr 0.01 wd 0.005, bs 128, onecycle, crop 2 + flip",
+    "trial_round": 0,
+    "baseline": true
+  },
+  "reloaded_val_acc": 0.949,
+  "reloaded_val_loss": 0.18613072484731674,
+  "val_acc_per_class": [
+    0.914,
+    0.993,
+    0.926,
+    0.95,
+    0.932,
+    0.984,
+    0.839,
+    0.981,
+    0.995,
+    0.976
+  ]
+}

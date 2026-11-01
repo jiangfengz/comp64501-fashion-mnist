@@ -1,0 +1,108 @@
+{
+  "run_id": "ghost-d863a9c0_e60__holdout__s0",
+  "plan": "stage4_recipe",
+  "name": "ghost-d863a9c0_e60",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99857,
+  "final_val_acc": 0.9531,
+  "final_val_loss": 0.21057832688093187,
+  "final_val_acc_raw": 0.9536,
+  "best_val_acc": 0.9537,
+  "best_epoch": 54,
+  "final_train_loss": 0.5789458446013622,
+  "final_train_acc": 0.9706530448717948,
+  "n_epochs": 60,
+  "train_time_s": 1538.2,
+  "time_per_epoch_s": 25.58,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "0da52d2+dirty",
+  "config_hash": "e735efb55e6d",
+  "finished_at": "2026-11-01T14:11:12+00:00",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adamw",
+    "weight_decay": 0.005,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.1,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.25
+    },
+    "mix": null,
+    "ema": 0.999,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "ghost",
+    "family": "ghostnet",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.01,
+      "weight_decay": 0.005,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "label_smoothing": 0.1,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.25,
+      "mix": "none",
+      "ema": true,
+      "dropout": 0.0
+    },
+    "recipe_id": "d863a9c0",
+    "epochs": 60,
+    "stage": "search0",
+    "desc": "adamw lr 0.01 wd 0.005, bs 128, onecycle, ls 0.1, crop 2 + flip, erase 0.25, ema",
+    "trial_round": 0,
+    "baseline": false
+  },
+  "reloaded_val_acc": 0.9531,
+  "reloaded_val_loss": 0.21057832688093187,
+  "val_acc_per_class": [
+    0.922,
+    0.996,
+    0.938,
+    0.957,
+    0.936,
+    0.989,
+    0.836,
+    0.985,
+    0.996,
+    0.976
+  ]
+}
