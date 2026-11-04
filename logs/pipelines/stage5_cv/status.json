@@ -1,0 +1,44 @@
+{
+  "plan": "stage5_cv",
+  "plan_file": "experiments\\plans\\stage5_cv.py",
+  "argv": [
+    "experiments\\plans\\stage5_cv.py",
+    "3"
+  ],
+  "task_name": "COMP64501-stage5_cv",
+  "pid": 30276,
+  "pid_create_time": 1793763323.5306969,
+  "attempt_id": "b953b3adfb5b43cebe74e83f7156899d",
+  "state": "finished",
+  "desired_state": "running",
+  "recovering_since": null,
+  "watchdog_restarts": {},
+  "claude_retries": {},
+  "first_started_at": "2026-11-04T03:35:23+00:00",
+  "started_at": "2026-11-04T03:35:23+00:00",
+  "last_heartbeat": "2026-11-04T21:13:56+00:00",
+  "last_progress_at": "2026-11-04T21:11:55+00:00",
+  "progress": {},
+  "stage": "report",
+  "stage_index": 2,
+  "n_stages": 3,
+  "stages_finished": [
+    "cv",
+    "seeds",
+    "report"
+  ],
+  "audit": {
+    "planned": 45,
+    "completed": 45,
+    "missing": []
+  },
+  "done": 0,
+  "total": 0,
+  "failed": 0,
+  "running": [],
+  "queued": 0,
+  "eta_minutes": null,
+  "eta": null,
+  "message": "finished: 45/45 runs completed",
+  "reason": ""
+}

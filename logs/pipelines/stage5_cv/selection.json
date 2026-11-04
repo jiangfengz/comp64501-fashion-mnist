@@ -1,0 +1,85 @@
+{
+  "rule": "highest 5-fold mean of final_val_acc, seed 0; ties go to the simpler one",
+  "ranking": [
+    {
+      "name": "ghost-b8de1dae_e120",
+      "mean": 0.9532166666666667,
+      "std": 0.0021965882636489045,
+      "per_fold": [
+        0.9509166666666666,
+        0.95525,
+        0.95075,
+        0.9544166666666667,
+        0.95475
+      ],
+      "mean_raw": 0.95305,
+      "params": 99857,
+      "desc": "adamw lr 0.00308 wd 0.0955, bs 64, cosine, ls 0.022, crop 2 + flip, erase 0.283, mixup, ema, drop 0.011"
+    },
+    {
+      "name": "mbv2-e3416c4c_e200",
+      "mean": 0.9530333333333335,
+      "std": 0.0018424018140580744,
+      "per_fold": [
+        0.9520833333333333,
+        0.95375,
+        0.9504166666666667,
+        0.9536666666666667,
+        0.95525
+      ],
+      "mean_raw": 0.95285,
+      "params": 98450,
+      "desc": "sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, ema, drop 0.121"
+    },
+    {
+      "name": "shuffle-b3a5f97b_e200",
+      "mean": 0.9524000000000001,
+      "std": 0.001948468059214152,
+      "per_fold": [
+        0.9493333333333334,
+        0.9519166666666666,
+        0.9529166666666666,
+        0.9545,
+        0.9533333333333334
+      ],
+      "mean_raw": 0.9525333333333335,
+      "params": 99578,
+      "desc": "adamw lr 0.0142 wd 0.0225, bs 128, onecycle, ls 0.139, crop 2 + flip, erase 0.367, ema, drop 0.025"
+    },
+    {
+      "name": "ghost-2f852c3d_e120",
+      "mean": 0.9521666666666666,
+      "std": 0.002365110991053066,
+      "per_fold": [
+        0.9499166666666666,
+        0.95325,
+        0.9495,
+        0.9531666666666667,
+        0.955
+      ],
+      "mean_raw": 0.9525,
+      "params": 99857,
+      "desc": "adamw lr 0.0173 wd 0.0144, bs 128, cosine, ls 0.013, crop 1 + flip, erase 0.293, ema, drop 0.064"
+    },
+    {
+      "name": "mbv2-d863a9c0_e120",
+      "mean": 0.9521000000000001,
+      "std": 0.002535443200354194,
+      "per_fold": [
+        0.948,
+        0.9525,
+        0.9516666666666667,
+        0.95425,
+        0.9540833333333333
+      ],
+      "mean_raw": 0.9520333333333333,
+      "params": 98450,
+      "desc": "adamw lr 0.01 wd 0.005, bs 128, onecycle, ls 0.1, crop 2 + flip, erase 0.25, ema"
+    }
+  ],
+  "excluded": [],
+  "top2": [
+    "ghost-b8de1dae_e120",
+    "mbv2-e3416c4c_e200"
+  ]
+}

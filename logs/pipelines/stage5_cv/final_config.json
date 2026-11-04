@@ -1,0 +1,140 @@
+{
+  "rule": "1. Rank by the 5-fold mean of final_val_acc. The two best go to 'seeds'.\n2. After 'seeds' compare the two on the mean over folds and seeds. A tie is a gap smaller than one standard deviation of\n   the per-fold paired differences (folds are shared, so fold difficulty is not noise between the configurations; the\n   plain fold std of about 0.3 points would call almost anything a tie). A tie goes to the earlier one in SIMPLICITY.\n3. EMA is kept only if its mean gain over the winner's 15 pairs exceeds one standard deviation of those pairs.\n4. The final number of epochs is the length that was cross-validated. The lengths were compared in stage 4 (60 / 120 /\n   200 epochs, 3 seeds, hold-out); curves under a OneCycle or cosine schedule cannot pick a length, because stopping\n   early is a different schedule from training for fewer epochs. The report shows the curves to check the end is flat.",
+  "name": "mbv2-e3416c4c_e200",
+  "cand": "mbv2",
+  "epochs": 200,
+  "reason": "tie (gap 0.015 points < paired std 0.124): the simpler one",
+  "recipe": {
+    "optimizer": "sgd",
+    "lr": 0.0204,
+    "weight_decay": 0.00195,
+    "batch_size": 128,
+    "scheduler": "onecycle",
+    "label_smoothing": 0.066,
+    "crop_padding": 2,
+    "hflip": true,
+    "auto": "none",
+    "erasing": 0.262,
+    "mix": "none",
+    "ema": false,
+    "dropout": 0.121
+  },
+  "desc": "sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, drop 0.121",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      20,
+      28,
+      42
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "activation": "relu6",
+    "dropout": 0.121
+  },
+  "train": {
+    "n_epochs": 200,
+    "batch_size": 128,
+    "learning_rate": 0.0204,
+    "optimizer": "sgd",
+    "weight_decay": 0.00195,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.066,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.262
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": true
+  },
+  "params": 98450,
+  "cv": {
+    "mean": 0.9530222222222221,
+    "std_folds": 0.0014239193433254278,
+    "per_fold": [
+      0.9514166666666667,
+      0.9535833333333333,
+      0.9516666666666667,
+      0.9537222222222222,
+      0.9547222222222222
+    ],
+    "n_runs": 15,
+    "weights": "raw"
+  },
+  "comparison": {
+    "first": {
+      "name": "mbv2-e3416c4c_e200",
+      "mean": 0.9531500000000002,
+      "std_folds": 0.001294068853473728,
+      "std_seeds": 0.00037230513172819304,
+      "per_fold": [
+        0.9520277777777778,
+        0.9536944444444444,
+        0.9515555555555556,
+        0.9538888888888889,
+        0.9545833333333333
+      ],
+      "per_seed": [
+        0.9530333333333335,
+        0.9535666666666668,
+        0.95285
+      ],
+      "params": 98450,
+      "desc": "sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, ema, drop 0.121"
+    },
+    "second": {
+      "name": "ghost-b8de1dae_e120",
+      "mean": 0.953,
+      "std_folds": 0.0024118726395955087,
+      "std_seeds": 0.00019649710204250497,
+      "per_fold": [
+        0.9498888888888889,
+        0.9539722222222222,
+        0.9510833333333334,
+        0.9544166666666666,
+        0.9556388888888888
+      ],
+      "per_seed": [
+        0.9532166666666667,
+        0.9529500000000001,
+        0.9528333333333334
+      ],
+      "params": 99857,
+      "desc": "adamw lr 0.00308 wd 0.0955, bs 64, cosine, ls 0.022, crop 2 + flip, erase 0.283, mixup, ema, drop 0.011"
+    },
+    "gap": 0.00015000000000002788,
+    "paired_std": 0.0012404885039350474,
+    "tie": true,
+    "per_fold_diffs": [
+      0.0021388888888889124,
+      -0.0002777777777778212,
+      0.0004722222222222072,
+      -0.0005277777777776826,
+      -0.0010555555555554763
+    ]
+  },
+  "ema": {
+    "keep": false,
+    "mean_gain": 0.0001277777777777785,
+    "std": 0.0004606184019004403,
+    "n_pairs": 15
+  }
+}

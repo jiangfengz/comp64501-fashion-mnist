@@ -1,0 +1,80 @@
+{
+  "run_id": "ghost-2f852c3d_e120__cv3__s0",
+  "name": "ghost-2f852c3d_e120",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.064
+  },
+  "train": {
+    "n_epochs": 120,
+    "batch_size": 128,
+    "learning_rate": 0.0173,
+    "optimizer": "adamw",
+    "weight_decay": 0.0144,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 6,
+    "label_smoothing": 0.013,
+    "augment": {
+      "crop_padding": 1,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.293
+    },
+    "mix": null,
+    "ema": 0.999,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "split": "cv",
+  "fold": 3,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "cand": "ghost",
+    "family": "ghostnet",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.0173,
+      "weight_decay": 0.0144,
+      "batch_size": 128,
+      "scheduler": "cosine",
+      "label_smoothing": 0.013,
+      "crop_padding": 1,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.293,
+      "mix": "none",
+      "ema": true,
+      "dropout": 0.064
+    },
+    "recipe_id": "2f852c3d",
+    "epochs": 120,
+    "stage": "cv",
+    "source": "mid-range recipe from the stage 4 search",
+    "desc": "adamw lr 0.0173 wd 0.0144, bs 128, cosine, ls 0.013, crop 1 + flip, erase 0.293, ema, drop 0.064"
+  },
+  "plan": "stage5_cv"
+}

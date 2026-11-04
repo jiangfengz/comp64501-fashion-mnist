@@ -1,0 +1,119 @@
+{
+  "run_id": "ghost-2f852c3d_e120__cv4__s0",
+  "plan": "stage5_cv",
+  "name": "ghost-2f852c3d_e120",
+  "split": "cv",
+  "fold": 4,
+  "seed": 0,
+  "params": 99857,
+  "final_val_acc": 0.955,
+  "final_val_loss": 0.14979625307023525,
+  "final_val_acc_raw": 0.95475,
+  "best_val_acc": 0.9563333333333334,
+  "best_epoch": 97,
+  "final_train_loss": 0.14833938598632812,
+  "final_train_acc": 0.9831666666666666,
+  "n_epochs": 120,
+  "train_time_s": 2949.7,
+  "time_per_epoch_s": 24.55,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "07a44fa+dirty",
+  "config_hash": "dde161685772",
+  "finished_at": "2026-11-04T12:19:04+00:00",
+  "fingerprint": {
+    "code": "d31eb4f0488b6f0c02a102c2c6b37b7ec3480673c9beb2420bbc659be25ba84a",
+    "data": "bece43f17363a68cde7ce7f5ba09637847adc761434898df3acc233358d5506c",
+    "deps": {
+      "python": "3.12.12",
+      "torch": "2.14.1+cu126",
+      "torchvision": "0.29.1+cu126",
+      "numpy": "2.3.4",
+      "scikit-learn": "1.7.2"
+    },
+    "digest": "3ae0ce8a898707b97ad46fa2be1455844d76c55953cb7187fd78ae2a6094035c"
+  },
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.064
+  },
+  "train": {
+    "n_epochs": 120,
+    "batch_size": 128,
+    "learning_rate": 0.0173,
+    "optimizer": "adamw",
+    "weight_decay": 0.0144,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 6,
+    "label_smoothing": 0.013,
+    "augment": {
+      "crop_padding": 1,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.293
+    },
+    "mix": null,
+    "ema": 0.999,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "ghost",
+    "family": "ghostnet",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.0173,
+      "weight_decay": 0.0144,
+      "batch_size": 128,
+      "scheduler": "cosine",
+      "label_smoothing": 0.013,
+      "crop_padding": 1,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.293,
+      "mix": "none",
+      "ema": true,
+      "dropout": 0.064
+    },
+    "recipe_id": "2f852c3d",
+    "epochs": 120,
+    "stage": "cv",
+    "source": "mid-range recipe from the stage 4 search",
+    "desc": "adamw lr 0.0173 wd 0.0144, bs 128, cosine, ls 0.013, crop 1 + flip, erase 0.293, ema, drop 0.064"
+  },
+  "reloaded_val_acc": 0.955,
+  "reloaded_val_loss": 0.14979625307023525,
+  "val_acc_per_class": [
+    0.9141666666666667,
+    0.9933333333333333,
+    0.9366666666666666,
+    0.955,
+    0.9416666666666667,
+    0.9941666666666666,
+    0.8658333333333333,
+    0.9791666666666666,
+    0.995,
+    0.975
+  ]
+}
