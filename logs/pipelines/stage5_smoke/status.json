@@ -1,0 +1,47 @@
+{
+  "plan": "stage5_smoke",
+  "plan_file": "experiments\\plans\\stage5_smoke.py",
+  "argv": [
+    "experiments\\plans\\stage5_smoke.py",
+    "3"
+  ],
+  "task_name": "COMP64501-stage5_smoke",
+  "pid": 33768,
+  "pid_create_time": 1793763105.5312195,
+  "attempt_id": "0ce877729aa94ca18eea184e752b5a9d",
+  "state": "finished",
+  "desired_state": "running",
+  "recovering_since": null,
+  "watchdog_restarts": {},
+  "claude_retries": {},
+  "first_started_at": "2026-11-04T03:12:55+00:00",
+  "started_at": "2026-11-04T03:31:45+00:00",
+  "last_heartbeat": "2026-11-04T03:34:04+00:00",
+  "last_progress_at": "2026-11-04T03:33:57+00:00",
+  "progress": {},
+  "stage": "hook",
+  "stage_index": 1,
+  "n_stages": 2,
+  "stages_finished": [
+    "train",
+    "hook"
+  ],
+  "audit": {
+    "planned": 3,
+    "completed": 0,
+    "missing": [
+      "mlp120__holdout__s0",
+      "mlp120__holdout__s1",
+      "mlp120__holdout__s2"
+    ]
+  },
+  "done": 0,
+  "total": 0,
+  "failed": 0,
+  "running": [],
+  "queued": 0,
+  "eta_minutes": null,
+  "eta": null,
+  "message": "finished: 0/3 runs completed; missing: mlp120__holdout__s0, mlp120__holdout__s1, mlp120__holdout__s2",
+  "reason": ""
+}

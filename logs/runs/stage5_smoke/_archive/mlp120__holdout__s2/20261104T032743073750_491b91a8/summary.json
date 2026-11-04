@@ -1,0 +1,63 @@
+{
+  "run_id": "mlp120__holdout__s2",
+  "plan": "stage5_smoke",
+  "name": "mlp120",
+  "split": "holdout",
+  "fold": null,
+  "seed": 2,
+  "params": 95410,
+  "final_val_acc": 0.891,
+  "final_val_loss": 0.30979848802089693,
+  "final_val_acc_raw": 0.891,
+  "best_val_acc": 0.8935,
+  "best_epoch": 14,
+  "final_train_loss": 0.20529335217598157,
+  "final_train_acc": 0.9238581730769231,
+  "n_epochs": 15,
+  "train_time_s": 122.9,
+  "time_per_epoch_s": 8.07,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "ac73f1a+dirty",
+  "config_hash": "b03ce49fc1eb",
+  "finished_at": "2026-11-04T03:27:41+00:00",
+  "fingerprint": {
+    "code": "d31eb4f0488b6f0c02a102c2c6b37b7ec3480673c9beb2420bbc659be25ba84a",
+    "data": "bece43f17363a68cde7ce7f5ba09637847adc761434898df3acc233358d5506c",
+    "deps": {
+      "python": "3.12.12",
+      "torch": "2.14.1+cu126",
+      "torchvision": "0.29.1+cu126",
+      "numpy": "2.3.4",
+      "scikit-learn": "1.7.2"
+    },
+    "digest": "3ae0ce8a898707b97ad46fa2be1455844d76c55953cb7187fd78ae2a6094035c"
+  },
+  "model": {
+    "arch": "mlp",
+    "hidden_size": 120
+  },
+  "train": {
+    "n_epochs": 15,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "optimizer": "adamw",
+    "num_workers": 0,
+    "amp": true
+  },
+  "tags": {},
+  "reloaded_val_acc": 0.891,
+  "reloaded_val_loss": 0.30979848802089693,
+  "val_acc_per_class": [
+    0.838,
+    0.98,
+    0.898,
+    0.913,
+    0.765,
+    0.951,
+    0.663,
+    0.954,
+    0.977,
+    0.971
+  ]
+}

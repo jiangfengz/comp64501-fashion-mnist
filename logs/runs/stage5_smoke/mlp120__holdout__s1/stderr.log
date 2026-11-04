@@ -1,0 +1,38 @@
+
+===== attempt 1 started 2026-11-04T03:12:55+00:00 =====
+
+===== attempt 2 started 2026-11-04T03:13:07+00:00 =====
+
+===== attempt 3 started 2026-11-04T03:14:05+00:00 =====
+
+===== attempt 1 started 2026-11-04T03:16:45+00:00 =====
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 164, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 147, in run
+    raise RuntimeError('Run fingerprint changed during training (code, data or dependencies); '
+RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun.
+
+
+===== attempt 2 started 2026-11-04T03:18:57+00:00 =====
+
+===== attempt 2 started 2026-11-04T03:21:09+00:00 =====
+
+===== attempt 2 started 2026-11-04T03:23:21+00:00 =====
+
+===== attempt 2 started 2026-11-04T03:25:33+00:00 =====
+
+===== attempt 2 started 2026-11-04T03:27:46+00:00 =====
+
+===== attempt 2 started 2026-11-04T03:29:58+00:00 =====
+
+===== attempt 3 started 2026-11-04T03:31:45+00:00 =====
+FAILED: Traceback (most recent call last):
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 164, in main
+    summary = run(run_dir)
+              ^^^^^^^^^^^^
+  File "E:\UK\上学期\Machine Learning\code assignment\experiments\run_one.py", line 147, in run
+    raise RuntimeError('Run fingerprint changed during training (code, data or dependencies); '
+RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun.
+

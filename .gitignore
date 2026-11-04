@@ -36,3 +36,5 @@ docker_test/
 logs/runs/**/weights.pth
 logs/runs/**/val_predictions.npy
 *.tmp[0-9]*
+logs/**/*.lock
+*.tmp

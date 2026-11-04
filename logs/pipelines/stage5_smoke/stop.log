@@ -1,0 +1,8 @@
+[2026-11-04T03:13:37+00:00] stage5_smoke: STOP written; desired_state stopped
+[2026-11-04T03:13:37+00:00] task stop exit 0: 成功: 计划任务 "COMP64501-stage5_smoke" 已经被成功终止。 
+[2026-11-04T03:13:38+00:00] kill requested for pid 5768
+[2026-11-04T03:13:38+00:00] stage5_smoke: stopped; relaunch with launch.ps1 to resume
+[2026-11-04T03:30:04+00:00] stage5_smoke: STOP written; desired_state stopped
+[2026-11-04T03:30:05+00:00] task stop exit 0: 成功: 计划任务 "COMP64501-stage5_smoke" 已经被成功终止。 
+[2026-11-04T03:30:05+00:00] kill requested for pid 32628
+[2026-11-04T03:30:05+00:00] stage5_smoke: stopped; relaunch with launch.ps1 to resume

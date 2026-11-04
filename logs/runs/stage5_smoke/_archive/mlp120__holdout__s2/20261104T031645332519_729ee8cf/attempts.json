@@ -1,0 +1,27 @@
+[
+  {
+    "attempt_id": "ec4c4edd30d84525a67137449c081729",
+    "started_at": "2026-11-04T03:12:55+00:00",
+    "outcome": "interrupted",
+    "ended_at": "2026-11-04T03:13:07+00:00",
+    "exit_code": null,
+    "reason": "killed mid-run (process gone or PID reused, no valid completion)"
+  },
+  {
+    "attempt_id": "33f40995c3fd48838be16fc499993d03",
+    "started_at": "2026-11-04T03:13:07+00:00",
+    "outcome": "interrupted",
+    "ended_at": "2026-11-04T03:14:05+00:00",
+    "exit_code": null,
+    "reason": "killed mid-run (process gone or PID reused, no valid completion)"
+  },
+  {
+    "attempt_id": "904f5ac1b0c84039827a6cb591789863",
+    "started_at": "2026-11-04T03:14:05+00:00",
+    "outcome": "completed",
+    "ended_at": "2026-11-04T03:16:14+00:00",
+    "exit_code": 0,
+    "reason": null,
+    "seconds": 129.1
+  }
+]

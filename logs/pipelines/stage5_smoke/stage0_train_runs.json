@@ -1,0 +1,80 @@
+[
+  {
+    "run_id": "mlp120__holdout__s0",
+    "name": "mlp120",
+    "model": {
+      "arch": "mlp",
+      "hidden_size": 120
+    },
+    "train": {
+      "n_epochs": 15,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "optimizer": "adamw",
+      "num_workers": 0,
+      "amp": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {},
+    "expected_minutes": 2,
+    "timeout_s": 600,
+    "no_progress_s": 1200
+  },
+  {
+    "run_id": "mlp120__holdout__s1",
+    "name": "mlp120",
+    "model": {
+      "arch": "mlp",
+      "hidden_size": 120
+    },
+    "train": {
+      "n_epochs": 15,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "optimizer": "adamw",
+      "num_workers": 0,
+      "amp": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 1,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {},
+    "expected_minutes": 2,
+    "timeout_s": 600,
+    "no_progress_s": 1200
+  },
+  {
+    "run_id": "mlp120__holdout__s2",
+    "name": "mlp120",
+    "model": {
+      "arch": "mlp",
+      "hidden_size": 120
+    },
+    "train": {
+      "n_epochs": 15,
+      "batch_size": 256,
+      "learning_rate": 0.001,
+      "optimizer": "adamw",
+      "num_workers": 0,
+      "amp": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 2,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {},
+    "expected_minutes": 2,
+    "timeout_s": 600,
+    "no_progress_s": 1200
+  }
+]

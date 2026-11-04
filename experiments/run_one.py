@@ -29,7 +29,9 @@ import traceback
 import numpy as np
 import torch
 
-from experiments.common import PARAM_LIMIT, config_hash, git_commit, now_iso, read_json, write_json
+from experiments.common import (PARAM_LIMIT, config_hash, git_commit, now_iso, process_create_time,
+                                read_json, update_status, write_json)
+from experiments.fingerprint import compute_fingerprint, run_fingerprint
 
 EXIT_FAILED, EXIT_OVER_BUDGET, EXIT_INTERRUPTED = 1, 3, 130
 
@@ -45,6 +47,7 @@ def count_parameters(model):
 
 
 def run(run_dir):
+    fingerprint = run_fingerprint()
     from submission import engine
     from submission.fashion_model import Net
     from submission.fashion_training import get_transforms, load_training_data, materialise, train_fashion_model
@@ -54,9 +57,11 @@ def run(run_dir):
     if config is None:
         raise FileNotFoundError(f'No readable config.json in {run_dir}')
     status_path = os.path.join(run_dir, 'status.json')
-    status = {'state': 'running', 'pid': os.getpid(), 'started_at': now_iso(), 'last_heartbeat': now_iso(),
-              'epoch': 0, 'n_epochs': config['train'].get('n_epochs')}
-    write_json(status_path, status)
+    previous = read_json(status_path, {}) or {}
+    update_status(status_path, state='running', pid=os.getpid(), pid_create_time=process_create_time(os.getpid()),
+                  started_at=previous.get('started_at') or now_iso(), last_heartbeat=now_iso(),
+                  epoch=0, n_epochs=config['train'].get('n_epochs'), fingerprint=fingerprint)
+    # The orchestrator's attempt_id is preserved by every merge, including the final exit marker.
 
     # 1. parameter budget, before spending any time on data
     model_kwargs = config.get('model', {})
@@ -73,7 +78,7 @@ def run(run_dir):
     # 3. train, logging every epoch
     metrics_path = os.path.join(run_dir, 'metrics.csv')
     if os.path.exists(metrics_path):
-        os.remove(metrics_path)  # a rerun starts from scratch
+        raise RuntimeError('Existing metrics.csv must be archived by the orchestrator before rerunning')
 
     def on_epoch(row):
         new_file = not os.path.exists(metrics_path)
@@ -82,8 +87,10 @@ def run(run_dir):
             if new_file:
                 writer.writeheader()
             writer.writerow(row)
-        status.update(last_heartbeat=now_iso(), epoch=row['epoch'])
-        write_json(status_path, status)
+        try:
+            update_status(status_path, last_heartbeat=now_iso(), epoch=row['epoch'])
+        except (TimeoutError, OSError) as e:   # a busy status file must not end a long run; next epoch writes again
+            print(f'status not updated at epoch {row["epoch"]}: {e}', file=sys.stderr)
 
     use_gpu = config.get('use_gpu', True)
     start = time.time()
@@ -132,9 +139,13 @@ def run(run_dir):
         'git_commit': git_commit(),
         'config_hash': config_hash({k: config.get(k) for k in ('model', 'train', 'split', 'fold', 'seed')}),
         'finished_at': now_iso(),
+        'fingerprint': fingerprint,
         'model': model_kwargs, 'train': config['train'], 'tags': config.get('tags', {}),
         **final,
     }
+    if compute_fingerprint()['digest'] != fingerprint['digest']:
+        raise RuntimeError('Run fingerprint changed during training (code, data or dependencies); '
+                           'no summary written. Archive the partial artefacts and rerun.')
     write_json(os.path.join(run_dir, 'summary.json'), summary)
     return summary
 
@@ -146,11 +157,10 @@ def main():
     run_dir = os.path.abspath(args.run_dir)
     status_path = os.path.join(run_dir, 'status.json')
     summary_path = os.path.join(run_dir, 'summary.json')
-    if os.path.exists(summary_path):
-        os.remove(summary_path)  # summary.json must only exist for a run that completed this time
-
     exit_code, error = EXIT_FAILED, None
     try:
+        if os.path.exists(summary_path):
+            raise RuntimeError('Existing summary.json must be validated/archived by the orchestrator before rerunning')
         summary = run(run_dir)
         print(f"COMPLETED {summary['run_id']}: final val acc {summary['final_val_acc']}, "
               f"{summary['params']} params, {summary['train_time_s']} s")
@@ -163,10 +173,8 @@ def main():
         error = traceback.format_exc()
     finally:
         # exit marker, whatever happened (a hard kill skips this; the orchestrator then sees a dead pid)
-        status = read_json(status_path, {}) or {}
         state = {0: 'completed', EXIT_INTERRUPTED: 'interrupted'}.get(exit_code, 'failed')
-        status.update(state=state, ended_at=now_iso(), exit_code=exit_code, error=error)
-        write_json(status_path, status)
+        update_status(status_path, state=state, ended_at=now_iso(), exit_code=exit_code, error=error)
         if error:
             print(f'{state.upper()}: {error}', file=sys.stderr)
     sys.exit(exit_code)

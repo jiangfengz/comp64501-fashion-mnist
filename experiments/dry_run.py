@@ -46,7 +46,7 @@ def dry_run(plan_path, fail_fraction=0.0, verbose=True):
         if verbose:
             print('   ', msg)
 
-    ctx = Context(module.PLAN, pipeline_dir, runs_dir, stage_runs, log)
+    ctx = Context(module.PLAN, pipeline_dir, runs_dir, stage_runs, log, dry=True)
     out = []
     for i, stage in enumerate(module.stages()):
         specs = stage.runs(ctx) if callable(stage.runs) else list(stage.runs or [])

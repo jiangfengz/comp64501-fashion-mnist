@@ -1,0 +1,19 @@
+[
+  {
+    "attempt_id": "62f19aa648c6452eb23c5808dacd08db",
+    "started_at": "2026-11-04T03:16:45+00:00",
+    "outcome": "failed",
+    "ended_at": "2026-11-04T03:18:54+00:00",
+    "exit_code": 1,
+    "reason": "exit code 1: RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun.",
+    "seconds": 129.1
+  },
+  {
+    "attempt_id": "c7f6e7dbeb7a4048ace893f3e209d5ec",
+    "started_at": "2026-11-04T03:18:57+00:00",
+    "outcome": "interrupted",
+    "ended_at": "2026-11-04T03:21:06+00:00",
+    "exit_code": null,
+    "reason": "killed mid-run (process gone or PID reused, no valid completion)"
+  }
+]

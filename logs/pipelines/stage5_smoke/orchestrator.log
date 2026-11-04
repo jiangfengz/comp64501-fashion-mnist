@@ -1,0 +1,124 @@
+[2026-11-04T03:12:55+00:00] orchestrator started (pid 28340), plan stage5_smoke, attempt 02746e1f42414ee0b07d4623501d10fb
+[2026-11-04T03:12:55+00:00] stage train: 3 planned, 0 already done, 0 failed before, 3 to run, parallel 3
+[2026-11-04T03:12:55+00:00] start mlp120__holdout__s0 (attempt 1, pid 26988, timeout 600 s)
+[2026-11-04T03:12:55+00:00] start mlp120__holdout__s1 (attempt 1, pid 30232, timeout 600 s)
+[2026-11-04T03:12:55+00:00] start mlp120__holdout__s2 (attempt 1, pid 14488, timeout 600 s)
+[2026-11-04T03:13:07+00:00] orchestrator started (pid 5768), plan stage5_smoke, attempt 8de57bf3bb2a4ae7a7f02205eeca3274
+[2026-11-04T03:13:07+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:13:07+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:13:07+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:13:07+00:00] stage train: 3 planned, 0 already done, 0 failed before, 3 to run, parallel 3
+[2026-11-04T03:13:07+00:00] start mlp120__holdout__s0 (attempt 2, pid 20056, timeout 600 s)
+[2026-11-04T03:13:07+00:00] start mlp120__holdout__s1 (attempt 2, pid 724, timeout 600 s)
+[2026-11-04T03:13:07+00:00] start mlp120__holdout__s2 (attempt 2, pid 29252, timeout 600 s)
+[2026-11-04T03:13:38+00:00] not starting: STOP file is present; use experiments.resume before relaunching
+[2026-11-04T03:14:05+00:00] orchestrator started (pid 31444), plan stage5_smoke, attempt 25f265b791a2402f99ac37d24fcaa69b
+[2026-11-04T03:14:05+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:14:05+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:14:05+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:14:05+00:00] stage train: 3 planned, 0 already done, 0 failed before, 3 to run, parallel 3
+[2026-11-04T03:14:05+00:00] mlp120__holdout__s0: archived metrics.csv to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T031405565726_c042782a (partial artefacts before rerun)
+[2026-11-04T03:14:05+00:00] start mlp120__holdout__s0 (attempt 3, pid 32408, timeout 600 s)
+[2026-11-04T03:14:05+00:00] mlp120__holdout__s1: archived metrics.csv to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T031405572779_a533efec (partial artefacts before rerun)
+[2026-11-04T03:14:05+00:00] start mlp120__holdout__s1 (attempt 3, pid 29552, timeout 600 s)
+[2026-11-04T03:14:05+00:00] mlp120__holdout__s2: archived metrics.csv to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T031405583169_312c26a4 (partial artefacts before rerun)
+[2026-11-04T03:14:05+00:00] start mlp120__holdout__s2 (attempt 3, pid 30300, timeout 600 s)
+[2026-11-04T03:16:14+00:00] done  mlp120__holdout__s0: final val acc 0.8919, 121.8 s
+[2026-11-04T03:16:14+00:00] done  mlp120__holdout__s1: final val acc 0.8908, 122.2 s
+[2026-11-04T03:16:14+00:00] done  mlp120__holdout__s2: final val acc 0.891, 122.5 s
+[2026-11-04T03:16:14+00:00] stage hook: 0 planned, 0 already done, 0 failed before, 0 to run, parallel 3
+[2026-11-04T03:16:14+00:00] command ['E:\\UK\\上学期\\Machine Learning\\code assignment\\.venv\\Scripts\\python.exe', '-c', 'import time; time.sleep(5); print("hook ok")'] (timeout 60 s)
+[2026-11-04T03:16:20+00:00] hook exit code: 0
+[2026-11-04T03:16:21+00:00] finished: 3/3 runs completed
+[2026-11-04T03:16:45+00:00] orchestrator started (pid 32628), plan stage5_smoke, attempt dbb57776a00c413daeee7445a87ce4de
+[2026-11-04T03:16:45+00:00] mlp120__holdout__s0: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T031645332519_8738a7ff (fingerprint changed)
+[2026-11-04T03:16:45+00:00] mlp120__holdout__s1: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T031645332519_dd2099a0 (fingerprint changed)
+[2026-11-04T03:16:45+00:00] mlp120__holdout__s2: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T031645332519_729ee8cf (fingerprint changed)
+[2026-11-04T03:16:45+00:00] stage train: 3 planned, 0 already done, 0 failed before, 3 to run, parallel 3
+[2026-11-04T03:16:45+00:00] start mlp120__holdout__s0 (attempt 1, pid 26208, timeout 600 s)
+[2026-11-04T03:16:45+00:00] start mlp120__holdout__s1 (attempt 1, pid 23152, timeout 600 s)
+[2026-11-04T03:16:45+00:00] start mlp120__holdout__s2 (attempt 1, pid 3392, timeout 600 s)
+[2026-11-04T03:18:54+00:00] retry mlp120__holdout__s1 after failed (attempt 1 of 3): exit code 1: RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun.
+[2026-11-04T03:18:54+00:00] retry mlp120__holdout__s2 after failed (attempt 1 of 3): exit code 1: RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun.
+[2026-11-04T03:18:57+00:00] mlp120__holdout__s1: archived metrics.csv, weights.pth, val_predictions.npy to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T031857447718_0fd3447c (partial artefacts before rerun)
+[2026-11-04T03:18:57+00:00] start mlp120__holdout__s1 (attempt 2, pid 32864, timeout 600 s)
+[2026-11-04T03:18:57+00:00] mlp120__holdout__s2: archived metrics.csv, weights.pth, val_predictions.npy to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T031857459130_832098c5 (partial artefacts before rerun)
+[2026-11-04T03:18:57+00:00] start mlp120__holdout__s2 (attempt 2, pid 22336, timeout 600 s)
+[2026-11-04T03:18:57+00:00] retry mlp120__holdout__s0 after failed (attempt 1 of 3): exit code 1: RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun.
+[2026-11-04T03:19:00+00:00] mlp120__holdout__s0: archived metrics.csv, weights.pth, val_predictions.npy to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T031900478368_62d97625 (partial artefacts before rerun)
+[2026-11-04T03:19:00+00:00] start mlp120__holdout__s0 (attempt 2, pid 4104, timeout 600 s)
+[2026-11-04T03:21:06+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:21:06+00:00] mlp120__holdout__s1: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T032106594899_0f3394dc (fingerprint changed)
+[2026-11-04T03:21:06+00:00] retry mlp120__holdout__s1 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:21:06+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:21:06+00:00] mlp120__holdout__s2: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T032106602177_aad66a56 (fingerprint changed)
+[2026-11-04T03:21:06+00:00] retry mlp120__holdout__s2 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:21:09+00:00] start mlp120__holdout__s1 (attempt 2, pid 4164, timeout 600 s)
+[2026-11-04T03:21:09+00:00] start mlp120__holdout__s2 (attempt 2, pid 30444, timeout 600 s)
+[2026-11-04T03:21:09+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:21:09+00:00] mlp120__holdout__s0: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T032109633297_9a8ea9f3 (fingerprint changed)
+[2026-11-04T03:21:09+00:00] retry mlp120__holdout__s0 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:21:12+00:00] start mlp120__holdout__s0 (attempt 2, pid 32432, timeout 600 s)
+[2026-11-04T03:23:18+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:23:18+00:00] mlp120__holdout__s1: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T032318738885_da18fb5c (fingerprint changed)
+[2026-11-04T03:23:18+00:00] retry mlp120__holdout__s1 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:23:18+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:23:18+00:00] mlp120__holdout__s2: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T032318754752_11429634 (fingerprint changed)
+[2026-11-04T03:23:18+00:00] retry mlp120__holdout__s2 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:23:21+00:00] start mlp120__holdout__s1 (attempt 2, pid 2968, timeout 600 s)
+[2026-11-04T03:23:21+00:00] start mlp120__holdout__s2 (attempt 2, pid 31416, timeout 600 s)
+[2026-11-04T03:23:21+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:23:21+00:00] mlp120__holdout__s0: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T032321799659_7f5825c2 (fingerprint changed)
+[2026-11-04T03:23:21+00:00] retry mlp120__holdout__s0 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:23:24+00:00] start mlp120__holdout__s0 (attempt 2, pid 23064, timeout 600 s)
+[2026-11-04T03:25:30+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:25:30+00:00] mlp120__holdout__s1: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T032530897351_ca4e9768 (fingerprint changed)
+[2026-11-04T03:25:30+00:00] retry mlp120__holdout__s1 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:25:30+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:25:30+00:00] mlp120__holdout__s2: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T032530923768_8f9542fb (fingerprint changed)
+[2026-11-04T03:25:30+00:00] retry mlp120__holdout__s2 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:25:33+00:00] start mlp120__holdout__s1 (attempt 2, pid 3156, timeout 600 s)
+[2026-11-04T03:25:33+00:00] start mlp120__holdout__s2 (attempt 2, pid 5044, timeout 600 s)
+[2026-11-04T03:25:33+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:25:33+00:00] mlp120__holdout__s0: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T032533969837_211d0972 (fingerprint changed)
+[2026-11-04T03:25:33+00:00] retry mlp120__holdout__s0 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:25:36+00:00] start mlp120__holdout__s0 (attempt 2, pid 31428, timeout 600 s)
+[2026-11-04T03:27:43+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:27:43+00:00] mlp120__holdout__s1: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T032743073750_434c26eb (fingerprint changed)
+[2026-11-04T03:27:43+00:00] retry mlp120__holdout__s1 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:27:43+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:27:43+00:00] mlp120__holdout__s2: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T032743073750_491b91a8 (fingerprint changed)
+[2026-11-04T03:27:43+00:00] retry mlp120__holdout__s2 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:27:46+00:00] start mlp120__holdout__s1 (attempt 2, pid 20564, timeout 600 s)
+[2026-11-04T03:27:46+00:00] start mlp120__holdout__s2 (attempt 2, pid 8884, timeout 600 s)
+[2026-11-04T03:27:46+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:27:46+00:00] mlp120__holdout__s0: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T032746115186_79ab1b41 (fingerprint changed)
+[2026-11-04T03:27:46+00:00] retry mlp120__holdout__s0 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:27:49+00:00] start mlp120__holdout__s0 (attempt 2, pid 27256, timeout 600 s)
+[2026-11-04T03:29:55+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:29:55+00:00] mlp120__holdout__s1: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s1\20261104T032955219938_c5f77cb5 (fingerprint changed)
+[2026-11-04T03:29:55+00:00] retry mlp120__holdout__s1 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:29:55+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:29:55+00:00] mlp120__holdout__s2: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s2\20261104T032955235846_4d67acb2 (fingerprint changed)
+[2026-11-04T03:29:55+00:00] retry mlp120__holdout__s2 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:29:58+00:00] start mlp120__holdout__s1 (attempt 2, pid 5880, timeout 600 s)
+[2026-11-04T03:29:58+00:00] start mlp120__holdout__s2 (attempt 2, pid 10368, timeout 600 s)
+[2026-11-04T03:29:58+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:29:58+00:00] mlp120__holdout__s0: archived summary.json, status.json, metrics.csv, weights.pth, val_predictions.npy, attempts.json to E:\UK\上学期\Machine Learning\code assignment\logs\runs\stage5_smoke\_archive\mlp120__holdout__s0\20261104T032958280110_b87dc1ce (fingerprint changed)
+[2026-11-04T03:29:58+00:00] retry mlp120__holdout__s0 after failed (attempt 1 of 3): exit code 0: invalid summary
+[2026-11-04T03:30:01+00:00] start mlp120__holdout__s0 (attempt 2, pid 10336, timeout 600 s)
+[2026-11-04T03:31:45+00:00] orchestrator started (pid 33768), plan stage5_smoke, attempt 0ce877729aa94ca18eea184e752b5a9d
+[2026-11-04T03:31:45+00:00] mlp120__holdout__s0: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:31:45+00:00] mlp120__holdout__s1: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:31:45+00:00] mlp120__holdout__s2: marked interrupted (killed mid-run (process gone or PID reused, no valid completion))
+[2026-11-04T03:31:45+00:00] stage train: 3 planned, 0 already done, 0 failed before, 3 to run, parallel 3
+[2026-11-04T03:31:45+00:00] start mlp120__holdout__s0 (attempt 3, pid 2188, timeout 600 s)
+[2026-11-04T03:31:45+00:00] start mlp120__holdout__s1 (attempt 3, pid 30268, timeout 600 s)
+[2026-11-04T03:31:45+00:00] start mlp120__holdout__s2 (attempt 3, pid 8088, timeout 600 s)
+[2026-11-04T03:33:54+00:00] FAILED mlp120__holdout__s0: failed: exit code 1: RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun. (3 attempts)
+[2026-11-04T03:33:54+00:00] FAILED mlp120__holdout__s2: failed: exit code 1: RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun. (3 attempts)
+[2026-11-04T03:33:57+00:00] FAILED mlp120__holdout__s1: failed: exit code 1: RuntimeError: Run fingerprint changed during training (code, data or dependencies); no summary written. Archive the partial artefacts and rerun. (3 attempts)
+[2026-11-04T03:33:57+00:00] stage hook: 0 planned, 0 already done, 0 failed before, 0 to run, parallel 3
+[2026-11-04T03:33:57+00:00] command ['E:\\UK\\上学期\\Machine Learning\\code assignment\\.venv\\Scripts\\python.exe', '-c', 'import time; time.sleep(5); print("hook ok")'] (timeout 60 s)
+[2026-11-04T03:34:03+00:00] hook exit code: 0
+[2026-11-04T03:34:04+00:00] finished: 0/3 runs completed; missing: mlp120__holdout__s0, mlp120__holdout__s1, mlp120__holdout__s2

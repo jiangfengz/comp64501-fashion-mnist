@@ -1,4 +1,4 @@
-# Experiment framework (stage 1)
+# Experiment framework
 
 Everything used to choose the model lives here. The submitted code is only `submission/`
 (model + `train_fashion_model`); these scripts call that same function, so the final weights come from
@@ -43,10 +43,14 @@ powershell -ExecutionPolicy Bypass -File experiments\launch.ps1 -Plan experiment
 .venv\Scripts\python -m experiments.status            # check (returns at once)
 ```
 
-- **Resume** after a crash, reboot or stop: run the same `launch.ps1` command again. Completed runs
-  (`summary.json` present, same config) are skipped; runs left half-done are marked interrupted and rerun.
-  A run that already used its 3 attempts is reported as failed and not retried; to give it new attempts
-  (e.g. after fixing the cause), rename its `attempts.json` (keep it as the record) and relaunch.
+- **Manual relaunch** from stopped, paused, failed or finished: run the same `launch.ps1` command again.
+  It first calls `python -m experiments.resume --plan <plan>` to remove STOP, set desired_state running,
+  reset watchdog_restarts (preserving claude_retries), and give a dead orchestrator five minutes of recovery
+  grace. Valid completed runs are skipped using the rules below. Automatic starts only enter from running
+  or interrupted; terminal states require this manual resume step.
+- A run that already used its 3 attempts is reported as failed and not retried. Attempts are recorded before
+  launch so a crash cannot lose one. To intentionally grant new attempts after fixing a cause, rename
+  `attempts.json` and preserve it as the record. Changed fingerprints archive attempts and get a fresh budget.
 - **One pipeline at a time, and mind the commit charge.** Each run commits about 3.9 GB (main process with
   CUDA) plus about 1.6 GB per DataLoader worker (Windows spawns workers and each re-imports torch): about
   10 GB with 4 workers. Other programs on the laptop hold about 24 GB of the 49.4 GB commit limit (32 GB RAM +
@@ -54,32 +58,64 @@ powershell -ExecutionPolicy Bypass -File experiments\launch.ps1 -Plan experiment
   `MemoryError`, error 1455 ("paging file too small") and CUDA initialisation errors. Stage 3 runs 2 runs x 3
   workers. Check before raising it: `(Get-Counter '\Memory\Committed Bytes','\Memory\Commit Limit').CounterSamples`.
   The orchestrator itself should not import torch (about 2.4 GB for the whole pipeline).
-- **Stop**: `.venv\Scripts\python -m experiments.stop --plan <plan>` (ends the task, kills the orchestrator and its
-  runs, sets the state to `stopped`). Only stopping the task and killing the processes is not enough: the state
-  stays `running`, and the watchdog restarts the pipeline within 10 minutes (seen on 2026-10-31).
+- **Stop**: `.venv\Scripts\python -m experiments.stop --plan <plan>` writes STOP and desired_state stopped first,
+  ends the task, kills matching recorded processes, waits up to 60 seconds, then writes state stopped.
+  Merely ending the task leaves the pipeline eligible for watchdog recovery.
 - **Remove the tasks** when done: `Unregister-ScheduledTask -TaskName COMP64501-<plan> -Confirm:$false`
   (and `COMP64501-watchdog`).
 - Short plans can also run in the foreground: `.venv\Scripts\python -m experiments.orchestrate --plan ...`.
-- The laptop must stay plugged in. The orchestrator blocks idle sleep (`SetThreadExecutionState`), but
-  closing the lid can still put it to sleep (depends on the Windows power settings).
+  For a terminal status, first run `python -m experiments.resume --plan <plan>`.
+- The laptop must stay plugged in. The main orchestrator thread requests continuous idle-sleep prevention
+  (`SetThreadExecutionState`) and logs a failure if Windows rejects it. Launch keeps the battery warning.
+- Tasks run as the current user with **LogonType Interactive**, so that account must stay logged on. The
+  orchestrator has no trigger: launch and the watchdog start it on demand. It has no execution time limit,
+  and retries task failures three times, five minutes apart. The watchdog repeats every ten minutes without
+  expiry (a ten-year fallback if Windows materialises a finite duration), also runs at logon, and has WakeToRun.
+  Launch reads both tasks back and prints state, repetition, restart count, execution limit and account settings.
+- These measures cannot guard against **lid-close or manual sleep, Windows Update restart, or shutdown**.
+  Recovery after login still requires Windows and the scheduled tasks to be available.
 
 ## What happens during a run
 
-- `logs/pipelines/<plan>/status.json`: `{plan, stage, pid, done, total, failed, running, queued, eta_minutes,
-  last_heartbeat, state}`, rewritten at least every 30 s. `state` is `running`, `paused` (a plan hook asked
-  for a person), `finished`, `failed` (orchestrator error, or the watchdog gave up) or `interrupted`
-  (the watchdog is restarting it).
+- Every entry checks STOP, desired_state, state and an OS single-instance lock. Rejected starts log the reason,
+  exit 0 and leave status.json unchanged. Accepted entries get a new attempt_id and clear recovering_since.
+- `logs/pipelines/<plan>/status.json` is merged under a short OS lock and replaced atomically, separately from
+  the lifetime single-instance lock. Main-loop heartbeats are written at least every 30 seconds, including
+  while a hook uses `ctx.run_command`. Windows sharing failures are retried; heartbeat lock timeouts are logged
+  and retried next tick. Fields are:
+  - Identity: `plan`, `plan_file`, `argv`, `task_name`, `pid`, `pid_create_time`, `attempt_id`.
+  - Stage/counts: `stage`, `stage_index`, `n_stages`, `stages_finished`, `done`, `total`, `failed`, `running`, `queued`.
+  - Timing: `first_started_at`, `started_at`, `last_heartbeat`, `last_progress_at`, `eta_minutes`, `eta`.
+  - Control: `state`, `desired_state`, `recovering_since`, `message`, `reason`, `audit`.
+  - Progress: `progress: {run_id: {epoch, n_epochs}}`, refreshed roughly every 30 seconds.
+  - Recovery: `watchdog_restarts: {stage: count}` (old `restarts` is read too) and
+    `claude_retries: {key: count}` (preserved; only people or repair scripts edit its counts).
+  State is running, paused, finished, failed, interrupted or stopped; desired_state is running or stopped.
+  Heartbeat means the orchestrator is alive; last_progress_at changes when an epoch advances or a run ends.
 - `logs/pipelines/<plan>/orchestrator.log`: every start, finish, retry and failure.
 - `logs/runs/<plan>/<run_id>/`: `config.json`, `status.json` (running / completed / failed / interrupted,
   written in a `finally`), `metrics.csv` (one row per epoch), `stdout.log`, `stderr.log`, `attempts.json`,
   `weights.pth` and `val_predictions.npy` (not in git), and `summary.json`, written last = the completion marker.
-- Each run has a timeout of 3x its `expected_minutes` (at least 10 min). A failed, timed-out or interrupted
-  run is retried, at most 3 attempts in total. A model over 100,000 parameters fails at once (not retried).
-- The watchdog restarts a pipeline whose orchestrator died or whose heartbeat is older than 15 min, at most
-  2 times per stage; after that the state becomes `failed` with the reason. A manual relaunch resets the count.
-- At the end the orchestrator compares planned and completed runs for every stage and writes
+- Each run records an attempt_id, PID and creation time; recovery checks the identity before killing it.
+  Runs time out after 3x expected_minutes (at least 10 min, unless timeout_s is set), or fail with outcome
+  `no_progress` after `no_progress_s` without a run heartbeat (default 1200 s, measured from the later of job
+  start and run heartbeat). These use the normal retry path: at most 3 attempts in total across restarts.
+  Over-parameter-budget runs are not retried.
+- New-format completion requires matching config_hash and fingerprint; non-empty metrics.csv, weights.pth
+  when requested, and val_predictions.npy outside split full; finite final_val_acc within [0, 1] outside split
+  full; matching n_epochs; and params within max_params. A changed config still raises “give it a new name”.
+  **Legacy summaries without fingerprint remain config-hash-only**, preserving stages 1–4 resumability.
+- Invalid summary, status and result artefacts are moved to
+  `logs/runs/<plan>/_archive/<run_id>/<timestamp>/`, never deleted. attempts.json moves too when the fingerprint
+  changed. Before retry, leftover partial artefacts are archived; stdout.log, stderr.log and attempts.json stay.
+  aggregate.py's fixed-depth glob does not see the archived summaries.
+- ETA uses elapsed seconds per observed epoch for each config name in this attempt and stage, then the stage
+  mean, then expected_minutes/n_epochs. Remaining queued/running epochs are divided by parallelism, with
+  `Stage.later_minutes` (default 0) added as a plan hint for later work.
+- At finish, pause and failure the orchestrator uses the same completion check to audit every stage and writes
   `logs/pipelines/<plan>/report.md` (missing runs listed by name with the reason, retried runs noted) and
-  `results.csv`, and rebuilds `logs/experiments.csv`.
+  `results.csv`, and rebuilds `logs/experiments.csv`. Failure reporting is best effort and cannot replace the
+  original exception. Chinese end notifications are best effort and cannot change the outcome.
 
 ## Writing a plan
 
@@ -108,8 +144,10 @@ def stages():
   holds keyword arguments of `train_fashion_model` (an unknown key fails the run loudly).
 - run ids are `<name>__<holdout|cvK|full>__s<seed>`. Changing a config means giving it a new name: reusing a
   name with a different config stops the orchestrator instead of overwriting results.
-- Stage `runs` and `after` hooks must be deterministic and quick (they are re-run on resume; a hook that
-  takes over 15 min looks hung to the watchdog).
+- Stage `runs` and `after` hooks must be deterministic (they are re-run on resume). Keep in-process work quick;
+  use `ctx.run_command(args, timeout_s, log_name)` for long subprocess work so the main thread heartbeats.
+  Both streams go to `<pipeline>/<log_name>.log`; it kills on timeout and returns an exit code, or None on
+  timeout. A dry context only logs the command and returns 0. Existing Context/Stage call signatures still work.
 - Selection uses the **final-epoch** validation accuracy (`final_val_acc`), not the best epoch, which would
   be an optimistic, val-tuned number. `best_val_acc` / `best_epoch` are logged for diagnosing over-training.
 
@@ -141,6 +179,38 @@ are identical (resuming needs that).
 - Speed: these small models are limited by the CPU queuing GPU work, not by data loading, so stage 4 used `num_workers` 1
   and `-Parallel 3` (about 5.9 GB of commit per run). A plan's queue should alternate models: three MobileNetV2 runs at
   once are slower than a mix.
+
+## Stage 5 additions
+
+- `fingerprint.py` hashes sorted relative names and file contents without importing torch. Result-affecting
+  code is exactly **submission/*.py, model_calls.py, experiments/run_one.py and experiments/splits.py**.
+  Scheduling, reporting and plan files, and model_weights.pth, are deliberately excluded. Data inputs are
+  `data/FashionMNIST/raw/train-images-idx3-ubyte`, `data/FashionMNIST/raw/train-labels-idx1-ubyte` and
+  `experiments/splits/fashion_mnist_splits.npz`; missing files hash as missing. Dependencies are the Python
+  version and installed torch, torchvision, numpy and scikit-learn versions. The existing config_hash stays
+  separate. A run stores its initial fingerprint and recomputes it uncached immediately before summary.json;
+  if inputs changed during the run, it fails without a summary.
+- STOP is durable intent to stop; desired_state records intent in status.json; `resume.py` prepares a manual
+  relaunch. Auto-starts never resume paused, finished, failed or stopped states. Creation times protect against
+  PID reuse, and separate OS locks protect status writes and single-instance ownership.
+- The watchdog intervenes only for an eligible running pipeline with a heartbeat older than ten minutes or
+  a missing/mismatched process, or an interrupted pipeline with no live orchestrator after five minutes of
+  recovery grace. It records a restart before cleanup, permits two restarts per stage, then marks failed and
+  notifies. Issuing a start command is not success: the new entry must clear recovering_since.
+  **10-minute heartbeat limit + 10-minute check period + 5-minute grace = 25 < wait.py's 30-minute limit.**
+  `wait.py --max-minutes` defaults to and is capped at 120. Actions go to `logs/pipelines/watchdog.log`.
+- `notify.py` uses Windows PowerShell 5.1 for Chinese reminder toasts with a system dismiss button. It records
+  Windows' notification Setting and appends every attempt to `logs/pipelines/notifications.log`, the fallback
+  when a toast is lost or notifications are disabled. Test with `python -m experiments.notify --test`, including
+  under the actual scheduled-task account.
+- `python -m experiments.test_framework` checks locking, status races, PID identity, completion/archives,
+  fingerprint inputs, recovery decisions, notification fallback and hook subprocesses. It uses stdlib and
+  disposable directories, with no training, real logs, task registration or real toasts.
+- `plans/stage5_smoke.py` is the scheduled-task acceptance plan: three 3-epoch MLP holdout runs and a five-second
+  hook via run_command. Launch it explicitly with the usual command before the long run. Unit tests cannot
+  establish GPU execution, toast delivery or scheduler behaviour.
+- The task account remains Interactive: the user must be logged on. Idle-sleep prevention and WakeToRun do
+  not protect against lid-close/manual sleep, updates or shutdown.
 
 ## Tested in stage 1 (2026-10-31)
 

@@ -1,3 +1,8 @@
 [2026-10-31T00:48:25+00:00] stage1_smoke: orchestrator pid 51496 is gone but the state is 'running' -> started scheduled task COMP64501-stage1_smoke (restart 1/2 in stage screen)
 [2026-10-31T00:49:08+00:00] stage1_smoke: no heartbeat for 0 min (hung) -> started scheduled task COMP64501-stage1_smoke (restart 2/2 in stage screen)
 [2026-10-31T04:19:18+00:00] stage3_smoke: orchestrator pid 63432 is gone but the state is 'running' -> started scheduled task COMP64501-stage3_smoke (restart 1/2 in stage smoke)
+[2026-11-04T03:13:06+00:00] stage5_smoke: restart: orchestrator is gone or PID reused
+[2026-11-04T03:13:06+00:00] stage5_smoke: kill requested for pid 12036
+[2026-11-04T03:13:06+00:00] stage5_smoke: kill requested for pid 13036
+[2026-11-04T03:13:06+00:00] stage5_smoke: kill requested for pid 29776
+[2026-11-04T03:13:07+00:00] stage5_smoke: requested scheduled task COMP64501-stage5_smoke; awaiting a new orchestrator entry

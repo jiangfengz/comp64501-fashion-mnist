@@ -1,0 +1,19 @@
+[
+  {
+    "attempt_id": "40084a625dd748e6814898709d8704a5",
+    "started_at": "2026-11-04T03:19:00+00:00",
+    "ended_at": "2026-11-04T03:21:09+00:00",
+    "exit_code": 0,
+    "outcome": "failed",
+    "reason": "exit code 0: invalid summary",
+    "seconds": 129.1
+  },
+  {
+    "attempt_id": "6741a9913faf436895fc61788417873b",
+    "started_at": "2026-11-04T03:21:12+00:00",
+    "outcome": "interrupted",
+    "ended_at": "2026-11-04T03:23:21+00:00",
+    "exit_code": null,
+    "reason": "killed mid-run (process gone or PID reused, no valid completion)"
+  }
+]
