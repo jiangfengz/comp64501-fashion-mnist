@@ -1,0 +1,108 @@
+{
+  "run_id": "ghost-8f69da18_e60__holdout__s1",
+  "plan": "stage4_recipe",
+  "name": "ghost-8f69da18_e60",
+  "split": "holdout",
+  "fold": null,
+  "seed": 1,
+  "params": 99857,
+  "final_val_acc": 0.9512,
+  "final_val_loss": 0.15455915331840514,
+  "final_val_acc_raw": 0.9512,
+  "best_val_acc": 0.9512,
+  "best_epoch": 59,
+  "final_train_loss": 0.06626220976650028,
+  "final_train_acc": 0.9765725032010243,
+  "n_epochs": 60,
+  "train_time_s": 1630.9,
+  "time_per_epoch_s": 27.13,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "16dcd32+dirty",
+  "config_hash": "7db922078985",
+  "finished_at": "2026-11-03T02:05:20+00:00",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.0
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 64,
+    "learning_rate": 0.00308,
+    "optimizer": "adamw",
+    "weight_decay": 0.0955,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 3,
+    "label_smoothing": 0.0,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.0
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "ghost",
+    "family": "ghostnet",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.00308,
+      "weight_decay": 0.0955,
+      "batch_size": 64,
+      "scheduler": "cosine",
+      "label_smoothing": 0.0,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.0,
+      "mix": "none",
+      "ema": false,
+      "dropout": 0.0
+    },
+    "recipe_id": "8f69da18",
+    "epochs": 60,
+    "stage": "ablation",
+    "desc": "adamw lr 0.00308 wd 0.0955, bs 64, cosine, crop 2 + flip",
+    "ablated": "all_regularisers",
+    "ablation_of": "ghost-b8de1dae_e60"
+  },
+  "reloaded_val_acc": 0.9512,
+  "reloaded_val_loss": 0.15455915331840514,
+  "val_acc_per_class": [
+    0.918,
+    0.994,
+    0.924,
+    0.944,
+    0.937,
+    0.988,
+    0.853,
+    0.987,
+    0.993,
+    0.974
+  ]
+}

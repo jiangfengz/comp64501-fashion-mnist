@@ -67,3 +67,351 @@
 [2026-11-01T17:20:23+00:00] start shuffle-a30f9162_e60__holdout__s0 (attempt 1, pid 64992, timeout 4140 s)
 [2026-11-01T17:38:26+00:00] done  mbv2-b6198181_e60__holdout__s0: final val acc 0.9494, 1357.1 s
 [2026-11-01T17:38:26+00:00] start mbv2-5a0ba629_e60__holdout__s0 (attempt 1, pid 61704, timeout 4140 s)
+[2026-11-02T05:10:25+00:00] orchestrator started (pid 47860), plan stage4_recipe
+[2026-11-02T05:10:25+00:00] ghost-75b24fdf_e60__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-11-02T05:10:25+00:00] shuffle-a30f9162_e60__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-11-02T05:10:25+00:00] mbv2-5a0ba629_e60__holdout__s0: marked interrupted (killed mid-run (process gone, no exit marker))
+[2026-11-02T05:10:25+00:00] stage search0: 39 runs planned, 28 already done, 0 failed before, 11 to run, parallel 3
+[2026-11-02T05:10:25+00:00] start ghost-75b24fdf_e60__holdout__s0 (attempt 2, pid 53012, timeout 5220 s)
+[2026-11-02T05:10:25+00:00] start shuffle-a30f9162_e60__holdout__s0 (attempt 2, pid 57928, timeout 4140 s)
+[2026-11-02T05:10:25+00:00] start mbv2-5a0ba629_e60__holdout__s0 (attempt 2, pid 46604, timeout 4140 s)
+[2026-11-02T05:35:35+00:00] done  shuffle-a30f9162_e60__holdout__s0: final val acc 0.949, 1494.4 s
+[2026-11-02T05:35:35+00:00] start ghost-cfd3cda9_e60__holdout__s0 (attempt 1, pid 51164, timeout 5220 s)
+[2026-11-02T05:36:32+00:00] done  mbv2-5a0ba629_e60__holdout__s0: final val acc 0.9513, 1549.9 s
+[2026-11-02T05:36:32+00:00] start shuffle-940a471e_e60__holdout__s0 (attempt 1, pid 56568, timeout 4140 s)
+[2026-11-02T05:40:53+00:00] done  ghost-75b24fdf_e60__holdout__s0: final val acc 0.9416, 1811.0 s
+[2026-11-02T05:40:53+00:00] start mbv2-88aae72a_e60__holdout__s0 (attempt 1, pid 60824, timeout 4140 s)
+[2026-11-02T05:57:39+00:00] done  ghost-cfd3cda9_e60__holdout__s0: final val acc 0.9527, 1312.8 s
+[2026-11-02T05:57:39+00:00] start ghost-7bb4c3e7_e60__holdout__s0 (attempt 1, pid 33592, timeout 5220 s)
+[2026-11-02T06:05:09+00:00] done  shuffle-940a471e_e60__holdout__s0: final val acc 0.9493, 1707.8 s
+[2026-11-02T06:05:09+00:00] start shuffle-49bbea89_e60__holdout__s0 (attempt 1, pid 73644, timeout 4140 s)
+[2026-11-02T06:11:27+00:00] done  mbv2-88aae72a_e60__holdout__s0: final val acc 0.9468, 1822.5 s
+[2026-11-02T06:11:27+00:00] start mbv2-d8a3e682_e60__holdout__s0 (attempt 1, pid 39852, timeout 4140 s)
+[2026-11-02T06:26:24+00:00] done  ghost-7bb4c3e7_e60__holdout__s0: final val acc 0.9488, 1717.6 s
+[2026-11-02T06:26:24+00:00] start ghost-ff348811_e60__holdout__s0 (attempt 1, pid 66616, timeout 5220 s)
+[2026-11-02T06:34:04+00:00] done  shuffle-49bbea89_e60__holdout__s0: final val acc 0.936, 1725.3 s
+[2026-11-02T06:34:04+00:00] start shuffle-0a291cbe_e60__holdout__s0 (attempt 1, pid 64116, timeout 4140 s)
+[2026-11-02T06:41:01+00:00] done  mbv2-d8a3e682_e60__holdout__s0: final val acc 0.9432, 1762.9 s
+[2026-11-02T06:46:04+00:00] done  ghost-ff348811_e60__holdout__s0: final val acc 0.9504, 1170.4 s
+[2026-11-02T06:50:16+00:00] done  shuffle-0a291cbe_e60__holdout__s0: final val acc 0.9518, 963.4 s
+[2026-11-02T06:50:16+00:00] stage search1: 21 runs planned, 0 already done, 0 failed before, 21 to run, parallel 3
+[2026-11-02T06:50:16+00:00] start mbv2-b67912fe_e60__holdout__s0 (attempt 1, pid 54296, timeout 4140 s)
+[2026-11-02T06:50:16+00:00] start ghost-afb9469b_e60__holdout__s0 (attempt 1, pid 69828, timeout 5220 s)
+[2026-11-02T06:50:16+00:00] start shuffle-f8bc37db_e60__holdout__s0 (attempt 1, pid 49428, timeout 4140 s)
+[2026-11-02T07:08:29+00:00] done  shuffle-f8bc37db_e60__holdout__s0: final val acc 0.9508, 1083.0 s
+[2026-11-02T07:08:29+00:00] start mbv2-7ebe7e03_e60__holdout__s0 (attempt 1, pid 48356, timeout 4140 s)
+[2026-11-02T07:17:59+00:00] done  mbv2-b67912fe_e60__holdout__s0: final val acc 0.9512, 1651.1 s
+[2026-11-02T07:17:59+00:00] start ghost-2880a8a9_e60__holdout__s0 (attempt 1, pid 50192, timeout 5220 s)
+[2026-11-02T07:19:56+00:00] done  ghost-afb9469b_e60__holdout__s0: final val acc 0.9513, 1769.9 s
+[2026-11-02T07:19:56+00:00] start shuffle-1aa2dd29_e60__holdout__s0 (attempt 1, pid 62104, timeout 4140 s)
+[2026-11-02T07:33:47+00:00] done  mbv2-7ebe7e03_e60__holdout__s0: final val acc 0.9444, 1508.8 s
+[2026-11-02T07:33:47+00:00] start mbv2-208c3852_e60__holdout__s0 (attempt 1, pid 67676, timeout 4140 s)
+[2026-11-02T07:35:41+00:00] done  shuffle-1aa2dd29_e60__holdout__s0: final val acc 0.9482, 937.9 s
+[2026-11-02T07:35:41+00:00] start ghost-1dfad755_e60__holdout__s0 (attempt 1, pid 44516, timeout 5220 s)
+[2026-11-02T07:52:03+00:00] done  ghost-2880a8a9_e60__holdout__s0: final val acc 0.9498, 2034.0 s
+[2026-11-02T07:52:03+00:00] start shuffle-bd0bc11a_e60__holdout__s0 (attempt 1, pid 56316, timeout 4140 s)
+[2026-11-02T07:57:42+00:00] done  mbv2-208c3852_e60__holdout__s0: final val acc 0.9516, 1424.1 s
+[2026-11-02T07:57:42+00:00] start mbv2-1206822f_e60__holdout__s0 (attempt 1, pid 65008, timeout 4140 s)
+[2026-11-02T08:07:30+00:00] done  ghost-1dfad755_e60__holdout__s0: final val acc 0.9516, 1900.7 s
+[2026-11-02T08:07:30+00:00] start ghost-575845a5_e60__holdout__s0 (attempt 1, pid 68776, timeout 5220 s)
+[2026-11-02T08:08:51+00:00] done  shuffle-bd0bc11a_e60__holdout__s0: final val acc 0.9473, 1001.4 s
+[2026-11-02T08:08:51+00:00] start shuffle-1aaacd8b_e60__holdout__s0 (attempt 1, pid 73280, timeout 4140 s)
+[2026-11-02T08:24:45+00:00] done  mbv2-1206822f_e60__holdout__s0: final val acc 0.9509, 1613.8 s
+[2026-11-02T08:24:45+00:00] start mbv2-37de503a_e60__holdout__s0 (attempt 1, pid 50200, timeout 4140 s)
+[2026-11-02T08:26:49+00:00] done  shuffle-1aaacd8b_e60__holdout__s0: final val acc 0.9534, 1070.5 s
+[2026-11-02T08:26:49+00:00] start ghost-3b0faf83_e60__holdout__s0 (attempt 1, pid 46380, timeout 5220 s)
+[2026-11-02T08:36:19+00:00] done  ghost-575845a5_e60__holdout__s0: final val acc 0.9472, 1718.2 s
+[2026-11-02T08:36:19+00:00] start shuffle-6f642e47_e60__holdout__s0 (attempt 1, pid 50156, timeout 4140 s)
+[2026-11-02T08:48:22+00:00] done  mbv2-37de503a_e60__holdout__s0: final val acc 0.9514, 1405.5 s
+[2026-11-02T08:48:22+00:00] start mbv2-a05163fa_e60__holdout__s0 (attempt 1, pid 71832, timeout 4140 s)
+[2026-11-02T08:54:19+00:00] done  shuffle-6f642e47_e60__holdout__s0: final val acc 0.9511, 1071.9 s
+[2026-11-02T08:54:19+00:00] start ghost-b8de1dae_e60__holdout__s0 (attempt 1, pid 59024, timeout 5220 s)
+[2026-11-02T08:59:49+00:00] done  ghost-3b0faf83_e60__holdout__s0: final val acc 0.9499, 1971.8 s
+[2026-11-02T08:59:49+00:00] start shuffle-6cf69a91_e60__holdout__s0 (attempt 1, pid 49332, timeout 4140 s)
+[2026-11-02T09:12:47+00:00] done  mbv2-a05163fa_e60__holdout__s0: final val acc 0.9543, 1455.1 s
+[2026-11-02T09:12:47+00:00] start mbv2-b3803da9_e60__holdout__s0 (attempt 1, pid 48156, timeout 4140 s)
+[2026-11-02T09:16:50+00:00] done  shuffle-6cf69a91_e60__holdout__s0: final val acc 0.9485, 1012.6 s
+[2026-11-02T09:16:50+00:00] start ghost-55c894e5_e60__holdout__s0 (attempt 1, pid 59776, timeout 5220 s)
+[2026-11-02T09:27:38+00:00] done  ghost-b8de1dae_e60__holdout__s0: final val acc 0.9564, 1988.3 s
+[2026-11-02T09:27:38+00:00] start shuffle-b3a5f97b_e60__holdout__s0 (attempt 1, pid 42916, timeout 4140 s)
+[2026-11-02T09:41:23+00:00] done  mbv2-b3803da9_e60__holdout__s0: final val acc 0.9463, 1705.1 s
+[2026-11-02T09:43:32+00:00] done  ghost-55c894e5_e60__holdout__s0: final val acc 0.9421, 1594.7 s
+[2026-11-02T09:46:11+00:00] done  shuffle-b3a5f97b_e60__holdout__s0: final val acc 0.9552, 1105.6 s
+[2026-11-02T09:46:12+00:00] stage search2: 21 runs planned, 0 already done, 0 failed before, 21 to run, parallel 3
+[2026-11-02T09:46:12+00:00] start mbv2-22a695d3_e60__holdout__s0 (attempt 1, pid 67072, timeout 4140 s)
+[2026-11-02T09:46:12+00:00] start ghost-9bab431b_e60__holdout__s0 (attempt 1, pid 43352, timeout 5220 s)
+[2026-11-02T09:46:12+00:00] start shuffle-5b3238de_e60__holdout__s0 (attempt 1, pid 67092, timeout 4140 s)
+[2026-11-02T10:05:18+00:00] done  shuffle-5b3238de_e60__holdout__s0: final val acc 0.9504, 1138.3 s
+[2026-11-02T10:05:18+00:00] start mbv2-deaf387f_e60__holdout__s0 (attempt 1, pid 74892, timeout 4140 s)
+[2026-11-02T10:09:51+00:00] done  mbv2-22a695d3_e60__holdout__s0: final val acc 0.9534, 1409.7 s
+[2026-11-02T10:09:51+00:00] start ghost-dd0d3146_e60__holdout__s0 (attempt 1, pid 57356, timeout 5220 s)
+[2026-11-02T10:18:42+00:00] done  ghost-9bab431b_e60__holdout__s0: final val acc 0.9533, 1941.0 s
+[2026-11-02T10:18:42+00:00] start shuffle-144e59ed_e60__holdout__s0 (attempt 1, pid 75368, timeout 4140 s)
+[2026-11-02T10:29:07+00:00] done  mbv2-deaf387f_e60__holdout__s0: final val acc 0.9483, 1419.7 s
+[2026-11-02T10:29:07+00:00] start mbv2-a695e0f1_e60__holdout__s0 (attempt 1, pid 50108, timeout 4140 s)
+[2026-11-02T10:37:49+00:00] done  shuffle-144e59ed_e60__holdout__s0: final val acc 0.9502, 1137.5 s
+[2026-11-02T10:37:49+00:00] start ghost-6465d078_e60__holdout__s0 (attempt 1, pid 62808, timeout 5220 s)
+[2026-11-02T10:39:43+00:00] done  ghost-dd0d3146_e60__holdout__s0: final val acc 0.9518, 1784.1 s
+[2026-11-02T10:39:43+00:00] start shuffle-70e7ba38_e60__holdout__s0 (attempt 1, pid 72568, timeout 4140 s)
+[2026-11-02T10:56:49+00:00] done  shuffle-70e7ba38_e60__holdout__s0: final val acc 0.953, 1017.9 s
+[2026-11-02T10:56:49+00:00] start mbv2-1dd099ea_e60__holdout__s0 (attempt 1, pid 57020, timeout 4140 s)
+[2026-11-02T11:00:52+00:00] done  mbv2-a695e0f1_e60__holdout__s0: final val acc 0.9494, 1895.6 s
+[2026-11-02T11:00:52+00:00] start ghost-655c05b1_e60__holdout__s0 (attempt 1, pid 43252, timeout 5220 s)
+[2026-11-02T11:02:04+00:00] done  ghost-6465d078_e60__holdout__s0: final val acc 0.9526, 1446.1 s
+[2026-11-02T11:02:04+00:00] start shuffle-b6a78b89_e60__holdout__s0 (attempt 1, pid 56804, timeout 4140 s)
+[2026-11-02T11:20:41+00:00] done  mbv2-1dd099ea_e60__holdout__s0: final val acc 0.9505, 1422.2 s
+[2026-11-02T11:20:41+00:00] start mbv2-4e4d1d08_e60__holdout__s0 (attempt 1, pid 69604, timeout 4140 s)
+[2026-11-02T11:20:59+00:00] done  shuffle-b6a78b89_e60__holdout__s0: final val acc 0.952, 1126.1 s
+[2026-11-02T11:20:59+00:00] start ghost-09d43ffd_e60__holdout__s0 (attempt 1, pid 53964, timeout 5220 s)
+[2026-11-02T11:32:14+00:00] done  ghost-655c05b1_e60__holdout__s0: final val acc 0.9526, 1872.3 s
+[2026-11-02T11:32:14+00:00] start shuffle-d62999e0_e60__holdout__s0 (attempt 1, pid 48168, timeout 4140 s)
+[2026-11-02T11:44:59+00:00] done  mbv2-4e4d1d08_e60__holdout__s0: final val acc 0.9513, 1446.8 s
+[2026-11-02T11:44:59+00:00] start mbv2-2efb125d_e60__holdout__s0 (attempt 1, pid 65872, timeout 4140 s)
+[2026-11-02T11:49:51+00:00] done  shuffle-d62999e0_e60__holdout__s0: final val acc 0.9479, 1047.3 s
+[2026-11-02T11:49:51+00:00] start ghost-78ab3110_e60__holdout__s0 (attempt 1, pid 35328, timeout 5220 s)
+[2026-11-02T11:53:12+00:00] done  ghost-09d43ffd_e60__holdout__s0: final val acc 0.9519, 1923.7 s
+[2026-11-02T11:53:12+00:00] start shuffle-af64e1af_e60__holdout__s0 (attempt 1, pid 57064, timeout 4140 s)
+[2026-11-02T12:10:18+00:00] done  mbv2-2efb125d_e60__holdout__s0: final val acc 0.9522, 1504.7 s
+[2026-11-02T12:10:18+00:00] start mbv2-7b12ef1b_e60__holdout__s0 (attempt 1, pid 74804, timeout 4140 s)
+[2026-11-02T12:11:12+00:00] done  shuffle-af64e1af_e60__holdout__s0: final val acc 0.9475, 1072.8 s
+[2026-11-02T12:11:12+00:00] start ghost-2f852c3d_e60__holdout__s0 (attempt 1, pid 39004, timeout 5220 s)
+[2026-11-02T12:25:15+00:00] done  ghost-78ab3110_e60__holdout__s0: final val acc 0.9494, 2114.2 s
+[2026-11-02T12:25:15+00:00] start shuffle-0acf41b9_e60__holdout__s0 (attempt 1, pid 69420, timeout 4140 s)
+[2026-11-02T12:35:37+00:00] done  mbv2-7b12ef1b_e60__holdout__s0: final val acc 0.9524, 1508.1 s
+[2026-11-02T12:37:55+00:00] done  ghost-2f852c3d_e60__holdout__s0: final val acc 0.9564, 1592.5 s
+[2026-11-02T12:46:46+00:00] done  shuffle-0acf41b9_e60__holdout__s0: final val acc 0.9531, 1282.5 s
+[2026-11-02T12:46:46+00:00] stage search3: 21 runs planned, 0 already done, 0 failed before, 21 to run, parallel 3
+[2026-11-02T12:46:46+00:00] start mbv2-3f481fa4_e60__holdout__s0 (attempt 1, pid 51352, timeout 4140 s)
+[2026-11-02T12:46:46+00:00] start ghost-7a3ac903_e60__holdout__s0 (attempt 1, pid 74080, timeout 5220 s)
+[2026-11-02T12:46:46+00:00] start shuffle-f1c6157c_e60__holdout__s0 (attempt 1, pid 72760, timeout 4140 s)
+[2026-11-02T13:11:14+00:00] done  mbv2-3f481fa4_e60__holdout__s0: final val acc 0.9546, 1458.1 s
+[2026-11-02T13:11:14+00:00] start mbv2-e3416c4c_e60__holdout__s0 (attempt 1, pid 58088, timeout 4140 s)
+[2026-11-02T13:12:50+00:00] done  shuffle-f1c6157c_e60__holdout__s0: final val acc 0.9518, 1555.2 s
+[2026-11-02T13:12:50+00:00] start ghost-65524b48_e60__holdout__s0 (attempt 1, pid 72528, timeout 5220 s)
+[2026-11-02T13:13:05+00:00] done  ghost-7a3ac903_e60__holdout__s0: final val acc 0.9537, 1571.0 s
+[2026-11-02T13:13:05+00:00] start shuffle-c8cbebee_e60__holdout__s0 (attempt 1, pid 62640, timeout 4140 s)
+[2026-11-02T13:34:53+00:00] done  mbv2-e3416c4c_e60__holdout__s0: final val acc 0.9558, 1407.1 s
+[2026-11-02T13:34:53+00:00] start mbv2-d172cc92_e60__holdout__s0 (attempt 1, pid 58428, timeout 4140 s)
+[2026-11-02T13:36:11+00:00] done  shuffle-c8cbebee_e60__holdout__s0: final val acc 0.9482, 1379.6 s
+[2026-11-02T13:36:11+00:00] start ghost-f01efe78_e60__holdout__s0 (attempt 1, pid 57784, timeout 5220 s)
+[2026-11-02T13:46:27+00:00] done  ghost-65524b48_e60__holdout__s0: final val acc 0.9536, 2006.6 s
+[2026-11-02T13:46:27+00:00] start shuffle-2fd579be_e60__holdout__s0 (attempt 1, pid 60500, timeout 4140 s)
+[2026-11-02T14:00:30+00:00] done  mbv2-d172cc92_e60__holdout__s0: final val acc 0.9514, 1524.9 s
+[2026-11-02T14:00:30+00:00] start mbv2-731565ce_e60__holdout__s0 (attempt 1, pid 64828, timeout 4140 s)
+[2026-11-02T14:03:03+00:00] done  ghost-f01efe78_e60__holdout__s0: final val acc 0.9489, 1601.8 s
+[2026-11-02T14:03:03+00:00] start ghost-3b38dc12_e60__holdout__s0 (attempt 1, pid 66924, timeout 5220 s)
+[2026-11-02T14:11:24+00:00] done  shuffle-2fd579be_e60__holdout__s0: final val acc 0.9524, 1488.1 s
+[2026-11-02T14:11:24+00:00] start shuffle-cda83a42_e60__holdout__s0 (attempt 1, pid 67184, timeout 4140 s)
+[2026-11-02T14:25:57+00:00] done  mbv2-731565ce_e60__holdout__s0: final val acc 0.9488, 1518.6 s
+[2026-11-02T14:25:57+00:00] start mbv2-37cb02cb_e60__holdout__s0 (attempt 1, pid 63348, timeout 4140 s)
+[2026-11-02T14:28:54+00:00] done  ghost-3b38dc12_e60__holdout__s0: final val acc 0.9521, 1541.4 s
+[2026-11-02T14:28:54+00:00] start ghost-ebd675f1_e60__holdout__s0 (attempt 1, pid 51776, timeout 5220 s)
+[2026-11-02T14:36:01+00:00] done  shuffle-cda83a42_e60__holdout__s0: final val acc 0.9515, 1468.3 s
+[2026-11-02T14:36:01+00:00] start shuffle-8b39e4e9_e60__holdout__s0 (attempt 1, pid 47924, timeout 4140 s)
+[2026-11-02T14:51:52+00:00] done  mbv2-37cb02cb_e60__holdout__s0: final val acc 0.9461, 1544.8 s
+[2026-11-02T14:51:52+00:00] start mbv2-10e67825_e60__holdout__s0 (attempt 1, pid 67508, timeout 4140 s)
+[2026-11-02T14:55:13+00:00] done  shuffle-8b39e4e9_e60__holdout__s0: final val acc 0.9516, 1144.7 s
+[2026-11-02T14:55:13+00:00] start ghost-87956051_e60__holdout__s0 (attempt 1, pid 41104, timeout 5220 s)
+[2026-11-02T15:03:46+00:00] done  ghost-ebd675f1_e60__holdout__s0: final val acc 0.9545, 2083.1 s
+[2026-11-02T15:03:46+00:00] start shuffle-57f62c56_e60__holdout__s0 (attempt 1, pid 72756, timeout 4140 s)
+[2026-11-02T15:18:14+00:00] done  mbv2-10e67825_e60__holdout__s0: final val acc 0.953, 1570.3 s
+[2026-11-02T15:18:14+00:00] start mbv2-591fe785_e60__holdout__s0 (attempt 1, pid 55792, timeout 4140 s)
+[2026-11-02T15:22:47+00:00] done  shuffle-57f62c56_e60__holdout__s0: final val acc 0.953, 1131.2 s
+[2026-11-02T15:22:47+00:00] start ghost-01c2137e_e60__holdout__s0 (attempt 1, pid 52948, timeout 5220 s)
+[2026-11-02T15:23:08+00:00] done  ghost-87956051_e60__holdout__s0: final val acc 0.9524, 1665.7 s
+[2026-11-02T15:23:08+00:00] start shuffle-68cf1bde_e60__holdout__s0 (attempt 1, pid 49444, timeout 4140 s)
+[2026-11-02T15:40:32+00:00] done  shuffle-68cf1bde_e60__holdout__s0: final val acc 0.9513, 1036.2 s
+[2026-11-02T15:42:29+00:00] done  mbv2-591fe785_e60__holdout__s0: final val acc 0.9522, 1447.5 s
+[2026-11-02T15:51:30+00:00] done  ghost-01c2137e_e60__holdout__s0: final val acc 0.9533, 1715.9 s
+[2026-11-02T15:51:30+00:00] stage search4: 21 runs planned, 0 already done, 0 failed before, 21 to run, parallel 3
+[2026-11-02T15:51:30+00:00] start mbv2-fdc15a8b_e60__holdout__s0 (attempt 1, pid 66564, timeout 4140 s)
+[2026-11-02T15:51:30+00:00] start ghost-51311e1c_e60__holdout__s0 (attempt 1, pid 52748, timeout 5220 s)
+[2026-11-02T15:51:30+00:00] start shuffle-fbec4f64_e60__holdout__s0 (attempt 1, pid 69548, timeout 4140 s)
+[2026-11-02T16:10:42+00:00] done  shuffle-fbec4f64_e60__holdout__s0: final val acc 0.9517, 1143.2 s
+[2026-11-02T16:10:42+00:00] start mbv2-3bc1839b_e60__holdout__s0 (attempt 1, pid 56108, timeout 4140 s)
+[2026-11-02T16:18:45+00:00] done  mbv2-fdc15a8b_e60__holdout__s0: final val acc 0.9514, 1624.1 s
+[2026-11-02T16:18:45+00:00] start ghost-5ba4bf92_e60__holdout__s0 (attempt 1, pid 66364, timeout 5220 s)
+[2026-11-02T16:20:12+00:00] done  ghost-51311e1c_e60__holdout__s0: final val acc 0.9515, 1713.3 s
+[2026-11-02T16:20:12+00:00] start shuffle-10d69fcc_e60__holdout__s0 (attempt 1, pid 67280, timeout 4140 s)
+[2026-11-02T16:38:49+00:00] done  mbv2-3bc1839b_e60__holdout__s0: final val acc 0.9517, 1673.8 s
+[2026-11-02T16:38:49+00:00] start mbv2-c44e3413_e60__holdout__s0 (attempt 1, pid 68648, timeout 4140 s)
+[2026-11-02T16:39:22+00:00] done  shuffle-10d69fcc_e60__holdout__s0: final val acc 0.9521, 1140.5 s
+[2026-11-02T16:39:22+00:00] start ghost-a412e44c_e60__holdout__s0 (attempt 1, pid 45676, timeout 5220 s)
+[2026-11-02T16:56:16+00:00] done  ghost-5ba4bf92_e60__holdout__s0: final val acc 0.9506, 2241.0 s
+[2026-11-02T16:56:16+00:00] start shuffle-d914ac42_e60__holdout__s0 (attempt 1, pid 44100, timeout 4140 s)
+[2026-11-02T17:05:05+00:00] done  mbv2-c44e3413_e60__holdout__s0: final val acc 0.9535, 1565.5 s
+[2026-11-02T17:05:05+00:00] start mbv2-7b064a25_e60__holdout__s0 (attempt 1, pid 43024, timeout 4140 s)
+[2026-11-02T17:13:59+00:00] done  shuffle-d914ac42_e60__holdout__s0: final val acc 0.9519, 1054.1 s
+[2026-11-02T17:13:59+00:00] start ghost-c762b24c_e60__holdout__s0 (attempt 1, pid 39540, timeout 5220 s)
+[2026-11-02T17:14:59+00:00] done  ghost-a412e44c_e60__holdout__s0: final val acc 0.9528, 2126.1 s
+[2026-11-02T17:14:59+00:00] start shuffle-a249417f_e60__holdout__s0 (attempt 1, pid 49580, timeout 4140 s)
+[2026-11-02T17:29:11+00:00] done  mbv2-7b064a25_e60__holdout__s0: final val acc 0.9551, 1437.1 s
+[2026-11-02T17:29:11+00:00] start mbv2-b434e511_e60__holdout__s0 (attempt 1, pid 52804, timeout 4140 s)
+[2026-11-02T17:34:50+00:00] done  shuffle-a249417f_e60__holdout__s0: final val acc 0.9492, 1180.6 s
+[2026-11-02T17:34:50+00:00] start ghost-6640a24a_e60__holdout__s0 (attempt 1, pid 49484, timeout 5220 s)
+[2026-11-02T17:48:06+00:00] done  ghost-c762b24c_e60__holdout__s0: final val acc 0.956, 2036.2 s
+[2026-11-02T17:48:06+00:00] start shuffle-f45f5ce6_e60__holdout__s0 (attempt 1, pid 42876, timeout 4140 s)
+[2026-11-02T17:55:12+00:00] done  mbv2-b434e511_e60__holdout__s0: final val acc 0.9537, 1550.5 s
+[2026-11-02T17:55:12+00:00] start mbv2-d12a1795_e60__holdout__s0 (attempt 1, pid 45768, timeout 4140 s)
+[2026-11-02T18:02:36+00:00] done  ghost-6640a24a_e60__holdout__s0: final val acc 0.9527, 1655.2 s
+[2026-11-02T18:02:36+00:00] start ghost-f8db9ffd_e60__holdout__s0 (attempt 1, pid 58804, timeout 5220 s)
+[2026-11-02T18:07:12+00:00] done  shuffle-f45f5ce6_e60__holdout__s0: final val acc 0.9522, 1137.3 s
+[2026-11-02T18:07:12+00:00] start shuffle-bc8c1532_e60__holdout__s0 (attempt 1, pid 64844, timeout 4140 s)
+[2026-11-02T18:20:42+00:00] done  mbv2-d12a1795_e60__holdout__s0: final val acc 0.9521, 1520.2 s
+[2026-11-02T18:20:42+00:00] start mbv2-587a01cc_e60__holdout__s0 (attempt 1, pid 52000, timeout 4140 s)
+[2026-11-02T18:24:27+00:00] done  shuffle-bc8c1532_e60__holdout__s0: final val acc 0.9532, 1026.8 s
+[2026-11-02T18:24:27+00:00] start ghost-3a9f3ced_e60__holdout__s0 (attempt 1, pid 49968, timeout 5220 s)
+[2026-11-02T18:37:34+00:00] done  ghost-f8db9ffd_e60__holdout__s0: final val acc 0.9526, 2088.4 s
+[2026-11-02T18:37:34+00:00] start shuffle-3e25e099_e60__holdout__s0 (attempt 1, pid 70336, timeout 4140 s)
+[2026-11-02T18:47:13+00:00] done  mbv2-587a01cc_e60__holdout__s0: final val acc 0.9542, 1579.3 s
+[2026-11-02T18:51:07+00:00] done  ghost-3a9f3ced_e60__holdout__s0: final val acc 0.9548, 1589.4 s
+[2026-11-02T18:55:04+00:00] done  shuffle-3e25e099_e60__holdout__s0: final val acc 0.9536, 1042.5 s
+[2026-11-02T18:55:04+00:00] search mbv2: 41 trials, best seed-0 0.9558 sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, ema, drop 0.121
+[2026-11-02T18:55:04+00:00] search ghost: 41 trials, best seed-0 0.9564 adamw lr 0.00308 wd 0.0955, bs 64, cosine, ls 0.022, crop 2 + flip, erase 0.283, mixup, ema, drop 0.011
+[2026-11-02T18:55:04+00:00] search shuffle: 41 trials, best seed-0 0.9552 adamw lr 0.0142 wd 0.0225, bs 128, onecycle, ls 0.139, crop 2 + flip, erase 0.367, ema, drop 0.025
+[2026-11-02T18:55:04+00:00] stage confirm: 36 runs planned, 12 already done, 0 failed before, 24 to run, parallel 3
+[2026-11-02T18:55:04+00:00] start mbv2-e3416c4c_e60__holdout__s1 (attempt 1, pid 71836, timeout 4140 s)
+[2026-11-02T18:55:04+00:00] start ghost-2f852c3d_e60__holdout__s1 (attempt 1, pid 47972, timeout 5220 s)
+[2026-11-02T18:55:04+00:00] start shuffle-b3a5f97b_e60__holdout__s1 (attempt 1, pid 75680, timeout 4140 s)
+[2026-11-02T19:14:20+00:00] done  shuffle-b3a5f97b_e60__holdout__s1: final val acc 0.9546, 1145.9 s
+[2026-11-02T19:14:20+00:00] start mbv2-e3416c4c_e60__holdout__s2 (attempt 1, pid 67796, timeout 4140 s)
+[2026-11-02T19:21:41+00:00] done  mbv2-e3416c4c_e60__holdout__s1: final val acc 0.9551, 1584.9 s
+[2026-11-02T19:21:41+00:00] start ghost-2f852c3d_e60__holdout__s2 (attempt 1, pid 74908, timeout 5220 s)
+[2026-11-02T19:23:17+00:00] done  ghost-2f852c3d_e60__holdout__s1: final val acc 0.9547, 1682.8 s
+[2026-11-02T19:23:17+00:00] start shuffle-b3a5f97b_e60__holdout__s2 (attempt 1, pid 46336, timeout 4140 s)
+[2026-11-02T19:41:08+00:00] done  mbv2-e3416c4c_e60__holdout__s2: final val acc 0.9547, 1595.8 s
+[2026-11-02T19:41:08+00:00] start mbv2-7b064a25_e60__holdout__s1 (attempt 1, pid 65820, timeout 4140 s)
+[2026-11-02T19:42:41+00:00] done  shuffle-b3a5f97b_e60__holdout__s2: final val acc 0.9529, 1154.5 s
+[2026-11-02T19:42:41+00:00] start ghost-b8de1dae_e60__holdout__s1 (attempt 1, pid 39280, timeout 5220 s)
+[2026-11-02T19:49:24+00:00] done  ghost-2f852c3d_e60__holdout__s2: final val acc 0.9543, 1651.4 s
+[2026-11-02T19:49:24+00:00] start shuffle-3e25e099_e60__holdout__s1 (attempt 1, pid 73184, timeout 4140 s)
+[2026-11-02T20:06:30+00:00] done  mbv2-7b064a25_e60__holdout__s1: final val acc 0.9545, 1511.4 s
+[2026-11-02T20:06:30+00:00] start mbv2-7b064a25_e60__holdout__s2 (attempt 1, pid 45832, timeout 4140 s)
+[2026-11-02T20:07:33+00:00] done  shuffle-3e25e099_e60__holdout__s1: final val acc 0.9534, 1082.0 s
+[2026-11-02T20:07:33+00:00] start ghost-b8de1dae_e60__holdout__s2 (attempt 1, pid 46308, timeout 5220 s)
+[2026-11-02T20:16:30+00:00] done  ghost-b8de1dae_e60__holdout__s1: final val acc 0.9543, 2019.8 s
+[2026-11-02T20:16:30+00:00] start shuffle-3e25e099_e60__holdout__s2 (attempt 1, pid 60040, timeout 4140 s)
+[2026-11-02T20:31:13+00:00] done  mbv2-7b064a25_e60__holdout__s2: final val acc 0.9549, 1469.2 s
+[2026-11-02T20:31:13+00:00] start mbv2-d863a9c0_e60__holdout__s1 (attempt 1, pid 68516, timeout 4140 s)
+[2026-11-02T20:34:19+00:00] done  shuffle-3e25e099_e60__holdout__s2: final val acc 0.9526, 1058.7 s
+[2026-11-02T20:34:19+00:00] start ghost-c762b24c_e60__holdout__s1 (attempt 1, pid 56960, timeout 5220 s)
+[2026-11-02T20:40:55+00:00] done  ghost-b8de1dae_e60__holdout__s2: final val acc 0.955, 1992.2 s
+[2026-11-02T20:40:55+00:00] start shuffle-1aaacd8b_e60__holdout__s1 (attempt 1, pid 68820, timeout 4140 s)
+[2026-11-02T20:55:49+00:00] done  mbv2-d863a9c0_e60__holdout__s1: final val acc 0.9541, 1466.9 s
+[2026-11-02T20:55:49+00:00] start mbv2-d863a9c0_e60__holdout__s2 (attempt 1, pid 58148, timeout 4140 s)
+[2026-11-02T20:59:28+00:00] done  shuffle-1aaacd8b_e60__holdout__s1: final val acc 0.9542, 1105.1 s
+[2026-11-02T20:59:28+00:00] start ghost-c762b24c_e60__holdout__s2 (attempt 1, pid 59624, timeout 5220 s)
+[2026-11-02T21:07:16+00:00] done  ghost-c762b24c_e60__holdout__s1: final val acc 0.9531, 1969.0 s
+[2026-11-02T21:07:16+00:00] start shuffle-1aaacd8b_e60__holdout__s2 (attempt 1, pid 64564, timeout 4140 s)
+[2026-11-02T21:20:11+00:00] done  mbv2-d863a9c0_e60__holdout__s2: final val acc 0.9563, 1451.6 s
+[2026-11-02T21:20:11+00:00] start mbv2-5887006e_e60__holdout__s1 (attempt 1, pid 44080, timeout 4140 s)
+[2026-11-02T21:25:41+00:00] done  shuffle-1aaacd8b_e60__holdout__s2: final val acc 0.9518, 1095.4 s
+[2026-11-02T21:25:41+00:00] start ghost-5887006e_e60__holdout__s1 (attempt 1, pid 57168, timeout 5220 s)
+[2026-11-02T21:33:56+00:00] done  ghost-c762b24c_e60__holdout__s2: final val acc 0.9548, 2058.1 s
+[2026-11-02T21:33:56+00:00] start shuffle-5887006e_e60__holdout__s1 (attempt 1, pid 38104, timeout 4140 s)
+[2026-11-02T21:44:23+00:00] done  mbv2-5887006e_e60__holdout__s1: final val acc 0.948, 1440.7 s
+[2026-11-02T21:44:23+00:00] start mbv2-5887006e_e60__holdout__s2 (attempt 1, pid 54200, timeout 4140 s)
+[2026-11-02T21:49:23+00:00] done  shuffle-5887006e_e60__holdout__s1: final val acc 0.9512, 919.7 s
+[2026-11-02T21:49:23+00:00] start ghost-5887006e_e60__holdout__s2 (attempt 1, pid 64888, timeout 5220 s)
+[2026-11-02T21:51:12+00:00] done  ghost-5887006e_e60__holdout__s1: final val acc 0.9484, 1519.8 s
+[2026-11-02T21:51:12+00:00] start shuffle-5887006e_e60__holdout__s2 (attempt 1, pid 50932, timeout 4140 s)
+[2026-11-02T22:06:54+00:00] done  shuffle-5887006e_e60__holdout__s2: final val acc 0.9477, 933.8 s
+[2026-11-02T22:09:21+00:00] done  mbv2-5887006e_e60__holdout__s2: final val acc 0.9493, 1487.7 s
+[2026-11-02T22:12:45+00:00] done  ghost-5887006e_e60__holdout__s2: final val acc 0.9478, 1393.2 s
+[2026-11-02T22:12:45+00:00] best recipe ghost: 0.9552 +/- 0.0011 adamw lr 0.00308 wd 0.0955, bs 64, cosine, ls 0.022, crop 2 + flip, erase 0.283, mixup, ema, drop 0.011 (stage 3 recipe: 0.9481)
+[2026-11-02T22:12:45+00:00] best recipe mbv2: 0.9552 +/- 0.0006 sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, ema, drop 0.121 (stage 3 recipe: 0.9488)
+[2026-11-02T22:12:45+00:00] best recipe shuffle: 0.9542 +/- 0.0012 adamw lr 0.0142 wd 0.0225, bs 128, onecycle, ls 0.139, crop 2 + flip, erase 0.367, ema, drop 0.025 (stage 3 recipe: 0.9488)
+[2026-11-02T22:12:45+00:00] stage ablation: 21 runs planned, 0 already done, 0 failed before, 21 to run, parallel 3
+[2026-11-02T22:12:45+00:00] start ghost-f7d4de43_e60__holdout__s0 (attempt 1, pid 50804, timeout 5220 s)
+[2026-11-02T22:12:45+00:00] start ghost-f7d4de43_e60__holdout__s1 (attempt 1, pid 44440, timeout 5220 s)
+[2026-11-02T22:12:45+00:00] start ghost-f7d4de43_e60__holdout__s2 (attempt 1, pid 61856, timeout 5220 s)
+[2026-11-02T22:42:58+00:00] done  ghost-f7d4de43_e60__holdout__s0: final val acc 0.9534, 1801.1 s
+[2026-11-02T22:42:58+00:00] start ghost-c5d46aaa_e60__holdout__s0 (attempt 1, pid 68332, timeout 5220 s)
+[2026-11-02T22:43:04+00:00] done  ghost-f7d4de43_e60__holdout__s1: final val acc 0.9544, 1807.2 s
+[2026-11-02T22:43:04+00:00] start ghost-c5d46aaa_e60__holdout__s1 (attempt 1, pid 43320, timeout 5220 s)
+[2026-11-02T22:43:25+00:00] done  ghost-f7d4de43_e60__holdout__s2: final val acc 0.9518, 1831.4 s
+[2026-11-02T22:43:25+00:00] start ghost-c5d46aaa_e60__holdout__s2 (attempt 1, pid 51260, timeout 5220 s)
+[2026-11-02T23:15:01+00:00] done  ghost-c5d46aaa_e60__holdout__s0: final val acc 0.9543, 1911.7 s
+[2026-11-02T23:15:01+00:00] start ghost-b405ed09_e60__holdout__s0 (attempt 1, pid 49140, timeout 5220 s)
+[2026-11-02T23:15:31+00:00] done  ghost-c5d46aaa_e60__holdout__s2: final val acc 0.9547, 1915.8 s
+[2026-11-02T23:15:31+00:00] start ghost-b405ed09_e60__holdout__s1 (attempt 1, pid 45212, timeout 5220 s)
+[2026-11-02T23:15:41+00:00] done  ghost-c5d46aaa_e60__holdout__s1: final val acc 0.9518, 1948.6 s
+[2026-11-02T23:15:41+00:00] start ghost-b405ed09_e60__holdout__s2 (attempt 1, pid 48824, timeout 5220 s)
+[2026-11-02T23:50:02+00:00] done  ghost-b405ed09_e60__holdout__s0: final val acc 0.9512, 2089.6 s
+[2026-11-02T23:50:02+00:00] start ghost-225f3cca_e60__holdout__s0 (attempt 1, pid 60848, timeout 5220 s)
+[2026-11-02T23:50:20+00:00] done  ghost-b405ed09_e60__holdout__s1: final val acc 0.9556, 2078.0 s
+[2026-11-02T23:50:20+00:00] done  ghost-b405ed09_e60__holdout__s2: final val acc 0.951, 2070.3 s
+[2026-11-02T23:50:20+00:00] start ghost-225f3cca_e60__holdout__s1 (attempt 1, pid 59952, timeout 5220 s)
+[2026-11-02T23:50:20+00:00] start ghost-225f3cca_e60__holdout__s2 (attempt 1, pid 57528, timeout 5220 s)
+[2026-11-03T00:27:27+00:00] done  ghost-225f3cca_e60__holdout__s0: final val acc 0.9539, 2232.1 s
+[2026-11-03T00:27:27+00:00] start ghost-91b17e50_e60__holdout__s0 (attempt 1, pid 72568, timeout 5220 s)
+[2026-11-03T00:27:54+00:00] done  ghost-225f3cca_e60__holdout__s1: final val acc 0.9553, 2244.6 s
+[2026-11-03T00:27:54+00:00] start ghost-91b17e50_e60__holdout__s1 (attempt 1, pid 69316, timeout 5220 s)
+[2026-11-03T00:27:57+00:00] done  ghost-225f3cca_e60__holdout__s2: final val acc 0.9542, 2247.1 s
+[2026-11-03T00:27:57+00:00] start ghost-91b17e50_e60__holdout__s2 (attempt 1, pid 75172, timeout 5220 s)
+[2026-11-03T01:07:24+00:00] done  ghost-91b17e50_e60__holdout__s0: final val acc 0.9544, 2386.1 s
+[2026-11-03T01:07:24+00:00] start ghost-42f13f92_e60__holdout__s0 (attempt 1, pid 59284, timeout 5220 s)
+[2026-11-03T01:07:30+00:00] done  ghost-91b17e50_e60__holdout__s1: final val acc 0.954, 2367.0 s
+[2026-11-03T01:07:30+00:00] start ghost-42f13f92_e60__holdout__s1 (attempt 1, pid 71868, timeout 5220 s)
+[2026-11-03T01:07:42+00:00] done  ghost-91b17e50_e60__holdout__s2: final val acc 0.9563, 2375.0 s
+[2026-11-03T01:07:42+00:00] start ghost-42f13f92_e60__holdout__s2 (attempt 1, pid 60264, timeout 5220 s)
+[2026-11-03T01:37:30+00:00] done  ghost-42f13f92_e60__holdout__s0: final val acc 0.9516, 1797.1 s
+[2026-11-03T01:37:30+00:00] start ghost-8f69da18_e60__holdout__s0 (attempt 1, pid 75068, timeout 5220 s)
+[2026-11-03T01:38:03+00:00] done  ghost-42f13f92_e60__holdout__s1: final val acc 0.9529, 1824.6 s
+[2026-11-03T01:38:03+00:00] done  ghost-42f13f92_e60__holdout__s2: final val acc 0.9564, 1814.3 s
+[2026-11-03T01:38:03+00:00] start ghost-8f69da18_e60__holdout__s1 (attempt 1, pid 64760, timeout 5220 s)
+[2026-11-03T01:38:03+00:00] start ghost-8f69da18_e60__holdout__s2 (attempt 1, pid 60096, timeout 5220 s)
+[2026-11-03T02:04:55+00:00] done  ghost-8f69da18_e60__holdout__s0: final val acc 0.9501, 1634.6 s
+[2026-11-03T02:05:22+00:00] done  ghost-8f69da18_e60__holdout__s1: final val acc 0.9512, 1630.9 s
+[2026-11-03T02:05:22+00:00] done  ghost-8f69da18_e60__holdout__s2: final val acc 0.9508, 1629.1 s
+[2026-11-03T02:05:22+00:00] stage long: 18 runs planned, 0 already done, 0 failed before, 18 to run, parallel 3
+[2026-11-03T02:05:22+00:00] start ghost-b8de1dae_e200__holdout__s0 (attempt 1, pid 46844, timeout 16560 s)
+[2026-11-03T02:05:22+00:00] start mbv2-e3416c4c_e200__holdout__s0 (attempt 1, pid 52828, timeout 12960 s)
+[2026-11-03T02:05:22+00:00] start shuffle-b3a5f97b_e200__holdout__s0 (attempt 1, pid 3892, timeout 12960 s)
+[2026-11-03T03:07:53+00:00] done  shuffle-b3a5f97b_e200__holdout__s0: final val acc 0.9574, 3727.2 s
+[2026-11-03T03:07:53+00:00] start ghost-b8de1dae_e200__holdout__s1 (attempt 1, pid 41528, timeout 16560 s)
+[2026-11-03T03:19:57+00:00] done  mbv2-e3416c4c_e200__holdout__s0: final val acc 0.9558, 4449.0 s
+[2026-11-03T03:19:57+00:00] start mbv2-e3416c4c_e200__holdout__s1 (attempt 1, pid 60808, timeout 12960 s)
+[2026-11-03T03:54:09+00:00] done  ghost-b8de1dae_e200__holdout__s0: final val acc 0.9553, 6502.4 s
+[2026-11-03T03:54:09+00:00] start shuffle-b3a5f97b_e200__holdout__s1 (attempt 1, pid 62228, timeout 12960 s)
+[2026-11-03T04:33:28+00:00] done  mbv2-e3416c4c_e200__holdout__s1: final val acc 0.956, 4400.2 s
+[2026-11-03T04:33:28+00:00] start ghost-b8de1dae_e200__holdout__s2 (attempt 1, pid 65868, timeout 16560 s)
+[2026-11-03T04:54:29+00:00] done  ghost-b8de1dae_e200__holdout__s1: final val acc 0.9563, 6387.1 s
+[2026-11-03T04:54:29+00:00] start mbv2-e3416c4c_e200__holdout__s2 (attempt 1, pid 44272, timeout 12960 s)
+[2026-11-03T04:56:56+00:00] done  shuffle-b3a5f97b_e200__holdout__s1: final val acc 0.9541, 3758.9 s
+[2026-11-03T04:56:56+00:00] start shuffle-b3a5f97b_e200__holdout__s2 (attempt 1, pid 73604, timeout 12960 s)
+[2026-11-03T06:00:06+00:00] done  shuffle-b3a5f97b_e200__holdout__s2: final val acc 0.9549, 3781.2 s
+[2026-11-03T06:00:06+00:00] start ghost-b8de1dae_e120__holdout__s0 (attempt 1, pid 46396, timeout 10080 s)
+[2026-11-03T06:08:21+00:00] done  mbv2-e3416c4c_e200__holdout__s2: final val acc 0.9566, 4423.8 s
+[2026-11-03T06:08:22+00:00] start mbv2-e3416c4c_e120__holdout__s0 (attempt 1, pid 44964, timeout 7920 s)
+[2026-11-03T06:16:19+00:00] done  ghost-b8de1dae_e200__holdout__s2: final val acc 0.9578, 6160.0 s
+[2026-11-03T06:16:19+00:00] start shuffle-b3a5f97b_e120__holdout__s0 (attempt 1, pid 61500, timeout 7920 s)
+[2026-11-03T06:53:43+00:00] done  mbv2-e3416c4c_e120__holdout__s0: final val acc 0.9552, 2711.0 s
+[2026-11-03T06:53:44+00:00] start ghost-b8de1dae_e120__holdout__s1 (attempt 1, pid 49552, timeout 10080 s)
+[2026-11-03T06:53:59+00:00] done  shuffle-b3a5f97b_e120__holdout__s0: final val acc 0.9556, 2250.8 s
+[2026-11-03T06:53:59+00:00] start mbv2-e3416c4c_e120__holdout__s1 (attempt 1, pid 60024, timeout 7920 s)
+[2026-11-03T07:05:14+00:00] done  ghost-b8de1dae_e120__holdout__s0: final val acc 0.9569, 3899.0 s
+[2026-11-03T07:05:14+00:00] start shuffle-b3a5f97b_e120__holdout__s1 (attempt 1, pid 62292, timeout 7920 s)
+[2026-11-03T07:39:06+00:00] done  mbv2-e3416c4c_e120__holdout__s1: final val acc 0.9564, 2697.4 s
+[2026-11-03T07:39:06+00:00] start ghost-b8de1dae_e120__holdout__s2 (attempt 1, pid 51372, timeout 10080 s)
+[2026-11-03T07:43:06+00:00] done  shuffle-b3a5f97b_e120__holdout__s1: final val acc 0.9558, 2262.5 s
+[2026-11-03T07:43:06+00:00] start mbv2-e3416c4c_e120__holdout__s2 (attempt 1, pid 53584, timeout 7920 s)
+[2026-11-03T07:58:12+00:00] done  ghost-b8de1dae_e120__holdout__s1: final val acc 0.9565, 3860.0 s
+[2026-11-03T07:58:12+00:00] start shuffle-b3a5f97b_e120__holdout__s2 (attempt 1, pid 71492, timeout 7920 s)
+[2026-11-03T08:28:22+00:00] done  mbv2-e3416c4c_e120__holdout__s2: final val acc 0.9559, 2704.7 s
+[2026-11-03T08:35:37+00:00] done  shuffle-b3a5f97b_e120__holdout__s2: final val acc 0.951, 2236.9 s
+[2026-11-03T08:39:10+00:00] done  ghost-b8de1dae_e120__holdout__s2: final val acc 0.9564, 3597.7 s
+[2026-11-03T08:39:10+00:00] handoff mbv2: 200 epochs, 0.9561 +/- 0.0004 60 ep 0.9552, 120 ep 0.9558, 200 ep 0.9561
+[2026-11-03T08:39:10+00:00] handoff ghost: 120 epochs, 0.9566 +/- 0.0003 60 ep 0.9552, 120 ep 0.9566, 200 ep 0.9565
+[2026-11-03T08:39:10+00:00] handoff shuffle: 200 epochs, 0.9555 +/- 0.0017 60 ep 0.9542, 120 ep 0.9541, 200 ep 0.9555
+[2026-11-03T08:39:10+00:00] stage report: 0 runs planned, 0 already done, 0 failed before, 0 to run, parallel 3
+[2026-11-03T08:39:16+00:00] stage 4 report written: logs/pipelines/stage4_recipe/stage4_results.md
+[2026-11-03T08:39:16+00:00] finished: 198/198 runs completed
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\stage4_results.md
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\stage4_tables.json
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\fig_search_progress.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\fig_importance.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\fig_hparams.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\fig_ablation.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\fig_epochs.png
+E:\UK\上学期\Machine Learning\code assignment\logs\pipelines\stage4_recipe\fig_curves.png

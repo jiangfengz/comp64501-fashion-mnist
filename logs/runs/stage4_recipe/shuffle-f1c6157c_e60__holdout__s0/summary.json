@@ -1,0 +1,106 @@
+{
+  "run_id": "shuffle-f1c6157c_e60__holdout__s0",
+  "plan": "stage4_recipe",
+  "name": "shuffle-f1c6157c_e60",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99578,
+  "final_val_acc": 0.9518,
+  "final_val_loss": 0.24977672696113587,
+  "final_val_acc_raw": 0.9517,
+  "best_val_acc": 0.9523,
+  "best_epoch": 55,
+  "final_train_loss": 0.7388886318621959,
+  "final_train_acc": 0.9543854033290653,
+  "n_epochs": 60,
+  "train_time_s": 1555.2,
+  "time_per_epoch_s": 25.88,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "16dcd32+dirty",
+  "config_hash": "b51b52c64f28",
+  "finished_at": "2026-11-02T13:12:47+00:00",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.033
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 64,
+    "learning_rate": 0.0302,
+    "optimizer": "adamw",
+    "weight_decay": 0.00413,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.134,
+    "augment": {
+      "crop_padding": 3,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.307
+    },
+    "mix": null,
+    "ema": 0.999,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "shuffle",
+    "family": "shufflenetv2",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.0302,
+      "weight_decay": 0.00413,
+      "batch_size": 64,
+      "scheduler": "onecycle",
+      "label_smoothing": 0.134,
+      "crop_padding": 3,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.307,
+      "mix": "none",
+      "ema": true,
+      "dropout": 0.033
+    },
+    "recipe_id": "f1c6157c",
+    "epochs": 60,
+    "stage": "search3",
+    "desc": "adamw lr 0.0302 wd 0.00413, bs 64, onecycle, ls 0.134, crop 3 + flip, erase 0.307, ema, drop 0.033",
+    "trial_round": 3,
+    "baseline": false
+  },
+  "reloaded_val_acc": 0.9518,
+  "reloaded_val_loss": 0.24977672696113587,
+  "val_acc_per_class": [
+    0.914,
+    0.993,
+    0.942,
+    0.955,
+    0.934,
+    0.991,
+    0.837,
+    0.982,
+    0.994,
+    0.976
+  ]
+}

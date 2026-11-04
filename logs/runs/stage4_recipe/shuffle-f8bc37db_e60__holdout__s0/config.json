@@ -1,0 +1,79 @@
+{
+  "run_id": "shuffle-f8bc37db_e60__holdout__s0",
+  "name": "shuffle-f8bc37db_e60",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.055
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 256,
+    "learning_rate": 0.00886,
+    "optimizer": "adamw",
+    "weight_decay": 0.0137,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 3,
+    "label_smoothing": 0.028,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.307
+    },
+    "mix": null,
+    "ema": 0.999,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "cand": "shuffle",
+    "family": "shufflenetv2",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.00886,
+      "weight_decay": 0.0137,
+      "batch_size": 256,
+      "scheduler": "cosine",
+      "label_smoothing": 0.028,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.307,
+      "mix": "none",
+      "ema": true,
+      "dropout": 0.055
+    },
+    "recipe_id": "f8bc37db",
+    "epochs": 60,
+    "stage": "search1",
+    "desc": "adamw lr 0.00886 wd 0.0137, bs 256, cosine, ls 0.028, crop 2 + flip, erase 0.307, ema, drop 0.055",
+    "trial_round": 1,
+    "baseline": false
+  },
+  "plan": "stage4_recipe"
+}

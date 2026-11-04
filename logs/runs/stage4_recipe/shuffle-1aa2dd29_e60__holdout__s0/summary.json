@@ -1,0 +1,106 @@
+{
+  "run_id": "shuffle-1aa2dd29_e60__holdout__s0",
+  "plan": "stage4_recipe",
+  "name": "shuffle-1aa2dd29_e60",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99578,
+  "final_val_acc": 0.9482,
+  "final_val_loss": 0.2052657812833786,
+  "final_val_acc_raw": 0.9482,
+  "best_val_acc": 0.9489,
+  "best_epoch": 52,
+  "final_train_loss": 0.5019894722180489,
+  "final_train_acc": 0.9691105769230769,
+  "n_epochs": 60,
+  "train_time_s": 937.9,
+  "time_per_epoch_s": 15.58,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "16dcd32+dirty",
+  "config_hash": "982772698f30",
+  "finished_at": "2026-11-02T07:35:39+00:00",
+  "model": {
+    "arch": "shufflenetv2",
+    "widths": [
+      48,
+      96,
+      194
+    ],
+    "blocks": [
+      1,
+      4,
+      3
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "kernel_size": 3,
+    "stem_width": 16,
+    "dropout": 0.009
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 128,
+    "learning_rate": 0.00457,
+    "optimizer": "adamw",
+    "weight_decay": 0.000577,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 3,
+    "label_smoothing": 0.08,
+    "augment": {
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.03
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "shuffle",
+    "family": "shufflenetv2",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.00457,
+      "weight_decay": 0.000577,
+      "batch_size": 128,
+      "scheduler": "cosine",
+      "label_smoothing": 0.08,
+      "crop_padding": 4,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.03,
+      "mix": "none",
+      "ema": false,
+      "dropout": 0.009
+    },
+    "recipe_id": "1aa2dd29",
+    "epochs": 60,
+    "stage": "search1",
+    "desc": "adamw lr 0.00457 wd 0.000577, bs 128, cosine, ls 0.08, crop 4 + flip, erase 0.03, drop 0.009",
+    "trial_round": 1,
+    "baseline": false
+  },
+  "reloaded_val_acc": 0.9482,
+  "reloaded_val_loss": 0.2052657812833786,
+  "val_acc_per_class": [
+    0.909,
+    0.99,
+    0.927,
+    0.952,
+    0.931,
+    0.988,
+    0.831,
+    0.982,
+    0.994,
+    0.978
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "rule": "per candidate: best 3-seed recipe at 60 epochs, then the epoch count (60 / 120 / 200) with the highest 3-seed mean",
+  "candidates": [
+    {
+      "name": "ghost-b8de1dae_e120",
+      "cand": "ghost",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00308,
+        "weight_decay": 0.0955,
+        "batch_size": 64,
+        "scheduler": "cosine",
+        "label_smoothing": 0.022,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.283,
+        "mix": "mixup",
+        "ema": true,
+        "dropout": 0.011
+      },
+      "recipe_id": "b8de1dae",
+      "epochs": 120,
+      "desc": "adamw lr 0.00308 wd 0.0955, bs 64, cosine, ls 0.022, crop 2 + flip, erase 0.283, mixup, ema, drop 0.011",
+      "params": 99857,
+      "accs": {
+        "0": 0.9569,
+        "1": 0.9565,
+        "2": 0.9564
+      },
+      "mean": 0.9566,
+      "std": 0.00026457513110642993,
+      "n_seeds": 3,
+      "model": {
+        "arch": "ghostnet",
+        "widths": [
+          44,
+          88,
+          174
+        ],
+        "blocks": [
+          2,
+          3,
+          1
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "expansion": 2,
+        "kernel_size": 3,
+        "stem_width": 16,
+        "attention": "eca",
+        "dropout": 0.011
+      },
+      "train": {
+        "n_epochs": 120,
+        "batch_size": 64,
+        "learning_rate": 0.00308,
+        "optimizer": "adamw",
+        "weight_decay": 0.0955,
+        "momentum": 0.9,
+        "scheduler": "cosine",
+        "warmup_epochs": 6,
+        "label_smoothing": 0.022,
+        "augment": {
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": null,
+          "erasing": 0.283
+        },
+        "mix": "mixup",
+        "ema": 0.999,
+        "num_workers": 1,
+        "amp": true,
+        "channels_last": false
+      },
+      "by_epochs": {
+        "120": {
+          "mean": 0.9566,
+          "std": 0.00026457513110642993
+        },
+        "200": {
+          "mean": 0.9564666666666666,
+          "std": 0.0012583057392117633
+        },
+        "60": {
+          "mean": 0.9552333333333333,
+          "std": 0.001069267662156366
+        }
+      }
+    },
+    {
+      "name": "mbv2-e3416c4c_e200",
+      "cand": "mbv2",
+      "recipe": {
+        "optimizer": "sgd",
+        "lr": 0.0204,
+        "weight_decay": 0.00195,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.066,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.262,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.121
+      },
+      "recipe_id": "e3416c4c",
+      "epochs": 200,
+      "desc": "sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, ema, drop 0.121",
+      "params": 98450,
+      "accs": {
+        "0": 0.9558,
+        "1": 0.956,
+        "2": 0.9566
+      },
+      "mean": 0.9561333333333333,
+      "std": 0.0004163331998932429,
+      "n_seeds": 3,
+      "model": {
+        "arch": "mobilenetv2",
+        "widths": [
+          20,
+          28,
+          42
+        ],
+        "blocks": [
+          2,
+          3,
+          2
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "expansion": 6,
+        "kernel_size": 5,
+        "stem_width": 16,
+        "activation": "relu6",
+        "dropout": 0.121
+      },
+      "train": {
+        "n_epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0204,
+        "optimizer": "sgd",
+        "weight_decay": 0.00195,
+        "momentum": 0.9,
+        "scheduler": "onecycle",
+        "warmup_epochs": 0,
+        "label_smoothing": 0.066,
+        "augment": {
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": null,
+          "erasing": 0.262
+        },
+        "mix": null,
+        "ema": 0.999,
+        "num_workers": 1,
+        "amp": true,
+        "channels_last": true
+      },
+      "by_epochs": {
+        "200": {
+          "mean": 0.9561333333333333,
+          "std": 0.0004163331998932429
+        },
+        "120": {
+          "mean": 0.9558333333333332,
+          "std": 0.0006027713773341566
+        },
+        "60": {
+          "mean": 0.9551999999999999,
+          "std": 0.0005567764362830006
+        }
+      }
+    },
+    {
+      "name": "shuffle-b3a5f97b_e200",
+      "cand": "shuffle",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0142,
+        "weight_decay": 0.0225,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.139,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.367,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.025
+      },
+      "recipe_id": "b3a5f97b",
+      "epochs": 200,
+      "desc": "adamw lr 0.0142 wd 0.0225, bs 128, onecycle, ls 0.139, crop 2 + flip, erase 0.367, ema, drop 0.025",
+      "params": 99578,
+      "accs": {
+        "0": 0.9574,
+        "1": 0.9541,
+        "2": 0.9549
+      },
+      "mean": 0.9554666666666667,
+      "std": 0.0017214335111567557,
+      "n_seeds": 3,
+      "model": {
+        "arch": "shufflenetv2",
+        "widths": [
+          48,
+          96,
+          194
+        ],
+        "blocks": [
+          1,
+          4,
+          3
+        ],
+        "strides": [
+          1,
+          2,
+          2
+        ],
+        "kernel_size": 3,
+        "stem_width": 16,
+        "dropout": 0.025
+      },
+      "train": {
+        "n_epochs": 200,
+        "batch_size": 128,
+        "learning_rate": 0.0142,
+        "optimizer": "adamw",
+        "weight_decay": 0.0225,
+        "momentum": 0.9,
+        "scheduler": "onecycle",
+        "warmup_epochs": 0,
+        "label_smoothing": 0.139,
+        "augment": {
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": null,
+          "erasing": 0.367
+        },
+        "mix": null,
+        "ema": 0.999,
+        "num_workers": 1,
+        "amp": true,
+        "channels_last": false
+      },
+      "by_epochs": {
+        "200": {
+          "mean": 0.9554666666666667,
+          "std": 0.0017214335111567557
+        },
+        "60": {
+          "mean": 0.9542333333333334,
+          "std": 0.001193035344544923
+        },
+        "120": {
+          "mean": 0.9541333333333334,
+          "std": 0.002715388247255528
+        }
+      }
+    }
+  ]
+}

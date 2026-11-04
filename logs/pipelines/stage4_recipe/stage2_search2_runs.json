@@ -1,0 +1,1710 @@
+[
+  {
+    "run_id": "mbv2-22a695d3_e60__holdout__s0",
+    "name": "mbv2-22a695d3_e60",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.206
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.033,
+      "optimizer": "sgd",
+      "weight_decay": 0.00192,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.074,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.225
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "family": "mobilenetv2",
+      "recipe": {
+        "optimizer": "sgd",
+        "lr": 0.033,
+        "weight_decay": 0.00192,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.074,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.225,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.206
+      },
+      "recipe_id": "22a695d3",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "sgd lr 0.033 wd 0.00192, bs 128, onecycle, ls 0.074, crop 2 + flip, erase 0.225, ema, drop 0.206",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "ghost-9bab431b_e60__holdout__s0",
+    "name": "ghost-9bab431b_e60",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.002
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 64,
+      "learning_rate": 0.00512,
+      "optimizer": "adamw",
+      "weight_decay": 0.0449,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 3,
+      "label_smoothing": 0.014,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.287
+      },
+      "mix": "mixup",
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "family": "ghostnet",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00512,
+        "weight_decay": 0.0449,
+        "batch_size": 64,
+        "scheduler": "cosine",
+        "label_smoothing": 0.014,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.287,
+        "mix": "mixup",
+        "ema": true,
+        "dropout": 0.002
+      },
+      "recipe_id": "9bab431b",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00512 wd 0.0449, bs 64, cosine, ls 0.014, crop 2 + flip, erase 0.287, mixup, ema, drop 0.002",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 29,
+    "timeout_s": 5220
+  },
+  {
+    "run_id": "shuffle-5b3238de_e60__holdout__s0",
+    "name": "shuffle-5b3238de_e60",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.113
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0216,
+      "optimizer": "adamw",
+      "weight_decay": 0.00173,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.111,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.42
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "family": "shufflenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0216,
+        "weight_decay": 0.00173,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.111,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.42,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.113
+      },
+      "recipe_id": "5b3238de",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.0216 wd 0.00173, bs 128, onecycle, ls 0.111, crop 2 + flip, erase 0.42, ema, drop 0.113",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "mbv2-deaf387f_e60__holdout__s0",
+    "name": "mbv2-deaf387f_e60",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.297
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0317,
+      "optimizer": "sgd",
+      "weight_decay": 3.48e-05,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.125,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.279
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "family": "mobilenetv2",
+      "recipe": {
+        "optimizer": "sgd",
+        "lr": 0.0317,
+        "weight_decay": 3.48e-05,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.125,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.279,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.297
+      },
+      "recipe_id": "deaf387f",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "sgd lr 0.0317 wd 3.48e-05, bs 128, onecycle, ls 0.125, crop 2 + flip, erase 0.279, ema, drop 0.297",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "ghost-dd0d3146_e60__holdout__s0",
+    "name": "ghost-dd0d3146_e60",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.058
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 64,
+      "learning_rate": 0.00344,
+      "optimizer": "adamw",
+      "weight_decay": 0.00139,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 3,
+      "label_smoothing": 0.094,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.383
+      },
+      "mix": "mixup",
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "family": "ghostnet",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00344,
+        "weight_decay": 0.00139,
+        "batch_size": 64,
+        "scheduler": "cosine",
+        "label_smoothing": 0.094,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.383,
+        "mix": "mixup",
+        "ema": true,
+        "dropout": 0.058
+      },
+      "recipe_id": "dd0d3146",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00344 wd 0.00139, bs 64, cosine, ls 0.094, crop 2 + flip, erase 0.383, mixup, ema, drop 0.058",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 29,
+    "timeout_s": 5220
+  },
+  {
+    "run_id": "shuffle-144e59ed_e60__holdout__s0",
+    "name": "shuffle-144e59ed_e60",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.003
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 256,
+      "learning_rate": 0.0262,
+      "optimizer": "adamw",
+      "weight_decay": 0.0111,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.124,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.399
+      },
+      "mix": "cutmix",
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "family": "shufflenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0262,
+        "weight_decay": 0.0111,
+        "batch_size": 256,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.124,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.399,
+        "mix": "cutmix",
+        "ema": true,
+        "dropout": 0.003
+      },
+      "recipe_id": "144e59ed",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.0262 wd 0.0111, bs 256, onecycle, ls 0.124, crop 2 + flip, erase 0.399, cutmix, ema, drop 0.003",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "mbv2-a695e0f1_e60__holdout__s0",
+    "name": "mbv2-a695e0f1_e60",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.012
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.00501,
+      "optimizer": "adamw",
+      "weight_decay": 0.0941,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.047,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "trivial",
+        "erasing": 0.322
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "family": "mobilenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00501,
+        "weight_decay": 0.0941,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.047,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "trivial",
+        "erasing": 0.322,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.012
+      },
+      "recipe_id": "a695e0f1",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00501 wd 0.0941, bs 128, onecycle, ls 0.047, crop 2 + flip, trivial, erase 0.322, ema, drop 0.012",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "ghost-6465d078_e60__holdout__s0",
+    "name": "ghost-6465d078_e60",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.071
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 64,
+      "learning_rate": 0.00411,
+      "optimizer": "adamw",
+      "weight_decay": 0.0723,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 3,
+      "label_smoothing": 0.034,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.25
+      },
+      "mix": "cutmix",
+      "ema": null,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "family": "ghostnet",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00411,
+        "weight_decay": 0.0723,
+        "batch_size": 64,
+        "scheduler": "cosine",
+        "label_smoothing": 0.034,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.25,
+        "mix": "cutmix",
+        "ema": false,
+        "dropout": 0.071
+      },
+      "recipe_id": "6465d078",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00411 wd 0.0723, bs 64, cosine, ls 0.034, crop 2 + flip, erase 0.25, cutmix, drop 0.071",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 29,
+    "timeout_s": 5220
+  },
+  {
+    "run_id": "shuffle-70e7ba38_e60__holdout__s0",
+    "name": "shuffle-70e7ba38_e60",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.018
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0185,
+      "optimizer": "adamw",
+      "weight_decay": 0.0209,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.131,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.111
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "family": "shufflenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0185,
+        "weight_decay": 0.0209,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.131,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.111,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.018
+      },
+      "recipe_id": "70e7ba38",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.0185 wd 0.0209, bs 128, onecycle, ls 0.131, crop 2 + flip, erase 0.111, ema, drop 0.018",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "mbv2-1dd099ea_e60__holdout__s0",
+    "name": "mbv2-1dd099ea_e60",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.178
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0563,
+      "optimizer": "sgd",
+      "weight_decay": 1.13e-05,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.118,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.197
+      },
+      "mix": "mixup",
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "family": "mobilenetv2",
+      "recipe": {
+        "optimizer": "sgd",
+        "lr": 0.0563,
+        "weight_decay": 1.13e-05,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.118,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.197,
+        "mix": "mixup",
+        "ema": true,
+        "dropout": 0.178
+      },
+      "recipe_id": "1dd099ea",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "sgd lr 0.0563 wd 1.13e-05, bs 128, onecycle, ls 0.118, crop 2 + flip, erase 0.197, mixup, ema, drop 0.178",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "ghost-655c05b1_e60__holdout__s0",
+    "name": "ghost-655c05b1_e60",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.098
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 64,
+      "learning_rate": 0.00465,
+      "optimizer": "adamw",
+      "weight_decay": 0.00296,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 3,
+      "label_smoothing": 0.044,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.428
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "family": "ghostnet",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00465,
+        "weight_decay": 0.00296,
+        "batch_size": 64,
+        "scheduler": "cosine",
+        "label_smoothing": 0.044,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.428,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.098
+      },
+      "recipe_id": "655c05b1",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00465 wd 0.00296, bs 64, cosine, ls 0.044, crop 2 + flip, erase 0.428, ema, drop 0.098",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 29,
+    "timeout_s": 5220
+  },
+  {
+    "run_id": "shuffle-b6a78b89_e60__holdout__s0",
+    "name": "shuffle-b6a78b89_e60",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.003
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.00581,
+      "optimizer": "adamw",
+      "weight_decay": 0.00205,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.079,
+      "augment": {
+        "crop_padding": 3,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.35
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "family": "shufflenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00581,
+        "weight_decay": 0.00205,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.079,
+        "crop_padding": 3,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.35,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.003
+      },
+      "recipe_id": "b6a78b89",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00581 wd 0.00205, bs 128, onecycle, ls 0.079, crop 3 + flip, erase 0.35, ema, drop 0.003",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "mbv2-4e4d1d08_e60__holdout__s0",
+    "name": "mbv2-4e4d1d08_e60",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.249
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0945,
+      "optimizer": "sgd",
+      "weight_decay": 0.00155,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.043,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.475
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "family": "mobilenetv2",
+      "recipe": {
+        "optimizer": "sgd",
+        "lr": 0.0945,
+        "weight_decay": 0.00155,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.043,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.475,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.249
+      },
+      "recipe_id": "4e4d1d08",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "sgd lr 0.0945 wd 0.00155, bs 128, onecycle, ls 0.043, crop 2 + flip, erase 0.475, ema, drop 0.249",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "ghost-09d43ffd_e60__holdout__s0",
+    "name": "ghost-09d43ffd_e60",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.12
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 64,
+      "learning_rate": 0.057,
+      "optimizer": "adamw",
+      "weight_decay": 0.000602,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 3,
+      "label_smoothing": 0.05,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.23
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "family": "ghostnet",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.057,
+        "weight_decay": 0.000602,
+        "batch_size": 64,
+        "scheduler": "cosine",
+        "label_smoothing": 0.05,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.23,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.12
+      },
+      "recipe_id": "09d43ffd",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.057 wd 0.000602, bs 64, cosine, ls 0.05, crop 2 + flip, erase 0.23, ema, drop 0.12",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 29,
+    "timeout_s": 5220
+  },
+  {
+    "run_id": "shuffle-d62999e0_e60__holdout__s0",
+    "name": "shuffle-d62999e0_e60",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.069
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0582,
+      "optimizer": "adamw",
+      "weight_decay": 0.00634,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.145,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": false,
+        "auto": null,
+        "erasing": 0.361
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "family": "shufflenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0582,
+        "weight_decay": 0.00634,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.145,
+        "crop_padding": 2,
+        "hflip": false,
+        "auto": "none",
+        "erasing": 0.361,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.069
+      },
+      "recipe_id": "d62999e0",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.0582 wd 0.00634, bs 128, onecycle, ls 0.145, crop 2, erase 0.361, ema, drop 0.069",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "mbv2-2efb125d_e60__holdout__s0",
+    "name": "mbv2-2efb125d_e60",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.195
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.00523,
+      "optimizer": "adamw",
+      "weight_decay": 0.00606,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.036,
+      "augment": {
+        "crop_padding": 1,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.164
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "family": "mobilenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00523,
+        "weight_decay": 0.00606,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.036,
+        "crop_padding": 1,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.164,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.195
+      },
+      "recipe_id": "2efb125d",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00523 wd 0.00606, bs 128, onecycle, ls 0.036, crop 1 + flip, erase 0.164, ema, drop 0.195",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "ghost-78ab3110_e60__holdout__s0",
+    "name": "ghost-78ab3110_e60",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.009
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 64,
+      "learning_rate": 0.00699,
+      "optimizer": "adamw",
+      "weight_decay": 0.0014,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 3,
+      "label_smoothing": 0.055,
+      "augment": {
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": "trivial",
+        "erasing": 0.491
+      },
+      "mix": "mixup",
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "family": "ghostnet",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.00699,
+        "weight_decay": 0.0014,
+        "batch_size": 64,
+        "scheduler": "cosine",
+        "label_smoothing": 0.055,
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": "trivial",
+        "erasing": 0.491,
+        "mix": "mixup",
+        "ema": true,
+        "dropout": 0.009
+      },
+      "recipe_id": "78ab3110",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.00699 wd 0.0014, bs 64, cosine, ls 0.055, crop 4 + flip, trivial, erase 0.491, mixup, ema, drop 0.009",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 29,
+    "timeout_s": 5220
+  },
+  {
+    "run_id": "shuffle-af64e1af_e60__holdout__s0",
+    "name": "shuffle-af64e1af_e60",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.005
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 256,
+      "learning_rate": 0.0046,
+      "optimizer": "adamw",
+      "weight_decay": 0.0233,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.129,
+      "augment": {
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.236
+      },
+      "mix": "cutmix",
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "family": "shufflenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0046,
+        "weight_decay": 0.0233,
+        "batch_size": 256,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.129,
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.236,
+        "mix": "cutmix",
+        "ema": true,
+        "dropout": 0.005
+      },
+      "recipe_id": "af64e1af",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.0046 wd 0.0233, bs 256, onecycle, ls 0.129, crop 4 + flip, erase 0.236, cutmix, ema, drop 0.005",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "mbv2-7b12ef1b_e60__holdout__s0",
+    "name": "mbv2-7b12ef1b_e60",
+    "model": {
+      "arch": "mobilenetv2",
+      "widths": [
+        20,
+        28,
+        42
+      ],
+      "blocks": [
+        2,
+        3,
+        2
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 6,
+      "kernel_size": 5,
+      "stem_width": 16,
+      "activation": "relu6",
+      "dropout": 0.126
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0641,
+      "optimizer": "sgd",
+      "weight_decay": 0.000581,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.12,
+      "augment": {
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.197
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": true
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "mbv2",
+      "family": "mobilenetv2",
+      "recipe": {
+        "optimizer": "sgd",
+        "lr": 0.0641,
+        "weight_decay": 0.000581,
+        "batch_size": 128,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.12,
+        "crop_padding": 4,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.197,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.126
+      },
+      "recipe_id": "7b12ef1b",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "sgd lr 0.0641 wd 0.000581, bs 128, onecycle, ls 0.12, crop 4 + flip, erase 0.197, ema, drop 0.126",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  },
+  {
+    "run_id": "ghost-2f852c3d_e60__holdout__s0",
+    "name": "ghost-2f852c3d_e60",
+    "model": {
+      "arch": "ghostnet",
+      "widths": [
+        44,
+        88,
+        174
+      ],
+      "blocks": [
+        2,
+        3,
+        1
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "expansion": 2,
+      "kernel_size": 3,
+      "stem_width": 16,
+      "attention": "eca",
+      "dropout": 0.064
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.0173,
+      "optimizer": "adamw",
+      "weight_decay": 0.0144,
+      "momentum": 0.9,
+      "scheduler": "cosine",
+      "warmup_epochs": 3,
+      "label_smoothing": 0.013,
+      "augment": {
+        "crop_padding": 1,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.293
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "ghost",
+      "family": "ghostnet",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0173,
+        "weight_decay": 0.0144,
+        "batch_size": 128,
+        "scheduler": "cosine",
+        "label_smoothing": 0.013,
+        "crop_padding": 1,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.293,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.064
+      },
+      "recipe_id": "2f852c3d",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.0173 wd 0.0144, bs 128, cosine, ls 0.013, crop 1 + flip, erase 0.293, ema, drop 0.064",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 29,
+    "timeout_s": 5220
+  },
+  {
+    "run_id": "shuffle-0acf41b9_e60__holdout__s0",
+    "name": "shuffle-0acf41b9_e60",
+    "model": {
+      "arch": "shufflenetv2",
+      "widths": [
+        48,
+        96,
+        194
+      ],
+      "blocks": [
+        1,
+        4,
+        3
+      ],
+      "strides": [
+        1,
+        2,
+        2
+      ],
+      "kernel_size": 3,
+      "stem_width": 16,
+      "dropout": 0.051
+    },
+    "train": {
+      "n_epochs": 60,
+      "batch_size": 64,
+      "learning_rate": 0.0281,
+      "optimizer": "adamw",
+      "weight_decay": 0.00348,
+      "momentum": 0.9,
+      "scheduler": "onecycle",
+      "warmup_epochs": 0,
+      "label_smoothing": 0.109,
+      "augment": {
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": null,
+        "erasing": 0.331
+      },
+      "mix": null,
+      "ema": 0.999,
+      "num_workers": 1,
+      "amp": true,
+      "channels_last": false
+    },
+    "split": "holdout",
+    "fold": null,
+    "seed": 0,
+    "use_gpu": true,
+    "save_weights": true,
+    "max_params": 100000,
+    "tags": {
+      "cand": "shuffle",
+      "family": "shufflenetv2",
+      "recipe": {
+        "optimizer": "adamw",
+        "lr": 0.0281,
+        "weight_decay": 0.00348,
+        "batch_size": 64,
+        "scheduler": "onecycle",
+        "label_smoothing": 0.109,
+        "crop_padding": 2,
+        "hflip": true,
+        "auto": "none",
+        "erasing": 0.331,
+        "mix": "none",
+        "ema": true,
+        "dropout": 0.051
+      },
+      "recipe_id": "0acf41b9",
+      "epochs": 60,
+      "stage": "search2",
+      "desc": "adamw lr 0.0281 wd 0.00348, bs 64, onecycle, ls 0.109, crop 2 + flip, erase 0.331, ema, drop 0.051",
+      "trial_round": 2,
+      "baseline": false
+    },
+    "expected_minutes": 23,
+    "timeout_s": 4140
+  }
+]

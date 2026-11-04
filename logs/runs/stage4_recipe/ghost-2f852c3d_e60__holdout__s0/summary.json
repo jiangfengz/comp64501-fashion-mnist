@@ -1,0 +1,108 @@
+{
+  "run_id": "ghost-2f852c3d_e60__holdout__s0",
+  "plan": "stage4_recipe",
+  "name": "ghost-2f852c3d_e60",
+  "split": "holdout",
+  "fold": null,
+  "seed": 0,
+  "params": 99857,
+  "final_val_acc": 0.9564,
+  "final_val_loss": 0.14110367745161057,
+  "final_val_acc_raw": 0.9552,
+  "best_val_acc": 0.9568,
+  "best_epoch": 48,
+  "final_train_loss": 0.17271505502554085,
+  "final_train_acc": 0.9741386217948718,
+  "n_epochs": 60,
+  "train_time_s": 1592.5,
+  "time_per_epoch_s": 26.5,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "16dcd32+dirty",
+  "config_hash": "3c7b3123dee5",
+  "finished_at": "2026-11-02T12:37:50+00:00",
+  "model": {
+    "arch": "ghostnet",
+    "widths": [
+      44,
+      88,
+      174
+    ],
+    "blocks": [
+      2,
+      3,
+      1
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 2,
+    "kernel_size": 3,
+    "stem_width": 16,
+    "attention": "eca",
+    "dropout": 0.064
+  },
+  "train": {
+    "n_epochs": 60,
+    "batch_size": 128,
+    "learning_rate": 0.0173,
+    "optimizer": "adamw",
+    "weight_decay": 0.0144,
+    "momentum": 0.9,
+    "scheduler": "cosine",
+    "warmup_epochs": 3,
+    "label_smoothing": 0.013,
+    "augment": {
+      "crop_padding": 1,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.293
+    },
+    "mix": null,
+    "ema": 0.999,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": false
+  },
+  "tags": {
+    "cand": "ghost",
+    "family": "ghostnet",
+    "recipe": {
+      "optimizer": "adamw",
+      "lr": 0.0173,
+      "weight_decay": 0.0144,
+      "batch_size": 128,
+      "scheduler": "cosine",
+      "label_smoothing": 0.013,
+      "crop_padding": 1,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.293,
+      "mix": "none",
+      "ema": true,
+      "dropout": 0.064
+    },
+    "recipe_id": "2f852c3d",
+    "epochs": 60,
+    "stage": "search2",
+    "desc": "adamw lr 0.0173 wd 0.0144, bs 128, cosine, ls 0.013, crop 1 + flip, erase 0.293, ema, drop 0.064",
+    "trial_round": 2,
+    "baseline": false
+  },
+  "reloaded_val_acc": 0.9564,
+  "reloaded_val_loss": 0.14110367745161057,
+  "val_acc_per_class": [
+    0.93,
+    0.996,
+    0.936,
+    0.96,
+    0.941,
+    0.993,
+    0.854,
+    0.982,
+    0.994,
+    0.978
+  ]
+}

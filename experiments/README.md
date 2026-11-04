@@ -130,6 +130,18 @@ are identical (resuming needs that).
 - `test_architectures.py`: forward / backward / parameter-count checks of every family and attention variant.
 - `plans/stage3_arch.py`: the architecture search; `plans/stage3_smoke.py`: 2-epoch timing of every family.
 
+## Stage 4 additions
+
+- `stage4_space.py`: the training-recipe search space, recipe to `Net` / `train_fashion_model` kwargs, and `propose`
+  (Optuna TPE rebuilt from saved results with a fixed seed, as in stage 3).
+- `plans/stage4_recipe.py`: the recipe search, confirmation, ablation and long training; `handoff.json` is the output for
+  stage 5. `stage4_report.py` writes the tables and figures. `plans/stage4_smoke.py` and `plans/stage4_speed.py` are the
+  checks run before it. Summary: `logs/stage4_summary.md`.
+- `test_training_features.py`: CPU checks of MixUp / CutMix, EMA and channels_last, including the marker-style 30-image run.
+- Speed: these small models are limited by the CPU queuing GPU work, not by data loading, so stage 4 used `num_workers` 1
+  and `-Parallel 3` (about 5.9 GB of commit per run). A plan's queue should alternate models: three MobileNetV2 runs at
+  once are slower than a mix.
+
 ## Tested in stage 1 (2026-10-31)
 
 - `plans/stage1_selftest.py`: an over-budget model (failed at once), a timed-out run (killed, 3 attempts),

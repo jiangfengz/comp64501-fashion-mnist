@@ -6,25 +6,36 @@
     "3"
   ],
   "task_name": "COMP64501-stage4_recipe",
-  "pid": 51696,
-  "state": "stopped",
+  "pid": 47860,
+  "state": "finished",
   "first_started_at": "2026-11-01T13:11:56+00:00",
-  "started_at": "2026-11-01T13:19:08+00:00",
+  "started_at": "2026-11-02T05:10:25+00:00",
   "restarts": {},
-  "stage": "search0",
-  "stage_index": 0,
+  "stage": "report",
+  "stage_index": 8,
   "n_stages": 9,
-  "done": 28,
-  "total": 39,
+  "done": 0,
+  "total": 0,
   "failed": 0,
-  "running": [
-    "ghost-75b24fdf_e60__holdout__s0",
-    "shuffle-a30f9162_e60__holdout__s0",
-    "mbv2-5a0ba629_e60__holdout__s0"
+  "running": [],
+  "stages_finished": [
+    "search0",
+    "search1",
+    "search2",
+    "search3",
+    "search4",
+    "confirm",
+    "ablation",
+    "long",
+    "report"
   ],
-  "stages_finished": [],
-  "message": "stopped by hand at 2026-11-01T17:40:44+00:00",
-  "last_heartbeat": "2026-11-01T17:40:27+00:00",
-  "queued": 8,
-  "eta_minutes": 83.6
+  "message": "finished: 198/198 runs completed",
+  "last_heartbeat": "2026-11-03T08:39:16+00:00",
+  "queued": 0,
+  "eta_minutes": null,
+  "audit": {
+    "planned": 198,
+    "completed": 198,
+    "missing": []
+  }
 }

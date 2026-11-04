@@ -1,0 +1,305 @@
+{
+  "mbv2": {
+    "n_trials": 41,
+    "n_failed": 0,
+    "best": [
+      {
+        "recipe": {
+          "optimizer": "sgd",
+          "lr": 0.0204,
+          "weight_decay": 0.00195,
+          "batch_size": 128,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.066,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.262,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.121
+        },
+        "acc": 0.9558,
+        "desc": "sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, ema, drop 0.121"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.00476,
+          "weight_decay": 0.0378,
+          "batch_size": 128,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.061,
+          "crop_padding": 3,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.262,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.095
+        },
+        "acc": 0.9551,
+        "desc": "adamw lr 0.00476 wd 0.0378, bs 128, onecycle, ls 0.061, crop 3 + flip, erase 0.262, ema, drop 0.095"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.01,
+          "weight_decay": 0.005,
+          "batch_size": 128,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.1,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.25,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.0
+        },
+        "acc": 0.9547,
+        "desc": "adamw lr 0.01 wd 0.005, bs 128, onecycle, ls 0.1, crop 2 + flip, erase 0.25, ema"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.00938,
+          "weight_decay": 0.0294,
+          "batch_size": 128,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.086,
+          "crop_padding": 3,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.274,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.133
+        },
+        "acc": 0.9546,
+        "desc": "adamw lr 0.00938 wd 0.0294, bs 128, onecycle, ls 0.086, crop 3 + flip, erase 0.274, ema, drop 0.133"
+      },
+      {
+        "recipe": {
+          "optimizer": "sgd",
+          "lr": 0.0218,
+          "weight_decay": 0.00133,
+          "batch_size": 128,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.073,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.283,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.212
+        },
+        "acc": 0.9543,
+        "desc": "sgd lr 0.0218 wd 0.00133, bs 128, onecycle, ls 0.073, crop 2 + flip, erase 0.283, ema, drop 0.212"
+      }
+    ]
+  },
+  "ghost": {
+    "n_trials": 41,
+    "n_failed": 0,
+    "best": [
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.00308,
+          "weight_decay": 0.0955,
+          "batch_size": 64,
+          "scheduler": "cosine",
+          "label_smoothing": 0.022,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.283,
+          "mix": "mixup",
+          "ema": true,
+          "dropout": 0.011
+        },
+        "acc": 0.9564,
+        "desc": "adamw lr 0.00308 wd 0.0955, bs 64, cosine, ls 0.022, crop 2 + flip, erase 0.283, mixup, ema, drop 0.011"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.0173,
+          "weight_decay": 0.0144,
+          "batch_size": 128,
+          "scheduler": "cosine",
+          "label_smoothing": 0.013,
+          "crop_padding": 1,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.293,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.064
+        },
+        "acc": 0.9564,
+        "desc": "adamw lr 0.0173 wd 0.0144, bs 128, cosine, ls 0.013, crop 1 + flip, erase 0.293, ema, drop 0.064"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.0121,
+          "weight_decay": 0.0543,
+          "batch_size": 64,
+          "scheduler": "cosine",
+          "label_smoothing": 0.043,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.082,
+          "mix": "mixup",
+          "ema": true,
+          "dropout": 0.016
+        },
+        "acc": 0.956,
+        "desc": "adamw lr 0.0121 wd 0.0543, bs 64, cosine, ls 0.043, crop 2 + flip, erase 0.082, mixup, ema, drop 0.016"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.00501,
+          "weight_decay": 0.00562,
+          "batch_size": 64,
+          "scheduler": "cosine",
+          "label_smoothing": 0.041,
+          "crop_padding": 4,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.409,
+          "mix": "mixup",
+          "ema": true,
+          "dropout": 0.036
+        },
+        "acc": 0.955,
+        "desc": "adamw lr 0.00501 wd 0.00562, bs 64, cosine, ls 0.041, crop 4 + flip, erase 0.409, mixup, ema, drop 0.036"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.0176,
+          "weight_decay": 0.00224,
+          "batch_size": 128,
+          "scheduler": "cosine",
+          "label_smoothing": 0.063,
+          "crop_padding": 1,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.302,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.083
+        },
+        "acc": 0.9548,
+        "desc": "adamw lr 0.0176 wd 0.00224, bs 128, cosine, ls 0.063, crop 1 + flip, erase 0.302, ema, drop 0.083"
+      }
+    ]
+  },
+  "shuffle": {
+    "n_trials": 41,
+    "n_failed": 0,
+    "best": [
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.0142,
+          "weight_decay": 0.0225,
+          "batch_size": 128,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.139,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.367,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.025
+        },
+        "acc": 0.9552,
+        "desc": "adamw lr 0.0142 wd 0.0225, bs 128, onecycle, ls 0.139, crop 2 + flip, erase 0.367, ema, drop 0.025"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.0327,
+          "weight_decay": 0.00196,
+          "batch_size": 128,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.124,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.156,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.018
+        },
+        "acc": 0.9536,
+        "desc": "adamw lr 0.0327 wd 0.00196, bs 128, onecycle, ls 0.124, crop 2 + flip, erase 0.156, ema, drop 0.018"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.017,
+          "weight_decay": 0.00801,
+          "batch_size": 256,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.104,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.272,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.007
+        },
+        "acc": 0.9534,
+        "desc": "adamw lr 0.017 wd 0.00801, bs 256, onecycle, ls 0.104, crop 2 + flip, erase 0.272, ema, drop 0.007"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.0129,
+          "weight_decay": 0.00318,
+          "batch_size": 256,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.079,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.069,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.008
+        },
+        "acc": 0.9532,
+        "desc": "adamw lr 0.0129 wd 0.00318, bs 256, onecycle, ls 0.079, crop 2 + flip, erase 0.069, ema, drop 0.008"
+      },
+      {
+        "recipe": {
+          "optimizer": "adamw",
+          "lr": 0.0281,
+          "weight_decay": 0.00348,
+          "batch_size": 64,
+          "scheduler": "onecycle",
+          "label_smoothing": 0.109,
+          "crop_padding": 2,
+          "hflip": true,
+          "auto": "none",
+          "erasing": 0.331,
+          "mix": "none",
+          "ema": true,
+          "dropout": 0.051
+        },
+        "acc": 0.9531,
+        "desc": "adamw lr 0.0281 wd 0.00348, bs 64, onecycle, ls 0.109, crop 2 + flip, erase 0.331, ema, drop 0.051"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "state": "completed",
+  "pid": 47856,
+  "started_at": "2026-11-02T06:34:06+00:00",
+  "last_heartbeat": "2026-11-02T06:50:09+00:00",
+  "epoch": 60,
+  "n_epochs": 60,
+  "ended_at": "2026-11-02T06:50:12+00:00",
+  "exit_code": 0,
+  "error": null
+}

@@ -1,0 +1,106 @@
+{
+  "run_id": "mbv2-e3416c4c_e200__holdout__s2",
+  "plan": "stage4_recipe",
+  "name": "mbv2-e3416c4c_e200",
+  "split": "holdout",
+  "fold": null,
+  "seed": 2,
+  "params": 98450,
+  "final_val_acc": 0.9566,
+  "final_val_loss": 0.1795528843998909,
+  "final_val_acc_raw": 0.9569,
+  "best_val_acc": 0.959,
+  "best_epoch": 181,
+  "final_train_loss": 0.41385486309344954,
+  "final_train_acc": 0.9828325320512821,
+  "n_epochs": 200,
+  "train_time_s": 4423.8,
+  "time_per_epoch_s": 22.1,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "git_commit": "16dcd32+dirty",
+  "config_hash": "125e3d3a32c5",
+  "finished_at": "2026-11-03T06:08:20+00:00",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      20,
+      28,
+      42
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "activation": "relu6",
+    "dropout": 0.121
+  },
+  "train": {
+    "n_epochs": 200,
+    "batch_size": 128,
+    "learning_rate": 0.0204,
+    "optimizer": "sgd",
+    "weight_decay": 0.00195,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.066,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.262
+    },
+    "mix": null,
+    "ema": 0.999,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": true
+  },
+  "tags": {
+    "cand": "mbv2",
+    "family": "mobilenetv2",
+    "recipe": {
+      "optimizer": "sgd",
+      "lr": 0.0204,
+      "weight_decay": 0.00195,
+      "batch_size": 128,
+      "scheduler": "onecycle",
+      "label_smoothing": 0.066,
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": "none",
+      "erasing": 0.262,
+      "mix": "none",
+      "ema": true,
+      "dropout": 0.121
+    },
+    "recipe_id": "e3416c4c",
+    "epochs": 200,
+    "stage": "long",
+    "desc": "sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, ema, drop 0.121"
+  },
+  "reloaded_val_acc": 0.9567,
+  "reloaded_val_loss": 0.1795551896095276,
+  "val_acc_per_class": [
+    0.926,
+    0.998,
+    0.937,
+    0.952,
+    0.946,
+    0.987,
+    0.863,
+    0.982,
+    0.996,
+    0.98
+  ]
+}
