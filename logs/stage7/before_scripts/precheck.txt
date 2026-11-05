@@ -1,0 +1,41 @@
+== date
+Thu Nov  5 03:17:33 GMT 2026
+== git
+?? logs/stage7/
+9913a64
+work
+== uv
+uv 0.13.6 (329bf9448 2026-10-26 x86_64-pc-windows-msvc)
+== lock check
+Resolved 128 packages in 1ms
+exit=0
+== uv.lock revision
+version = 1
+revision = 5
+requires-python = ">=3.12, <3.15"
+== linux torch entries
+torch==2.14.1 ; sys_platform != 'linux' and sys_platform != 'win32'
+torch==2.14.1+cpu ; sys_platform == 'linux'
+torch==2.14.1+cu126 ; sys_platform == 'win32'
+torchvision==0.29.1 ; sys_platform != 'linux' and sys_platform != 'win32'
+torchvision==0.29.1+cpu ; sys_platform == 'linux'
+torchvision==0.29.1+cu126 ; sys_platform == 'win32'
+== nvidia/cuda pkgs for linux
+== student id
+3:STUDENT_ID = '14431384'
+== weights sha256
+c72d39c7257ff7b1f357388a7b818917fcdf1b4394aaf254956ab7a228ef557c *submission/model_weights.pth
+-rw-r--r-- 1 江枫 197121 450931 Nov  5 02:31 submission/model_weights.pth
+== protected files vs upstream
+(empty above = identical)
+== imports in submitted code (AST, includes lazy imports)
+stdlib       copy            ['engine.py']
+stdlib       math            ['architectures.py', 'fashion_training.py']
+THIRD-PARTY  numpy           ['engine.py', 'fashion_training.py']
+stdlib       os              ['fashion_training.py']
+stdlib       random          ['engine.py']
+THIRD-PARTY  sklearn         ['fashion_training.py']
+local        submission      ['fashion_model.py', 'fashion_training.py']
+stdlib       time            ['fashion_training.py']
+THIRD-PARTY  torch           ['architectures.py', 'engine.py', 'fashion_model.py', 'fashion_training.py']
+THIRD-PARTY  torchvision     ['fashion_training.py']

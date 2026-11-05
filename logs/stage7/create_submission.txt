@@ -1,0 +1,41 @@
+Creating submission zip file.
+Student ID: 14431384
+
+Checking required files...
+Added: submission/fashion_model.py
+Added: submission/fashion_training.py
+Added: submission/STUDENT_ID.py
+Added: submission/__init__.py
+Added: submission/model_weights.pth
+Added: model_calls.py
+Added: utils.py
+Added: Dockerfile
+Added: pyproject.toml
+Added: uv.lock
+Added (optional): .dockerignore
+Added (optional): submission/engine.py
+Added (extra): submission\architectures.py
+Added (extra): submission\hyperparameter_selection\splits.py
+Added (extra): submission\hyperparameter_selection\stage3_space.py
+Added (extra): submission\hyperparameter_selection\stage4_space.py
+Added (extra): submission\hyperparameter_selection\stage5_cv.py
+Added (extra): submission\hyperparameter_selection\__init__.py
+
+Creating 14431384.zip...
+
+Submission package created successfully.
+File: 14431384.zip
+Size: 0.53 MB
+Files included: 18
+
+Next steps:
+1. Test your submission:
+   unzip 14431384.zip -d .
+   cd 14431384
+   docker build -t test .
+   docker run test
+2. If tests pass, submit the .zip file to the course portal on Canvas.
+
+exit=0
+-rw-r--r-- 1 江枫 197121 551025 Nov  5 04:04 14431384.zip
+75408c24240b9d37f8629b0ca265669f761c722b3ca8da8c25071e75742a2be8 *14431384.zip

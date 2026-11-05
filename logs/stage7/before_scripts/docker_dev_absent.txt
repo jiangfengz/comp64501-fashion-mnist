@@ -1,0 +1,9 @@
+optuna absent
+matplotlib absent
+notebook absent
+ipykernel absent
+torch present
+torchvision present
+sklearn present
+pandas present
+numpy present

@@ -1,0 +1,12 @@
+c72d39c7257ff7b1f357388a7b818917fcdf1b4394aaf254956ab7a228ef557c  submission/model_weights.pth
+total 516
+drwxr-xr-x 2 root root   4096 Nov  5 03:25 .
+drwxr-xr-x 1 root root   4096 Nov  5 03:25 ..
+-rwxr-xr-x 1 root root    182 Nov  5 03:25 STUDENT_ID.py
+-rwxr-xr-x 1 root root      0 Nov  5 03:25 __init__.py
+-rwxr-xr-x 1 root root  25896 Nov  5 03:25 architectures.py
+-rwxr-xr-x 1 root root   8068 Nov  5 03:25 engine.py
+-rwxr-xr-x 1 root root   1672 Nov  5 03:25 fashion_model.py
+-rwxr-xr-x 1 root root  16710 Nov  5 03:25 fashion_training.py
+-rwxr-xr-x 1 root root 450931 Nov  5 03:25 model_weights.pth
+Python 3.12.16

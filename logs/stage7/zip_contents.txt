@@ -1,0 +1,30 @@
+testzip: None
+14431384/.dockerignore                                           2695 3bf89310f900 same_as_tree=True
+14431384/Dockerfile                                               863 fe89c4a49bec same_as_tree=True
+14431384/model_calls.py                                          7453 5e91d9648779 same_as_tree=True
+14431384/pyproject.toml                                          1188 fc50a604ba76 same_as_tree=True
+14431384/utils.py                                                9714 c7379eb3a715 same_as_tree=True
+14431384/uv.lock                                               376205 eb680c42a7e7 same_as_tree=True
+14431384/submission/architectures.py                            25896 c7861eca7e3c same_as_tree=True
+14431384/submission/engine.py                                    8068 927f79b3b806 same_as_tree=True
+14431384/submission/fashion_model.py                             1672 2cade1da9148 same_as_tree=True
+14431384/submission/fashion_training.py                         16710 c93ea83cf6b8 same_as_tree=True
+14431384/submission/model_weights.pth                          450931 c72d39c7257f same_as_tree=True
+14431384/submission/STUDENT_ID.py                                 182 d21f7657a9c8 same_as_tree=True
+14431384/submission/__init__.py                                     0 e3b0c44298fc same_as_tree=True
+14431384/submission/hyperparameter_selection/splits.py           6176 c9c104c31873 same_as_tree=True
+14431384/submission/hyperparameter_selection/stage3_space.py    14795 aa3df3509188 same_as_tree=True
+14431384/submission/hyperparameter_selection/stage4_space.py    11287 1b70e473f6d1 same_as_tree=True
+14431384/submission/hyperparameter_selection/stage5_cv.py       12792 24df38338235 same_as_tree=True
+14431384/submission/hyperparameter_selection/__init__.py          998 a5dfb4212bcb same_as_tree=True
+files: 18 uncompressed bytes: 947625
+top level folder: {'14431384'}
+notebooks: []
+data/ entries: []
+pycache: []
+experiments/ at top level: []
+differs from tree: []
+splits.py identical to experiments/splits.py : True
+stage3_space.py identical to experiments/stage3_space.py : True
+stage4_space.py identical to experiments/stage4_space.py : True
+stage5_cv.py identical to experiments/plans/stage5_cv.py : True

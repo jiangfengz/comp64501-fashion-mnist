@@ -1,0 +1,9 @@
+Using device: cpu
+Epoch [1/1], Training Loss: 2.3141, Training Acc: 0.1000, Val Loss: nan, Val Acc: nan, 0.1s
+STUDENT_ID: 14431384
+PARAMETERS: 98450
+TRAINING_CHECK: PASSED
+Well done! Your model passed the training checks.
+   To check that inference works, we need to give Docker network access to download the test dataset.
+   Please run this again with network access:
+       docker run test

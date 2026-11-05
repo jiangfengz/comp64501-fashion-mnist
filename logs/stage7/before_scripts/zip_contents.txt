@@ -1,0 +1,21 @@
+testzip: None
+14431384/.dockerignore                            2695 3bf89310f900 same_as_tree=True
+14431384/Dockerfile                                863 fe89c4a49bec same_as_tree=True
+14431384/model_calls.py                           7453 5e91d9648779 same_as_tree=True
+14431384/pyproject.toml                           1188 fc50a604ba76 same_as_tree=True
+14431384/utils.py                                 9714 c7379eb3a715 same_as_tree=True
+14431384/uv.lock                                376205 eb680c42a7e7 same_as_tree=True
+14431384/submission/architectures.py             25896 c7861eca7e3c same_as_tree=True
+14431384/submission/engine.py                     8068 927f79b3b806 same_as_tree=True
+14431384/submission/fashion_model.py              1672 2cade1da9148 same_as_tree=True
+14431384/submission/fashion_training.py          16710 c93ea83cf6b8 same_as_tree=True
+14431384/submission/model_weights.pth           450931 c72d39c7257f same_as_tree=True
+14431384/submission/STUDENT_ID.py                  182 d21f7657a9c8 same_as_tree=True
+14431384/submission/__init__.py                      0 e3b0c44298fc same_as_tree=True
+files: 13 uncompressed bytes: 901577
+top level folder: {'14431384'}
+notebooks: []
+data/ entries: []
+pycache: []
+experiments: []
+differs from tree: []

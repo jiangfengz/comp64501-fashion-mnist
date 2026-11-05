@@ -1,0 +1,24 @@
+c72d39c7257ff7b1f357388a7b818917fcdf1b4394aaf254956ab7a228ef557c  submission/model_weights.pth
+submission:
+total 520
+drwxr-xr-x 3 root root   4096 Nov  5 04:05 .
+drwxr-xr-x 1 root root   4096 Nov  5 04:05 ..
+-rwxr-xr-x 1 root root    182 Nov  5 04:05 STUDENT_ID.py
+-rwxr-xr-x 1 root root      0 Nov  5 04:05 __init__.py
+-rwxr-xr-x 1 root root  25896 Nov  5 04:05 architectures.py
+-rwxr-xr-x 1 root root   8068 Nov  5 04:05 engine.py
+-rwxr-xr-x 1 root root   1672 Nov  5 04:05 fashion_model.py
+-rwxr-xr-x 1 root root  16710 Nov  5 04:05 fashion_training.py
+drwxr-xr-x 2 root root   4096 Nov  5 04:05 hyperparameter_selection
+-rwxr-xr-x 1 root root 450931 Nov  5 04:05 model_weights.pth
+
+submission/hyperparameter_selection:
+total 64
+drwxr-xr-x 2 root root  4096 Nov  5 04:05 .
+drwxr-xr-x 3 root root  4096 Nov  5 04:05 ..
+-rwxr-xr-x 1 root root   998 Nov  5 04:05 __init__.py
+-rwxr-xr-x 1 root root  6176 Nov  5 04:05 splits.py
+-rwxr-xr-x 1 root root 14795 Nov  5 04:05 stage3_space.py
+-rwxr-xr-x 1 root root 11287 Nov  5 04:05 stage4_space.py
+-rwxr-xr-x 1 root root 12792 Nov  5 04:05 stage5_cv.py
+Python 3.12.16
