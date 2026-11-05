@@ -1,0 +1,26 @@
+{
+  "state": "completed",
+  "attempt_id": "8d2ce6ee09614b7db8752d874e9b247f",
+  "pid": 40408,
+  "pid_create_time": 1793841819.1994362,
+  "started_at": "2026-11-05T01:23:39+00:00",
+  "last_heartbeat": "2026-11-05T02:31:11+00:00",
+  "epoch": 200,
+  "n_epochs": 200,
+  "ended_at": "2026-11-05T02:31:12+00:00",
+  "exit_code": 0,
+  "error": null,
+  "outcome": null,
+  "fingerprint": {
+    "code": "8a00b254580872e843aeb16b746001005e59462fc466885575ab4114e60ada6f",
+    "data": "bece43f17363a68cde7ce7f5ba09637847adc761434898df3acc233358d5506c",
+    "deps": {
+      "python": "3.12.12",
+      "torch": "2.14.1+cu126",
+      "torchvision": "0.29.1+cu126",
+      "numpy": "2.3.4",
+      "scikit-learn": "1.7.2"
+    },
+    "digest": "ef5b8445ba9dd71df36bc5b0d83e1b4ca440242a87932378fad2d9f940d9d76d"
+  }
+}

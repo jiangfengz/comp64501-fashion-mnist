@@ -1,0 +1,7 @@
+[2026-11-05T01:19:46+00:00] orchestrator started (pid 37944), plan stage6_smoke, attempt 5bfcd487f30e46759f6752be18220913
+[2026-11-05T01:19:46+00:00] stage train: 1 planned, 0 already done, 0 failed before, 1 to run, parallel 1
+[2026-11-05T01:19:46+00:00] start mbv2-e3416c4c_e200__full__s0 (attempt 1, pid 35716, timeout 900 s)
+[2026-11-05T01:20:43+00:00] done  mbv2-e3416c4c_e200__full__s0: final val acc None, 52.9 s
+[2026-11-05T01:20:43+00:00] command ['E:\\UK\\上学期\\Machine Learning\\code assignment\\.venv\\Scripts\\python.exe', '-m', 'experiments.stage6_finish', '--plan', 'stage6_smoke', '--run-id', 'mbv2-e3416c4c_e200__full__s0', '--publish-to', 'logs/runs/stage6_smoke/published_weights.pth', '--min-train-acc', '0.3'] (timeout 1200 s)
+[2026-11-05T01:22:49+00:00] stage6_finish: exit code 0
+[2026-11-05T01:22:50+00:00] finished: 1/1 runs completed

@@ -84,8 +84,8 @@ def evaluate(model, data, device):
         with torch.inference_mode():
             for images, labels in loader:
                 images = images.to(device=device, dtype=torch.float32)
-                logits = model(images)
-                flip_logits = model(torch.flip(images, dims=[3]))
+                logits = model.body(images)  # .body: plain logits whatever FLIP_AVERAGE says
+                flip_logits = model.body(torch.flip(images, dims=[3]))
                 plain.append(logits.argmax(1).cpu())
                 flipped.append(((logits + flip_logits) / 2).argmax(1).cpu())
                 targets.append(labels.to(dtype=torch.int64, device='cpu'))

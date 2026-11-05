@@ -1,0 +1,43 @@
+{
+  "plan": "stage6_final",
+  "plan_file": "experiments\\plans\\stage6_final.py",
+  "argv": [
+    "experiments\\plans\\stage6_final.py",
+    "1"
+  ],
+  "task_name": "COMP64501-stage6_final",
+  "pid": 35080,
+  "pid_create_time": 1793841818.984211,
+  "attempt_id": "29fda130daa54ac894e9ae875e4ea362",
+  "state": "finished",
+  "desired_state": "running",
+  "recovering_since": null,
+  "watchdog_restarts": {},
+  "claude_retries": {},
+  "first_started_at": "2026-11-05T01:23:39+00:00",
+  "started_at": "2026-11-05T01:23:39+00:00",
+  "last_heartbeat": "2026-11-05T02:34:48+00:00",
+  "last_progress_at": "2026-11-05T02:31:15+00:00",
+  "progress": {},
+  "stage": "test",
+  "stage_index": 1,
+  "n_stages": 2,
+  "stages_finished": [
+    "final",
+    "test"
+  ],
+  "audit": {
+    "planned": 1,
+    "completed": 1,
+    "missing": []
+  },
+  "done": 0,
+  "total": 0,
+  "failed": 0,
+  "running": [],
+  "queued": 0,
+  "eta_minutes": null,
+  "eta": null,
+  "message": "finished: 1/1 runs completed",
+  "reason": ""
+}

@@ -31,27 +31,28 @@ AUGMENT_PRESETS = {
     'none': {},
     'basic': {'crop_padding': 2, 'hflip': True},
 }
-DEFAULT_AUGMENT = 'none'  # placeholder until the augmentation is chosen (stage 4)
+# The final recipe's training augmentation.
+DEFAULT_AUGMENT = {'crop_padding': 2, 'hflip': True, 'erasing': 0.262}
 
 
 def train_fashion_model(fashion_mnist,
-                        n_epochs,
-                        batch_size=32,
-                        learning_rate=0.001,
+                        n_epochs=200,
+                        batch_size=128,
+                        learning_rate=0.0204,
                         USE_GPU=False,
-                        seed=None,
+                        seed=0,
                         model_kwargs=None,
                         return_state_dict_only=True,
                         *,
                         train_indices=None,
                         val_indices=None,
-                        val_fraction=0.2,
-                        optimizer='adam',
-                        weight_decay=0.0,
+                        val_fraction=0.0,
+                        optimizer='sgd',
+                        weight_decay=0.00195,
                         momentum=0.9,
-                        scheduler=None,
+                        scheduler='onecycle',
                         warmup_epochs=0,
-                        label_smoothing=0.0,
+                        label_smoothing=0.066,
                         augment=None,
                         num_workers=0,
                         amp=False,
@@ -71,7 +72,8 @@ def train_fashion_model(fashion_mnist,
 
     Keyword-only arguments added for the experiments (the defaults are what marking uses):
       train_indices, val_indices: explicit split of fashion_mnist (e.g. a saved hold-out or CV fold).
-          If not given, a stratified split with val_fraction is made (val_fraction=0: train on everything).
+          By default val_fraction=0 trains on everything, with no validation set. A positive value makes
+          a stratified split when explicit indices are not given.
       optimizer: 'adam', 'adamw' or 'sgd' (Nesterov momentum); weight_decay is applied to weight
           matrices and conv kernels only, not to biases or BatchNorm parameters.
       scheduler: None (constant), 'onecycle' or 'cosine' (linear warmup for warmup_epochs, then cosine to 0).
@@ -308,12 +310,13 @@ def load_training_data():
 
 
 def main():
-    # Trains the submitted model and saves its weights.
-    # Placeholder until the final configuration is chosen (stage 6 sets the defaults above and the
-    # settings here); validation, cross-validation and hyperparameter search live in experiments/.
+    # Train on all 60,000 images. Every setting that affects the result is a default above;
+    # num_workers, amp and channels_last only change speed. This takes over an hour on the GPU
+    # and overwrites the saved weights.
     fashion_mnist = load_training_data()
-
-    model_weights = train_fashion_model(fashion_mnist, n_epochs=1, seed=0, USE_GPU=torch.cuda.is_available())
+    use_gpu = torch.cuda.is_available()
+    model_weights = train_fashion_model(fashion_mnist, USE_GPU=use_gpu, num_workers=1,
+                                         amp=use_gpu, channels_last=use_gpu)
 
     # Save model weights
     # However you tune and evaluate your model, make sure to save the final weights

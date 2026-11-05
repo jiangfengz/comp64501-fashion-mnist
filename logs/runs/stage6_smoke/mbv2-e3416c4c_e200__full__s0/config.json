@@ -1,0 +1,61 @@
+{
+  "run_id": "mbv2-e3416c4c_e200__full__s0",
+  "name": "mbv2-e3416c4c_e200",
+  "model": {
+    "arch": "mobilenetv2",
+    "widths": [
+      20,
+      28,
+      42
+    ],
+    "blocks": [
+      2,
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      2,
+      2
+    ],
+    "expansion": 6,
+    "kernel_size": 5,
+    "stem_width": 16,
+    "activation": "relu6",
+    "dropout": 0.121
+  },
+  "train": {
+    "n_epochs": 2,
+    "batch_size": 128,
+    "learning_rate": 0.0204,
+    "optimizer": "sgd",
+    "weight_decay": 0.00195,
+    "momentum": 0.9,
+    "scheduler": "onecycle",
+    "warmup_epochs": 0,
+    "label_smoothing": 0.066,
+    "augment": {
+      "crop_padding": 2,
+      "hflip": true,
+      "auto": null,
+      "erasing": 0.262
+    },
+    "mix": null,
+    "ema": null,
+    "num_workers": 1,
+    "amp": true,
+    "channels_last": true
+  },
+  "split": "full",
+  "fold": null,
+  "seed": 0,
+  "use_gpu": true,
+  "save_weights": true,
+  "max_params": 100000,
+  "tags": {
+    "stage": "smoke",
+    "source": "stage 5 final_config.json",
+    "desc": "sgd lr 0.0204 wd 0.00195, bs 128, onecycle, ls 0.066, crop 2 + flip, erase 0.262, drop 0.121"
+  },
+  "plan": "stage6_smoke"
+}

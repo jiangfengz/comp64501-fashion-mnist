@@ -1,0 +1,42 @@
+{
+  "plan": "stage6_smoke",
+  "plan_file": "experiments\\plans\\stage6_smoke.py",
+  "argv": [
+    "experiments\\plans\\stage6_smoke.py",
+    "1"
+  ],
+  "task_name": null,
+  "pid": 37944,
+  "pid_create_time": 1793841586.2280388,
+  "attempt_id": "5bfcd487f30e46759f6752be18220913",
+  "state": "finished",
+  "desired_state": "running",
+  "recovering_since": null,
+  "watchdog_restarts": {},
+  "claude_retries": {},
+  "first_started_at": "2026-11-05T01:19:46+00:00",
+  "started_at": "2026-11-05T01:19:46+00:00",
+  "last_heartbeat": "2026-11-05T01:22:50+00:00",
+  "last_progress_at": "2026-11-05T01:20:43+00:00",
+  "progress": {},
+  "stage": "train",
+  "stage_index": 0,
+  "n_stages": 1,
+  "stages_finished": [
+    "train"
+  ],
+  "audit": {
+    "planned": 1,
+    "completed": 1,
+    "missing": []
+  },
+  "done": 1,
+  "total": 1,
+  "failed": 0,
+  "running": [],
+  "queued": 0,
+  "eta_minutes": null,
+  "eta": null,
+  "message": "finished: 1/1 runs completed",
+  "reason": ""
+}

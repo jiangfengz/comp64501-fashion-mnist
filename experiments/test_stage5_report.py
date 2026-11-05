@@ -340,7 +340,7 @@ class PosthocEvalTests(unittest.TestCase):
             images[2, 0, 0, [0, 27]] = 1
             labels = torch.tensor([1, 2, 1, 0])
             with torch.inference_mode():
-                a, b = model(images), model(torch.flip(images, dims=[3]))
+                a, b = model.body(images), model.body(torch.flip(images, dims=[3]))
                 expected_plain = a.argmax(1)
                 expected_flip = ((a + b) / 2).argmax(1)
                 self.assertEqual(expected_flip.tolist(), [1, 1, 1, 0])

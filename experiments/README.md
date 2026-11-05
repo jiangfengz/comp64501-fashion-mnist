@@ -2,7 +2,8 @@
 
 Everything used to choose the model lives here. The submitted code is only `submission/`
 (model + `train_fashion_model`); these scripts call that same function, so the final weights come from
-exactly the code that was validated. Nothing here touches the official test set.
+exactly the code that was validated. Model selection uses only training data; stage 6 has a separate,
+guarded official test evaluation after the final weights are published.
 
 ## Layout
 
@@ -211,6 +212,27 @@ are identical (resuming needs that).
   establish GPU execution, toast delivery or scheduler behaviour.
 - The task account remains Interactive: the user must be logged on. Idle-sleep prevention and WakeToRun do
   not protect against lid-close/manual sleep, updates or shutdown.
+
+## Stage 6 additions
+
+- `plans/stage6_final.py`: one 200-epoch run on all 60,000 images, no validation set, seed 0 fixed before
+  the result, using stage 5's `final_config.json`. Checks, publication and the official test run unattended.
+  `plans/stage6_smoke.py` uses two epochs and publishes only to a path under `logs/runs/stage6_smoke/`.
+- `stage6_finish.py`: checks submitted defaults, the run configuration, strict weight loading, parameter
+  and file-size limits, the marker's dummy-data and transform checks, and float32 training-set accuracy
+  and CPU/GPU agreement. It archives different previous weights before publication, verifies the SHA256,
+  checks CPU predictions after reloading, and writes `final_weights.json`.
+- `final_test.py`: the one-shot official test evaluation. It verifies the published hash and explicit flip
+  choice, and writes `test_started.json` before accessing the test data. That file blocks a retry even after
+  a crash; a person must inspect it and decide. `test_result.json` records CPU accuracy, per-class recall,
+  the confusion matrix, GPU consistency when available, and plain-body accuracy for the write-up only.
+  The accuracy through `Net.forward` counts, and the result is not used for any further choice.
+- `FLIP_AVERAGE` is now True. Any `Net` evaluation through `forward`, including `val_acc` from
+  `train_fashion_model`, averages logits with horizontal flips (`posthoc_eval` calls `model.body`, so it still compares plain and flip). These numbers are no
+  longer comparable with earlier plain evaluations without explicitly saying so.
+- After the final run, editing any fingerprinted file means `launch.ps1` must not be run again on
+  `stage6_final`: a relaunch would archive the result and retrain. `test_stage6.py` contains CPU-only
+  checks using dummy data and temporary files, without evaluating the official test set.
 
 ## Tested in stage 1 (2026-10-31)
 

@@ -1,0 +1,3 @@
+Official test accuracy through Net.forward: 95.4600%
+Plain body accuracy for the write-up only: 95.4600%
+GPU accuracy: 95.4600%; GPU/CPU prediction agreement: 1.000000

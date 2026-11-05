@@ -1,0 +1,32 @@
+PASS read run summary
+PASS read run config
+PASS read stage 5 final config
+PASS submitted defaults match final config
+PASS run model matches final config
+PASS run train matches final config
+PASS run uses the full split
+PASS copy run weights to temporary file
+PASS strict load into fresh default Net
+PASS count default Net parameters
+PASS parameter count matches summary: 98450 parameters
+PASS parameter count within 100000: 98450 parameters
+PASS read weights file size
+PASS weights file smaller than 2 MB: 450931 bytes
+PASS training transforms
+PASS marker model check
+Using device: cpu
+Epoch [1/1], Training Loss: 2.3809, Training Acc: 0.1667, Val Loss: nan, Val Acc: nan, 0.3s
+PASS marker training check
+PASS eval transforms
+PASS eval transform determinism
+Loading Fashion-MNIST dataset...
+PASS materialise all training images with eval transforms
+PASS CPU float32 forward evaluation
+PASS CPU training accuracy meets minimum: 0.992317 >= 0.970000
+PASS GPU float32 forward evaluation
+PASS GPU/CPU predictions agree: 1.000000 >= 0.999
+PASS GPU/CPU accuracies within 0.001: CPU 0.992317, GPU 0.992317, gap 0.000000
+PASS hash temporary weights
+PASS publish weights and verify SHA256
+PASS published-file CPU predictions match on first 2000 images
+PASS write final_weights.json

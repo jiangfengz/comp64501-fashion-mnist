@@ -33,6 +33,7 @@ docker_test/
 *.zip
 
 # Experiment outputs: keep the text records (configs, metrics, summaries, logs), not the weights
+logs/**/*.pth
 logs/runs/**/weights.pth
 logs/runs/**/val_predictions.npy
 *.tmp[0-9]*

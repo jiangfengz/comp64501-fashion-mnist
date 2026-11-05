@@ -1,0 +1,7 @@
+
+===== attempt 1 started 2026-11-05T01:19:46+00:00 =====
+Loading Fashion-MNIST dataset...
+Using device: cuda
+Epoch [1/2], Training Loss: 1.1066, Training Acc: 0.6870, Val Loss: nan, Val Acc: nan, 44.3s
+Epoch [2/2], Training Loss: 0.7062, Training Acc: 0.8619, Val Loss: nan, Val Acc: nan, 8.0s
+COMPLETED mbv2-e3416c4c_e200__full__s0: final val acc None, 98450 params, 52.9 s

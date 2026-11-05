@@ -1,0 +1,11 @@
+[2026-11-05T01:23:39+00:00] orchestrator started (pid 35080), plan stage6_final, attempt 29fda130daa54ac894e9ae875e4ea362
+[2026-11-05T01:23:39+00:00] stage final: 1 planned, 0 already done, 0 failed before, 1 to run, parallel 1
+[2026-11-05T01:23:39+00:00] start mbv2-e3416c4c_e200__full__s0 (attempt 1, pid 35720, timeout 16200 s)
+[2026-11-05T02:31:15+00:00] done  mbv2-e3416c4c_e200__full__s0: final val acc None, 4049.6 s
+[2026-11-05T02:31:15+00:00] command ['E:\\UK\\上学期\\Machine Learning\\code assignment\\.venv\\Scripts\\python.exe', '-m', 'experiments.stage6_finish', '--plan', 'stage6_final', '--run-id', 'mbv2-e3416c4c_e200__full__s0', '--publish-to', 'submission/model_weights.pth', '--min-train-acc', '0.97', '--require-final-config'] (timeout 1200 s)
+[2026-11-05T02:34:21+00:00] stage6_finish: exit code 0
+[2026-11-05T02:34:21+00:00] stage test: 0 planned, 0 already done, 0 failed before, 0 to run, parallel 1
+[2026-11-05T02:34:21+00:00] command ['E:\\UK\\上学期\\Machine Learning\\code assignment\\.venv\\Scripts\\python.exe', '-m', 'experiments.final_test', '--flip-average', 'yes'] (timeout 1200 s)
+[2026-11-05T02:34:48+00:00] final_test: exit code 0
+[2026-11-05T02:34:48+00:00] Official test accuracy: 95.4600%
+[2026-11-05T02:34:48+00:00] finished: 1/1 runs completed
